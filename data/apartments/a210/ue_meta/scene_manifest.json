@@ -1,0 +1,1355 @@
+{
+  "apt_id": "a210",
+  "mood": "kora_soft_loft",
+  "source": "floorplan.pdf",
+  "height_m": 2.9,
+  "size_m": [
+    11.78,
+    10.98
+  ],
+  "floor_bbox_bl": {
+    "min": [
+      -5.09,
+      -4.69,
+      -0.002
+    ],
+    "max": [
+      5.11,
+      4.71,
+      -0.002
+    ]
+  },
+  "walk_rects_bl": [
+    [
+      0.93,
+      4.45,
+      2.71,
+      4.47
+    ],
+    [
+      0.93,
+      4.51,
+      2.91,
+      4.59
+    ],
+    [
+      -1.91,
+      2.65,
+      -1.89,
+      2.67
+    ],
+    [
+      -1.73,
+      1.79,
+      1.71,
+      1.85
+    ],
+    [
+      -4.47,
+      1.37,
+      1.83,
+      1.39
+    ],
+    [
+      -4.87,
+      -1.17,
+      -0.23,
+      -1.05
+    ],
+    [
+      -5.09,
+      -1.09,
+      -4.95,
+      -1.07
+    ],
+    [
+      -5.09,
+      -1.07,
+      -4.93,
+      -1.05
+    ],
+    [
+      -4.91,
+      -1.05,
+      -0.23,
+      -0.83
+    ],
+    [
+      -4.65,
+      1.97,
+      -4.63,
+      1.99
+    ],
+    [
+      -1.25,
+      -2.81,
+      -0.23,
+      -2.79
+    ],
+    [
+      -1.73,
+      -2.79,
+      -0.23,
+      -2.29
+    ],
+    [
+      5.09,
+      -3.39,
+      5.11,
+      2.55
+    ],
+    [
+      5.01,
+      -3.43,
+      5.11,
+      -3.39
+    ],
+    [
+      5.01,
+      -3.99,
+      5.03,
+      -3.43
+    ],
+    [
+      5.07,
+      2.59,
+      5.09,
+      2.61
+    ],
+    [
+      5.01,
+      -4.01,
+      5.11,
+      -3.99
+    ],
+    [
+      5.01,
+      -4.31,
+      5.03,
+      -4.03
+    ],
+    [
+      -1.91,
+      4.69,
+      -0.31,
+      4.71
+    ],
+    [
+      0.89,
+      4.69,
+      2.99,
+      4.71
+    ],
+    [
+      -0.31,
+      4.67,
+      0.91,
+      4.69
+    ],
+    [
+      2.95,
+      4.67,
+      2.99,
+      4.69
+    ],
+    [
+      0.87,
+      4.63,
+      0.91,
+      4.67
+    ],
+    [
+      2.93,
+      4.65,
+      3.01,
+      4.67
+    ],
+    [
+      2.91,
+      4.63,
+      2.97,
+      4.65
+    ],
+    [
+      2.99,
+      2.59,
+      3.01,
+      4.65
+    ],
+    [
+      -0.31,
+      4.61,
+      -0.27,
+      4.63
+    ],
+    [
+      0.85,
+      4.61,
+      2.95,
+      4.63
+    ],
+    [
+      -0.27,
+      4.33,
+      0.85,
+      4.61
+    ],
+    [
+      0.93,
+      4.59,
+      2.93,
+      4.61
+    ],
+    [
+      0.93,
+      4.33,
+      2.91,
+      4.37
+    ],
+    [
+      0.93,
+      4.49,
+      2.75,
+      4.51
+    ],
+    [
+      2.83,
+      4.45,
+      2.91,
+      4.51
+    ],
+    [
+      0.93,
+      4.47,
+      2.73,
+      4.49
+    ],
+    [
+      0.93,
+      4.37,
+      2.71,
+      4.41
+    ],
+    [
+      0.93,
+      4.41,
+      2.69,
+      4.45
+    ],
+    [
+      2.81,
+      4.43,
+      2.91,
+      4.45
+    ],
+    [
+      2.79,
+      4.41,
+      2.91,
+      4.43
+    ],
+    [
+      2.77,
+      4.39,
+      2.91,
+      4.41
+    ],
+    [
+      2.75,
+      4.37,
+      2.91,
+      4.39
+    ],
+    [
+      -1.51,
+      4.31,
+      2.91,
+      4.33
+    ],
+    [
+      -1.73,
+      2.63,
+      2.91,
+      4.31
+    ],
+    [
+      -1.91,
+      2.51,
+      -1.89,
+      2.53
+    ],
+    [
+      -1.73,
+      2.09,
+      2.63,
+      2.63
+    ],
+    [
+      2.83,
+      2.61,
+      2.89,
+      2.63
+    ],
+    [
+      5.07,
+      -4.31,
+      5.09,
+      -4.03
+    ],
+    [
+      2.99,
+      2.57,
+      5.09,
+      2.59
+    ],
+    [
+      5.05,
+      2.55,
+      5.11,
+      2.57
+    ],
+    [
+      5.09,
+      -3.99,
+      5.11,
+      -3.43
+    ],
+    [
+      -1.73,
+      2.07,
+      2.01,
+      2.09
+    ],
+    [
+      2.17,
+      2.07,
+      2.63,
+      2.09
+    ],
+    [
+      -1.73,
+      2.05,
+      1.95,
+      2.07
+    ],
+    [
+      2.23,
+      2.05,
+      2.63,
+      2.07
+    ],
+    [
+      -1.73,
+      2.03,
+      1.91,
+      2.05
+    ],
+    [
+      2.27,
+      2.03,
+      2.63,
+      2.05
+    ],
+    [
+      -1.73,
+      2.01,
+      1.87,
+      2.03
+    ],
+    [
+      2.31,
+      2.01,
+      2.63,
+      2.03
+    ],
+    [
+      -1.73,
+      1.99,
+      1.85,
+      2.01
+    ],
+    [
+      2.33,
+      1.99,
+      2.63,
+      2.01
+    ],
+    [
+      -4.65,
+      -2.61,
+      -4.63,
+      -2.59
+    ],
+    [
+      -4.47,
+      1.75,
+      -4.09,
+      1.99
+    ],
+    [
+      -1.73,
+      1.97,
+      1.81,
+      1.99
+    ],
+    [
+      2.37,
+      1.97,
+      2.63,
+      1.99
+    ],
+    [
+      -3.95,
+      1.59,
+      -2.71,
+      1.97
+    ],
+    [
+      -1.73,
+      1.95,
+      1.79,
+      1.97
+    ],
+    [
+      2.39,
+      1.95,
+      2.63,
+      1.97
+    ],
+    [
+      -1.73,
+      1.93,
+      1.77,
+      1.95
+    ],
+    [
+      2.41,
+      1.93,
+      2.61,
+      1.95
+    ],
+    [
+      -1.73,
+      1.89,
+      1.75,
+      1.93
+    ],
+    [
+      2.43,
+      1.91,
+      2.55,
+      1.93
+    ],
+    [
+      -1.73,
+      1.85,
+      1.73,
+      1.89
+    ],
+    [
+      -1.73,
+      1.57,
+      1.71,
+      1.59
+    ],
+    [
+      -1.73,
+      1.59,
+      1.69,
+      1.79
+    ],
+    [
+      -4.47,
+      1.57,
+      -2.71,
+      1.59
+    ],
+    [
+      -4.47,
+      1.53,
+      1.71,
+      1.57
+    ],
+    [
+      -4.47,
+      1.49,
+      1.73,
+      1.53
+    ],
+    [
+      -4.47,
+      1.45,
+      1.75,
+      1.49
+    ],
+    [
+      -4.47,
+      1.43,
+      1.77,
+      1.45
+    ],
+    [
+      -4.47,
+      1.41,
+      1.79,
+      1.43
+    ],
+    [
+      -4.47,
+      1.39,
+      1.81,
+      1.41
+    ],
+    [
+      -4.47,
+      -0.77,
+      1.83,
+      -0.71
+    ],
+    [
+      -4.47,
+      1.35,
+      1.85,
+      1.37
+    ],
+    [
+      -4.47,
+      1.33,
+      1.89,
+      1.35
+    ],
+    [
+      -4.47,
+      1.31,
+      1.93,
+      1.33
+    ],
+    [
+      -4.47,
+      1.29,
+      1.99,
+      1.31
+    ],
+    [
+      -4.47,
+      -0.71,
+      2.17,
+      1.29
+    ],
+    [
+      -5.09,
+      -0.61,
+      -4.63,
+      -0.59
+    ],
+    [
+      -4.47,
+      -0.79,
+      2.81,
+      -0.77
+    ],
+    [
+      -4.91,
+      -0.83,
+      2.81,
+      -0.79
+    ],
+    [
+      -4.91,
+      -2.23,
+      -0.23,
+      -2.15
+    ],
+    [
+      -5.09,
+      -2.15,
+      -4.93,
+      -2.13
+    ],
+    [
+      -4.87,
+      -2.15,
+      -0.23,
+      -2.07
+    ],
+    [
+      -5.09,
+      -2.13,
+      -4.95,
+      -2.11
+    ],
+    [
+      -4.97,
+      -2.11,
+      -4.95,
+      -1.09
+    ],
+    [
+      -4.87,
+      -2.07,
+      -0.07,
+      -1.17
+    ],
+    [
+      -4.91,
+      -2.29,
+      -3.73,
+      -2.23
+    ],
+    [
+      -2.85,
+      -2.29,
+      -0.23,
+      -2.23
+    ],
+    [
+      -4.91,
+      -2.31,
+      -4.57,
+      -2.29
+    ],
+    [
+      -1.73,
+      -4.19,
+      -0.23,
+      -2.85
+    ],
+    [
+      -4.93,
+      -2.43,
+      -4.57,
+      -2.31
+    ],
+    [
+      -1.25,
+      -2.85,
+      -0.23,
+      -2.83
+    ],
+    [
+      -1.23,
+      -2.83,
+      -0.23,
+      -2.81
+    ],
+    [
+      5.01,
+      -4.35,
+      5.11,
+      -4.33
+    ],
+    [
+      5.01,
+      -4.37,
+      5.03,
+      -4.35
+    ],
+    [
+      5.01,
+      -4.03,
+      5.09,
+      -4.01
+    ],
+    [
+      -1.67,
+      -4.53,
+      -1.29,
+      -4.33
+    ],
+    [
+      5.07,
+      -4.37,
+      5.11,
+      -4.35
+    ],
+    [
+      -0.07,
+      -1.17,
+      5.03,
+      -1.07
+    ],
+    [
+      -0.07,
+      -2.19,
+      5.03,
+      -2.07
+    ],
+    [
+      4.93,
+      -1.07,
+      4.99,
+      -1.05
+    ],
+    [
+      2.83,
+      -0.99,
+      3.63,
+      -0.97
+    ],
+    [
+      -0.07,
+      -1.07,
+      4.43,
+      -0.99
+    ],
+    [
+      4.93,
+      -3.39,
+      4.99,
+      -3.37
+    ],
+    [
+      5.01,
+      -1.07,
+      5.03,
+      -1.05
+    ],
+    [
+      -0.07,
+      -3.37,
+      5.03,
+      -2.23
+    ],
+    [
+      -0.01,
+      -2.07,
+      5.03,
+      -1.17
+    ],
+    [
+      -0.07,
+      -2.23,
+      5.09,
+      -2.19
+    ],
+    [
+      -0.07,
+      -4.19,
+      4.73,
+      -3.37
+    ],
+    [
+      -1.73,
+      -2.81,
+      -1.25,
+      -2.79
+    ],
+    [
+      -1.73,
+      -2.85,
+      -1.25,
+      -2.83
+    ],
+    [
+      -1.73,
+      -2.83,
+      -1.23,
+      -2.81
+    ],
+    [
+      -3.73,
+      -2.45,
+      -2.85,
+      -2.29
+    ],
+    [
+      -4.47,
+      -4.19,
+      -1.89,
+      -2.45
+    ],
+    [
+      -4.47,
+      -4.51,
+      -2.79,
+      -4.19
+    ]
+  ],
+  "ue_apt_dir": "C:\\work\\ue5\\apartments\\a210",
+  "modules": {
+    "shell_floor_wood": "C:\\work\\ue5\\apartments\\a210\\shell_floor_wood.glb",
+    "shell_floor_bath": "C:\\work\\ue5\\apartments\\a210\\shell_floor_bath.glb",
+    "shell_floor_terrace": "C:\\work\\ue5\\apartments\\a210\\shell_floor_terrace.glb",
+    "shell_walls": "C:\\work\\ue5\\apartments\\a210\\shell_walls.glb",
+    "shell_ceiling": "C:\\work\\ue5\\apartments\\a210\\shell_ceiling.glb",
+    "shell_trim": "C:\\work\\ue5\\apartments\\a210\\shell_trim.glb",
+    "shell_windows_frame": "C:\\work\\ue5\\apartments\\a210\\shell_windows_frame.glb",
+    "shell_windows_glass": "C:\\work\\ue5\\apartments\\a210\\shell_windows_glass.glb",
+    "shell_window_backdrop": "C:\\work\\ue5\\apartments\\a210\\shell_window_backdrop.glb",
+    "furniture": "C:\\work\\ue5\\apartments\\a210\\furniture.glb"
+  },
+  "doors": [
+    {
+      "id": "door_0",
+      "glb": "doors/door_0.glb",
+      "hinge_bl": [
+        -4.905,
+        -2.135,
+        0.0
+      ],
+      "closed_yaw_bl_deg": 90.0,
+      "open_yaw_bl_deg": 18.0,
+      "default_open": false,
+      "is_entry": true,
+      "width_m": 1.08,
+      "glb_abs": "C:\\work\\ue5\\apartments\\a210\\doors\\door_0.glb"
+    },
+    {
+      "id": "door_1",
+      "glb": "doors/door_1.glb",
+      "hinge_bl": [
+        -0.05,
+        -1.175,
+        0.0
+      ],
+      "closed_yaw_bl_deg": -90.0,
+      "open_yaw_bl_deg": -18.0,
+      "default_open": true,
+      "is_entry": false,
+      "width_m": 0.88,
+      "glb_abs": "C:\\work\\ue5\\apartments\\a210\\doors\\door_1.glb"
+    },
+    {
+      "id": "door_2",
+      "glb": "doors/door_2.glb",
+      "hinge_bl": [
+        -2.85,
+        -2.27,
+        0.0
+      ],
+      "closed_yaw_bl_deg": -180.0,
+      "open_yaw_bl_deg": -252.0,
+      "default_open": true,
+      "is_entry": false,
+      "width_m": 0.88,
+      "glb_abs": "C:\\work\\ue5\\apartments\\a210\\doors\\door_2.glb"
+    },
+    {
+      "id": "door_3",
+      "glb": "doors/door_3.glb",
+      "hinge_bl": [
+        2.825,
+        -0.74,
+        0.0
+      ],
+      "closed_yaw_bl_deg": -180.0,
+      "open_yaw_bl_deg": -252.0,
+      "default_open": false,
+      "is_entry": true,
+      "width_m": 1.0,
+      "glb_abs": "C:\\work\\ue5\\apartments\\a210\\doors\\door_3.glb"
+    }
+  ],
+  "lights": [
+    {
+      "id": "spot_1_0_2",
+      "group": "ceiling",
+      "type": "spot",
+      "room": "salon z kuchnią",
+      "pos_bl": [
+        -4.081,
+        0.095,
+        2.86
+      ],
+      "intensity": 12.0,
+      "kelvin": 3100
+    },
+    {
+      "id": "spot_1_0_3",
+      "group": "ceiling",
+      "type": "spot",
+      "room": "salon z kuchnią",
+      "pos_bl": [
+        -4.081,
+        -1.751,
+        2.86
+      ],
+      "intensity": 12.0,
+      "kelvin": 3100
+    },
+    {
+      "id": "spot_1_1_2",
+      "group": "ceiling",
+      "type": "spot",
+      "room": "salon z kuchnią",
+      "pos_bl": [
+        -2.043,
+        0.095,
+        2.86
+      ],
+      "intensity": 12.0,
+      "kelvin": 3100
+    },
+    {
+      "id": "spot_1_1_3",
+      "group": "ceiling",
+      "type": "spot",
+      "room": "salon z kuchnią",
+      "pos_bl": [
+        -2.043,
+        -1.751,
+        2.86
+      ],
+      "intensity": 12.0,
+      "kelvin": 3100
+    },
+    {
+      "id": "spot_1_2_0",
+      "group": "ceiling",
+      "type": "spot",
+      "room": "salon z kuchnią",
+      "pos_bl": [
+        -0.005,
+        3.787,
+        2.86
+      ],
+      "intensity": 12.0,
+      "kelvin": 3100
+    },
+    {
+      "id": "spot_1_2_1",
+      "group": "ceiling",
+      "type": "spot",
+      "room": "salon z kuchnią",
+      "pos_bl": [
+        -0.005,
+        1.941,
+        2.86
+      ],
+      "intensity": 12.0,
+      "kelvin": 3100
+    },
+    {
+      "id": "spot_1_2_2",
+      "group": "ceiling",
+      "type": "spot",
+      "room": "salon z kuchnią",
+      "pos_bl": [
+        -0.005,
+        0.095,
+        2.86
+      ],
+      "intensity": 12.0,
+      "kelvin": 3100
+    },
+    {
+      "id": "spot_1_3_0",
+      "group": "ceiling",
+      "type": "spot",
+      "room": "salon z kuchnią",
+      "pos_bl": [
+        2.033,
+        3.787,
+        2.86
+      ],
+      "intensity": 12.0,
+      "kelvin": 3100
+    },
+    {
+      "id": "spot_1_3_2",
+      "group": "ceiling",
+      "type": "spot",
+      "room": "salon z kuchnią",
+      "pos_bl": [
+        2.033,
+        0.095,
+        2.86
+      ],
+      "intensity": 12.0,
+      "kelvin": 3100
+    },
+    {
+      "id": "spot_2_0_0",
+      "group": "ceiling",
+      "type": "spot",
+      "room": "sypialnia",
+      "pos_bl": [
+        0.7217,
+        -1.8175,
+        2.86
+      ],
+      "intensity": 12.0,
+      "kelvin": 3100
+    },
+    {
+      "id": "spot_2_0_1",
+      "group": "ceiling",
+      "type": "spot",
+      "room": "sypialnia",
+      "pos_bl": [
+        0.7217,
+        -3.5125,
+        2.86
+      ],
+      "intensity": 12.0,
+      "kelvin": 3100
+    },
+    {
+      "id": "spot_2_1_0",
+      "group": "ceiling",
+      "type": "spot",
+      "room": "sypialnia",
+      "pos_bl": [
+        2.465,
+        -1.8175,
+        2.86
+      ],
+      "intensity": 12.0,
+      "kelvin": 3100
+    },
+    {
+      "id": "spot_2_1_1",
+      "group": "ceiling",
+      "type": "spot",
+      "room": "sypialnia",
+      "pos_bl": [
+        2.465,
+        -3.5125,
+        2.86
+      ],
+      "intensity": 12.0,
+      "kelvin": 3100
+    },
+    {
+      "id": "spot_2_2_0",
+      "group": "ceiling",
+      "type": "spot",
+      "room": "sypialnia",
+      "pos_bl": [
+        4.2083,
+        -1.8175,
+        2.86
+      ],
+      "intensity": 12.0,
+      "kelvin": 3100
+    },
+    {
+      "id": "spot_2_2_1",
+      "group": "ceiling",
+      "type": "spot",
+      "room": "sypialnia",
+      "pos_bl": [
+        4.2083,
+        -3.5125,
+        2.86
+      ],
+      "intensity": 12.0,
+      "kelvin": 3100
+    },
+    {
+      "id": "spot_3_0_0",
+      "group": "ceiling",
+      "type": "spot",
+      "room": "garderoba",
+      "pos_bl": [
+        -1.485,
+        -2.815,
+        2.86
+      ],
+      "intensity": 12.0,
+      "kelvin": 3100
+    },
+    {
+      "id": "spot_4_0_0",
+      "group": "ceiling",
+      "type": "spot",
+      "room": "łazienka",
+      "pos_bl": [
+        -3.275,
+        -3.405,
+        2.86
+      ],
+      "intensity": 12.0,
+      "kelvin": 3100
+    },
+    {
+      "id": "pendant_globe",
+      "group": "pendant",
+      "type": "point",
+      "pos_bl": [
+        0.52,
+        0.18,
+        1.95
+      ],
+      "intensity": 18.0,
+      "kelvin": 2800
+    },
+    {
+      "id": "led_kitchen-right",
+      "group": "kitchen_led",
+      "type": "rect",
+      "pos_bl": [
+        -4.13,
+        0.57,
+        1.44
+      ],
+      "width_m": 1.4,
+      "height_m": 0.15,
+      "intensity": 16.0,
+      "kelvin": 3200
+    },
+    {
+      "id": "led_kitchen-top",
+      "group": "kitchen_led",
+      "type": "rect",
+      "pos_bl": [
+        -3.08,
+        1.63,
+        1.44
+      ],
+      "width_m": 1.4,
+      "height_m": 0.15,
+      "intensity": 16.0,
+      "kelvin": 3200
+    },
+    {
+      "id": "lamp_floor-lamp_20",
+      "group": "accent",
+      "type": "point",
+      "pos_bl": [
+        2.26,
+        3.45,
+        1.312
+      ],
+      "intensity": 8.0,
+      "kelvin": 2700
+    },
+    {
+      "id": "lamp_table-lamp_21",
+      "group": "accent",
+      "type": "point",
+      "pos_bl": [
+        1.51,
+        -3.89,
+        0.91
+      ],
+      "intensity": 8.0,
+      "kelvin": 2700
+    },
+    {
+      "id": "lamp_table-lamp_22",
+      "group": "accent",
+      "type": "point",
+      "pos_bl": [
+        3.81,
+        -3.89,
+        0.91
+      ],
+      "intensity": 8.0,
+      "kelvin": 2700
+    },
+    {
+      "id": "lamp_gen_pendant_pleated_23",
+      "group": "pendant",
+      "type": "point",
+      "pos_bl": [
+        2.66,
+        -2.79,
+        2.4035
+      ],
+      "intensity": 14.0,
+      "kelvin": 2700
+    }
+  ],
+  "cameras": [
+    {
+      "name": "hero_living",
+      "pos_bl": [
+        -0.76,
+        -0.36,
+        1.48
+      ],
+      "target_bl": [
+        0.91,
+        3.3,
+        1.08
+      ],
+      "lens_mm": 18,
+      "dof_macro": false
+    },
+    {
+      "name": "hero_kitchen",
+      "pos_bl": [
+        -0.43,
+        -0.17,
+        1.45
+      ],
+      "target_bl": [
+        -3.83,
+        0.57,
+        1.12
+      ],
+      "lens_mm": 18,
+      "dof_macro": false
+    },
+    {
+      "name": "match_dining",
+      "pos_bl": [
+        -0.3,
+        2.28,
+        1.42
+      ],
+      "target_bl": [
+        0.86,
+        0.18,
+        0.88
+      ],
+      "lens_mm": 20,
+      "dof_macro": false
+    },
+    {
+      "name": "match_sofa",
+      "pos_bl": [
+        -0.76,
+        1.44,
+        1.38
+      ],
+      "target_bl": [
+        1.07,
+        3.55,
+        0.92
+      ],
+      "lens_mm": 20,
+      "dof_macro": false
+    },
+    {
+      "name": "hero_bed",
+      "pos_bl": [
+        0.88,
+        -1.62,
+        1.48
+      ],
+      "target_bl": [
+        2.66,
+        -3.14,
+        0.95
+      ],
+      "lens_mm": 18,
+      "dof_macro": false
+    },
+    {
+      "name": "hero_bath_a",
+      "pos_bl": [
+        -3.92,
+        -2.74,
+        1.52
+      ],
+      "target_bl": [
+        -2.99,
+        -4.21,
+        1.0
+      ],
+      "lens_mm": 16,
+      "dof_macro": false
+    },
+    {
+      "name": "macro_table_detail",
+      "pos_bl": [
+        -0.33,
+        0.63,
+        1.07
+      ],
+      "target_bl": [
+        0.52,
+        0.18,
+        0.85
+      ],
+      "lens_mm": 65,
+      "dof_macro": true
+    }
+  ],
+  "spawn": {
+    "pos_bl": [
+      -0.76,
+      -0.36,
+      1.62
+    ],
+    "target_bl": [
+      0.91,
+      3.3,
+      1.08
+    ]
+  },
+  "staged_textures": {
+    "laminate_floor_02": {
+      "color": "C:\\work\\ue5\\textures\\laminate_floor_02\\color.jpg",
+      "normal": "C:\\work\\ue5\\textures\\laminate_floor_02\\normal.jpg",
+      "rough": "C:\\work\\ue5\\textures\\laminate_floor_02\\rough.jpg",
+      "ao": "C:\\work\\ue5\\textures\\laminate_floor_02\\ao.jpg"
+    },
+    "wood_floor": {
+      "color": "C:\\work\\ue5\\textures\\wood_floor\\color.jpg",
+      "normal": "C:\\work\\ue5\\textures\\wood_floor\\normal.jpg",
+      "rough": "C:\\work\\ue5\\textures\\wood_floor\\rough.jpg",
+      "ao": "C:\\work\\ue5\\textures\\wood_floor\\ao.jpg"
+    },
+    "white_oak_veneer": {
+      "color": "C:\\work\\ue5\\textures\\white_oak_veneer\\color.jpg",
+      "normal": "C:\\work\\ue5\\textures\\white_oak_veneer\\normal.jpg",
+      "rough": "C:\\work\\ue5\\textures\\white_oak_veneer\\rough.jpg",
+      "ao": "C:\\work\\ue5\\textures\\white_oak_veneer\\ao.jpg"
+    },
+    "smooth_concrete_floor": {
+      "color": "C:\\work\\ue5\\textures\\smooth_concrete_floor\\color.jpg",
+      "normal": "C:\\work\\ue5\\textures\\smooth_concrete_floor\\normal.jpg",
+      "rough": "C:\\work\\ue5\\textures\\smooth_concrete_floor\\rough.jpg",
+      "ao": "C:\\work\\ue5\\textures\\smooth_concrete_floor\\ao.jpg"
+    },
+    "painted_plaster_wall": {
+      "color": "C:\\work\\ue5\\textures\\painted_plaster_wall\\color.jpg",
+      "normal": "C:\\work\\ue5\\textures\\painted_plaster_wall\\normal.jpg",
+      "rough": "C:\\work\\ue5\\textures\\painted_plaster_wall\\rough.jpg",
+      "ao": "C:\\work\\ue5\\textures\\painted_plaster_wall\\ao.jpg"
+    },
+    "marble_01": {
+      "color": "C:\\work\\ue5\\textures\\marble_01\\color.jpg",
+      "normal": "C:\\work\\ue5\\textures\\marble_01\\normal.jpg",
+      "rough": "C:\\work\\ue5\\textures\\marble_01\\rough.jpg",
+      "ao": "C:\\work\\ue5\\textures\\marble_01\\ao.jpg"
+    },
+    "rough_linen": {
+      "color": "C:\\work\\ue5\\textures\\rough_linen\\color.jpg",
+      "normal": "C:\\work\\ue5\\textures\\rough_linen\\normal.jpg",
+      "rough": "C:\\work\\ue5\\textures\\rough_linen\\rough.jpg",
+      "ao": "C:\\work\\ue5\\textures\\rough_linen\\ao.jpg"
+    }
+  },
+  "window_views": {
+    "warsaw_day": "C:\\work\\ue5\\textures\\window_views\\warsaw_day.jpg",
+    "warsaw_night": "C:\\work\\ue5\\textures\\window_views\\warsaw_night.jpg",
+    "warsaw_park_day": "C:\\work\\ue5\\textures\\window_views\\warsaw_park_day.jpg",
+    "warsaw_park_night": "C:\\work\\ue5\\textures\\window_views\\warsaw_park_night.jpg"
+  },
+  "rooms": [
+    {
+      "n": 1,
+      "name": "salon z kuchnią",
+      "m2": 39.68,
+      "outdoor": false
+    },
+    {
+      "n": 2,
+      "name": "sypialnia",
+      "m2": 16.07,
+      "outdoor": false
+    },
+    {
+      "n": 3,
+      "name": "garderoba",
+      "m2": 0.03,
+      "outdoor": false
+    },
+    {
+      "n": 4,
+      "name": "łazienka",
+      "m2": 5.17,
+      "outdoor": false
+    },
+    {
+      "n": 5,
+      "name": "taras",
+      "m2": 9.39,
+      "outdoor": true
+    }
+  ]
+}

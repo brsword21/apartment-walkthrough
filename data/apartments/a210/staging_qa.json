@@ -1,0 +1,53 @@
+{
+  "apt_id": "a210",
+  "mood": "kora_soft_loft",
+  "rooms_staged": [
+    {
+      "name": "salon z kuchnią",
+      "role": "living+kitchen+dining",
+      "m2": 39.68
+    },
+    {
+      "name": "sypialnia",
+      "role": "bedroom",
+      "m2": 16.07
+    },
+    {
+      "name": "łazienka",
+      "role": "bathroom",
+      "m2": 5.17
+    }
+  ],
+  "cached_models_used": 13,
+  "higgsfield_credits_used": 0,
+  "zones_detected": {
+    "kitchen": [
+      1.41,
+      3.52,
+      4.64,
+      6.31
+    ],
+    "sofa": [
+      5.36,
+      1.42,
+      8.25,
+      3.41
+    ],
+    "dining": [
+      5.61,
+      4.39,
+      7.2,
+      6.23
+    ],
+    "tv": [
+      4.16,
+      1.37,
+      4.49,
+      3.66
+    ],
+    "disjoint_verified": true
+  },
+  "botanical_3d_scans": 5,
+  "total_items": 40,
+  "cameras_generated": 6
+}

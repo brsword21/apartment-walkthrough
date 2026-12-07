@@ -1,0 +1,44 @@
+{
+  "building_slug": "sample-building",
+  "building_name": "Sample building (Wola)",
+  "floor": 4,
+  "eye_height_m": 16,
+  "azimuth_deg": 340.0,
+  "direction": "north",
+  "visible_landmarks": [],
+  "prompt_day": "Photorealistic wide panoramic photograph of Warsaw, Poland from 16m above street level (floor 4), looking north. Low floor: eye level just above tree tops, street and facades fill the lower half. Horizon centered vertically, straight verticals, daytime soft natural clouds, no window frame, no reflections.",
+  "resolved_view": {
+    "id": "warsaw_center",
+    "label": "Warsaw Skyline · 7F",
+    "subtitle": "Varso Tower, PKiN & Śródmieście",
+    "day": "data/window_views/warsaw_day.jpg",
+    "night": "data/window_views/warsaw_night.jpg",
+    "floor": 7,
+    "azimuth": 350.0
+  },
+  "sun": {
+    "hour_local": 15.0,
+    "azimuth": 237.4,
+    "elevation": 50.1
+  },
+  "catalog": [
+    {
+      "id": "warsaw_center",
+      "label": "Warsaw Skyline · 7F",
+      "subtitle": "Varso Tower, PKiN & Śródmieście",
+      "day": "data/window_views/warsaw_day.jpg",
+      "night": "data/window_views/warsaw_night.jpg",
+      "floor": 7,
+      "azimuth": 350.0
+    },
+    {
+      "id": "warsaw_park",
+      "label": "Mokotów Park & Skyline · 4F",
+      "subtitle": "Treetops, Modernist Blocks & Horizon",
+      "day": "data/window_views/warsaw_park_day.jpg",
+      "night": "data/window_views/warsaw_park_night.jpg",
+      "floor": 4,
+      "azimuth": 340.0
+    }
+  ]
+}

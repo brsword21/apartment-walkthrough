@@ -1,0 +1,184 @@
+{
+  "apt_id": "a210",
+  "started_at": "2026-12-06T11:40:52Z",
+  "status": "completed",
+  "meta": {
+    "input": "data/apartments/a210/floorplan.pdf",
+    "mood": "kora_soft_loft",
+    "building": "sample-building",
+    "floor": 4,
+    "azimuth": 340.0,
+    "max_credits": 15,
+    "dry_run": false
+  },
+  "credits_used": 0,
+  "credits_cap": 15,
+  "stages": [
+    {
+      "id": "parse",
+      "label": "Parse Floorplan Geometry",
+      "status": "done",
+      "duration_s": 0.0,
+      "summary": "5 rooms (61.0 m²), 4 doors, 23 windows",
+      "details": {
+        "rooms": 5,
+        "indoor_m2": 61.0
+      }
+    },
+    {
+      "id": "stage",
+      "label": "Spatial Staging & Asset Cache",
+      "status": "done",
+      "duration_s": 0.09,
+      "summary": "40 staged objects, 6 hero cameras, 0/15 Higgsfield credits",
+      "details": {
+        "items": 40,
+        "qa": {
+          "apt_id": "a210",
+          "mood": "kora_soft_loft",
+          "rooms_staged": [
+            {
+              "name": "salon z kuchnią",
+              "role": "living+kitchen+dining",
+              "m2": 39.68
+            },
+            {
+              "name": "sypialnia",
+              "role": "bedroom",
+              "m2": 16.07
+            },
+            {
+              "name": "łazienka",
+              "role": "bathroom",
+              "m2": 5.17
+            }
+          ],
+          "cached_models_used": 13,
+          "higgsfield_credits_used": 0,
+          "zones_detected": {
+            "kitchen": [
+              1.41,
+              3.52,
+              4.64,
+              6.31
+            ],
+            "sofa": [
+              5.36,
+              1.42,
+              8.25,
+              3.41
+            ],
+            "dining": [
+              5.61,
+              4.39,
+              7.2,
+              6.23
+            ],
+            "tv": [
+              4.16,
+              1.37,
+              4.49,
+              3.66
+            ],
+            "disjoint_verified": true
+          },
+          "botanical_3d_scans": 5,
+          "total_items": 40,
+          "cameras_generated": 6
+        }
+      }
+    },
+    {
+      "id": "window_view",
+      "label": "Real GPS Window View",
+      "status": "done",
+      "duration_s": 0.28,
+      "summary": "Warsaw Skyline · 7F · Visible: Warsaw skyline",
+      "details": {
+        "building_slug": "sample-building",
+        "building_name": "Sample building (Wola)",
+        "floor": 4,
+        "eye_height_m": 16,
+        "azimuth_deg": 340.0,
+        "direction": "north",
+        "visible_landmarks": [],
+        "prompt_day": "Photorealistic wide panoramic photograph of Warsaw, Poland from 16m above street level (floor 4), looking north. Low floor: eye level just above tree tops, street and facades fill the lower half. Horizon centered vertically, straight verticals, daytime soft natural clouds, no window frame, no reflections.",
+        "resolved_view": {
+          "id": "warsaw_center",
+          "label": "Warsaw Skyline · 7F",
+          "subtitle": "Varso Tower, PKiN & Śródmieście",
+          "day": "data/window_views/warsaw_day.jpg",
+          "night": "data/window_views/warsaw_night.jpg",
+          "floor": 7,
+          "azimuth": 350.0
+        },
+        "sun": {
+          "hour_local": 15.0,
+          "azimuth": 237.4,
+          "elevation": 50.1
+        },
+        "catalog": [
+          {
+            "id": "warsaw_center",
+            "label": "Warsaw Skyline · 7F",
+            "subtitle": "Varso Tower, PKiN & Śródmieście",
+            "day": "data/window_views/warsaw_day.jpg",
+            "night": "data/window_views/warsaw_night.jpg",
+            "floor": 7,
+            "azimuth": 350.0
+          },
+          {
+            "id": "warsaw_park",
+            "label": "Mokotów Park & Skyline · 4F",
+            "subtitle": "Treetops, Modernist Blocks & Horizon",
+            "day": "data/window_views/warsaw_park_day.jpg",
+            "night": "data/window_views/warsaw_park_night.jpg",
+            "floor": 4,
+            "azimuth": 340.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "export_3d",
+      "label": "Modular 3D Shell & Furniture",
+      "status": "done",
+      "duration_s": 112.85,
+      "summary": "10 GLB modules, 4 hinged doors, 124 walk rects",
+      "details": {
+        "modules": [
+          "shell_floor_wood",
+          "shell_floor_bath",
+          "shell_floor_terrace",
+          "shell_walls",
+          "shell_ceiling",
+          "shell_trim",
+          "shell_windows_frame",
+          "shell_windows_glass",
+          "shell_window_backdrop",
+          "furniture"
+        ]
+      }
+    },
+    {
+      "id": "build_ue5",
+      "label": "Headless UE 5.8 Lumen Build",
+      "status": "done",
+      "duration_s": 35.93,
+      "summary": "Built /Game/Maps/Apartment_a210 · 6 floors, 9 walls, 6 sky views",
+      "details": {
+        "map_path": "/Game/Maps/Apartment_a210"
+      }
+    },
+    {
+      "id": "deploy",
+      "label": "Live Pixel Streaming 2 Deploy",
+      "status": "done",
+      "duration_s": 13.49,
+      "summary": "LIVE at 1920x1080@60 H.264 NVENC · Apartment_a210"
+    }
+  ],
+  "error": null,
+  "total_duration_s": 162.65,
+  "finished_at": "2026-12-06T11:43:35Z"
+}

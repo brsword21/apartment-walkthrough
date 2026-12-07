@@ -1,0 +1,6 @@
+Textures: ambientCG (https://ambientcg.com), licence CC0 1.0 (public domain).
+Each folder is one ambientCG material; the folder name is the material id in lower case
+(for example bricks097 = Bricks097). Downscaled to: color 1024 px, normal and roughness 512 px, swatch 96 px.
+
+Exception: cane001 (Viennese cane weave for chairs) was generated procedurally by the project
+authors and is released under the repository licence (MIT).

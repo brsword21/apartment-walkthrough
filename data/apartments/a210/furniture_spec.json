@@ -1,0 +1,425 @@
+{
+ "objects": [
+  {
+   "id": "rug-living",
+   "archetype": "rug",
+   "size": [
+    2.6,
+    0.012,
+    1.9
+   ],
+   "params": {
+    "shape": "rect",
+    "pile": "flat",
+    "tile": 1.9
+   },
+   "materials": {
+    "rug": {
+     "texture": "carpet016",
+     "color": "#9a958f",
+     "keep": 1.0,
+     "res": 1024
+    }
+   }
+  },
+  {
+   "id": "island",
+   "archetype": "kitchen",
+   "size": [
+    1.83,
+    0.92,
+    0.95
+   ],
+   "params": {
+    "peninsula": true,
+    "modules": [
+     {
+      "type": "drawers"
+     },
+     {
+      "type": "doors"
+     },
+     {
+      "type": "drawers"
+     }
+    ],
+    "handles": "bar",
+    "gloss": "matte",
+    "handleColor": "#1a1a1a",
+    "upperHandles": "none"
+   },
+   "materials": {
+    "front": {
+     "texture": "wood066",
+     "color": "#76503a",
+     "keep": 0.85,
+     "res": 1024
+    },
+    "tall": {
+     "texture": "wood066",
+     "color": "#76503a",
+     "keep": 0.85,
+     "res": 1024
+    },
+    "upper": {
+     "texture": null,
+     "color": "#f2f0eb",
+     "roughness": 0.45
+    },
+    "worktop": {
+     "texture": "marble012",
+     "color": "#141312",
+     "keep": 0.25,
+     "roughness": 0.12,
+     "res": 1024
+    },
+    "backsplash": {
+     "texture": "marble012",
+     "color": "#cdc3b4",
+     "keep": 1.0,
+     "roughness": 0.15,
+     "res": 1024
+    }
+   }
+  },
+  {
+   "id": "kitchen-top",
+   "archetype": "kitchen",
+   "size": [
+    1.75,
+    2.88,
+    0.62
+   ],
+   "params": {
+    "modules": [
+     {
+      "type": "hob",
+      "width": 0.6
+     },
+     {
+      "type": "drawers",
+      "width": 0.6
+     },
+     {
+      "type": "doors",
+      "width": 0.55
+     }
+    ],
+    "uppers": [
+     {
+      "type": "doors",
+      "width": 0.6
+     },
+     {
+      "type": "doors"
+     }
+    ],
+    "backsplash": 0.55,
+    "handles": "bar",
+    "gloss": "matte",
+    "handleColor": "#1a1a1a",
+    "upperHandles": "none"
+   },
+   "materials": {
+    "front": {
+     "texture": "wood066",
+     "color": "#76503a",
+     "keep": 0.85,
+     "res": 1024
+    },
+    "tall": {
+     "texture": "wood066",
+     "color": "#76503a",
+     "keep": 0.85,
+     "res": 1024
+    },
+    "upper": {
+     "texture": null,
+     "color": "#f2f0eb",
+     "roughness": 0.45
+    },
+    "worktop": {
+     "texture": "marble012",
+     "color": "#141312",
+     "keep": 0.25,
+     "roughness": 0.12,
+     "res": 1024
+    },
+    "backsplash": {
+     "texture": "marble012",
+     "color": "#cdc3b4",
+     "keep": 1.0,
+     "roughness": 0.15,
+     "res": 1024
+    }
+   }
+  },
+  {
+   "id": "kitchen-right",
+   "archetype": "kitchen",
+   "size": [
+    2.15,
+    2.88,
+    0.62
+   ],
+   "params": {
+    "modules": [
+     {
+      "type": "drawers",
+      "width": 0.5
+     },
+     {
+      "type": "sink",
+      "width": 0.6
+     },
+     {
+      "type": "dishwasher",
+      "width": 0.45
+     },
+     {
+      "type": "fridge",
+      "width": 0.6
+     }
+    ],
+    "backsplash": 0.55,
+    "handles": "bar",
+    "gloss": "matte",
+    "handleColor": "#1a1a1a",
+    "upperHandles": "none"
+   },
+   "materials": {
+    "front": {
+     "texture": "wood066",
+     "color": "#76503a",
+     "keep": 0.85,
+     "res": 1024
+    },
+    "tall": {
+     "texture": "wood066",
+     "color": "#76503a",
+     "keep": 0.85,
+     "res": 1024
+    },
+    "upper": {
+     "texture": null,
+     "color": "#f2f0eb",
+     "roughness": 0.45
+    },
+    "worktop": {
+     "texture": "marble012",
+     "color": "#141312",
+     "keep": 0.25,
+     "roughness": 0.12,
+     "res": 1024
+    },
+    "backsplash": {
+     "texture": "marble012",
+     "color": "#cdc3b4",
+     "keep": 1.0,
+     "roughness": 0.15,
+     "res": 1024
+    }
+   }
+  },
+  {
+   "id": "tv-console",
+   "archetype": "cabinet",
+   "size": [
+    1.8,
+    0.45,
+    0.4
+   ],
+   "params": {
+    "fronts": "drawers",
+    "columns": 3,
+    "rows": 1,
+    "handles": "groove"
+   },
+   "materials": {
+    "body": {
+     "texture": "wood066",
+     "color": "#5b3f2c",
+     "keep": 0.85
+    },
+    "front": {
+     "texture": "wood066",
+     "color": "#5b3f2c",
+     "keep": 0.85
+    }
+   }
+  },
+  {
+   "id": "nightstand",
+   "archetype": "cabinet",
+   "size": [
+    0.45,
+    0.5,
+    0.4
+   ],
+   "params": {
+    "fronts": "drawers",
+    "rows": 2,
+    "columns": 1,
+    "handles": "knob"
+   },
+   "materials": {}
+  },
+  {
+   "id": "wardrobe",
+   "archetype": "cabinet",
+   "size": [
+    1.85,
+    2.88,
+    0.6
+   ],
+   "params": {
+    "fronts": "doors",
+    "columns": 3,
+    "handles": "none"
+   },
+   "materials": {
+    "front": {
+     "texture": null,
+     "color": "#f2f0ec",
+     "roughness": 0.4
+    }
+   }
+  },
+  {
+   "id": "monstera",
+   "archetype": "plant",
+   "size": [
+    0.95,
+    1.45,
+    0.95
+   ],
+   "params": {
+    "species": "monstera"
+   },
+   "materials": {}
+  },
+  {
+   "id": "ficus",
+   "archetype": "plant",
+   "size": [
+    0.6,
+    1.6,
+    0.6
+   ],
+   "params": {
+    "species": "ficus"
+   },
+   "materials": {}
+  },
+  {
+   "id": "strelitzia",
+   "archetype": "plant",
+   "size": [
+    0.5,
+    1.6,
+    0.5
+   ],
+   "params": {
+    "species": "strelitzia"
+   },
+   "materials": {}
+  },
+  {
+   "id": "rug-bed",
+   "archetype": "rug",
+   "size": [
+    2.2,
+    0.012,
+    1.5
+   ],
+   "params": {
+    "shape": "rect",
+    "pile": "shag"
+   },
+   "materials": {
+    "rug": {
+     "color": "#e3ddd2",
+     "res": 1024
+    }
+   }
+  },
+  {
+   "id": "curtain-living",
+   "archetype": "curtain",
+   "size": [
+    4.8,
+    2.86,
+    0.15
+   ],
+   "params": {
+    "panels": 2,
+    "open": 0.85,
+    "sheer": true,
+    "track": "ceiling"
+   },
+   "materials": {
+    "fabric": {
+     "color": "#cbbfb0",
+     "res": 1024
+    },
+    "sheer": {
+     "color": "#f8f6f1",
+     "alpha": 0.32,
+     "roughness": 0.9
+    }
+   }
+  },
+  {
+   "id": "curtain-bed",
+   "archetype": "curtain",
+   "size": [
+    2.3,
+    2.86,
+    0.15
+   ],
+   "params": {
+    "panels": 2,
+    "open": 0.8,
+    "sheer": true,
+    "track": "ceiling"
+   },
+   "materials": {
+    "fabric": {
+     "color": "#cbbfb0",
+     "res": 1024
+    },
+    "sheer": {
+     "color": "#f8f6f1",
+     "alpha": 0.32,
+     "roughness": 0.9
+    }
+   }
+  },
+  {
+   "id": "floor-lamp",
+   "archetype": "lamp",
+   "size": [
+    0.45,
+    1.6,
+    0.45
+   ],
+   "params": {
+    "style": "floor-shade"
+   },
+   "materials": {}
+  },
+  {
+   "id": "table-lamp",
+   "archetype": "lamp",
+   "size": [
+    0.28,
+    0.5,
+    0.28
+   ],
+   "params": {
+    "style": "floor-shade"
+   },
+   "materials": {}
+  }
+ ]
+}
