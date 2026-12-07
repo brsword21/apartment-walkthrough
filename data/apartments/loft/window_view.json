@@ -1,0 +1,145 @@
+{
+  "building_slug": "sample-building",
+  "building_name": "Sample building (Wola)",
+  "floor": 3,
+  "eye_height_m": 12,
+  "azimuth_deg": 95.0,
+  "direction": "east",
+  "visible_landmarks": [
+    {
+      "name": "Varso Tower",
+      "distance_m": 1003,
+      "bearing_deg": 132.2,
+      "offset_deg": 37.2,
+      "side": "right",
+      "height_m": 310,
+      "look": "Varso Tower, a slim glass skyscraper with a tall needle spire",
+      "tile_x": 0.91,
+      "elev_deg": 16.5
+    },
+    {
+      "name": "Mennica Legacy Tower",
+      "distance_m": 468,
+      "bearing_deg": 141.2,
+      "offset_deg": 46.2,
+      "side": "right",
+      "height_m": 140,
+      "look": "Mennica Legacy Tower, a closer glass office tower",
+      "tile_x": 1.0,
+      "elev_deg": 15.3
+    },
+    {
+      "name": "Rondo 1",
+      "distance_m": 815,
+      "bearing_deg": 99.4,
+      "offset_deg": 4.4,
+      "side": "center",
+      "height_m": 192,
+      "look": "Rondo 1 dark glass office tower",
+      "tile_x": 0.55,
+      "elev_deg": 12.4
+    },
+    {
+      "name": "Q22",
+      "distance_m": 683,
+      "bearing_deg": 93.7,
+      "offset_deg": -1.3,
+      "side": "center",
+      "height_m": 155,
+      "look": "Q22 angular faceted glass tower",
+      "tile_x": 0.49,
+      "elev_deg": 11.8
+    },
+    {
+      "name": "Cosmopolitan Twarda 4",
+      "distance_m": 862,
+      "bearing_deg": 85.6,
+      "offset_deg": -9.4,
+      "side": "center",
+      "height_m": 160,
+      "look": "Cosmopolitan Twarda 4, slender residential glass tower with a curved crown",
+      "tile_x": 0.4,
+      "elev_deg": 9.7
+    },
+    {
+      "name": "Palace of Culture and Science",
+      "distance_m": 1288,
+      "bearing_deg": 104.4,
+      "offset_deg": 9.4,
+      "side": "center",
+      "height_m": 237,
+      "look": "the Palace of Culture and Science with its tall spire and clock",
+      "tile_x": 0.6,
+      "elev_deg": 9.9
+    },
+    {
+      "name": "Złota 44",
+      "distance_m": 1054,
+      "bearing_deg": 110.3,
+      "offset_deg": 15.3,
+      "side": "right",
+      "height_m": 192,
+      "look": "Złota 44, sail-shaped curved glass residential tower",
+      "tile_x": 0.67,
+      "elev_deg": 9.7
+    },
+    {
+      "name": "Warsaw Financial Center",
+      "distance_m": 1124,
+      "bearing_deg": 105.4,
+      "offset_deg": 10.4,
+      "side": "center",
+      "height_m": 165,
+      "look": "Warsaw Financial Center, granite-and-glass office tower",
+      "tile_x": 0.62,
+      "elev_deg": 7.7
+    },
+    {
+      "name": "Warsaw Marriott",
+      "distance_m": 1201,
+      "bearing_deg": 131.5,
+      "offset_deg": 36.5,
+      "side": "right",
+      "height_m": 170,
+      "look": "the Marriott tower with rooftop antenna",
+      "tile_x": 0.91,
+      "elev_deg": 7.5
+    }
+  ],
+  "prompt_day": "Photorealistic wide panoramic photograph of Warsaw, Poland from 12m above street level (floor 3), looking east. Low floor: eye level just above tree tops, street and facades fill the lower half. Visible landmarks: Varso Tower, a slim glass skyscraper with a tall needle spire (right, 1003 m); Mennica Legacy Tower, a closer glass office tower (right, 468 m); Rondo 1 dark glass office tower (center, 815 m); Q22 angular faceted glass tower (center, 683 m); Cosmopolitan Twarda 4, slender residential glass tower with a curved crown (center, 862 m); the Palace of Culture and Science with its tall spire and clock (center, 1288 m); Złota 44, sail-shaped curved glass residential tower (right, 1054 m); Warsaw Financial Center, granite-and-glass office tower (center, 1124 m); the Marriott tower with rooftop antenna (right, 1201 m). Horizon centered vertically, straight verticals, daytime soft natural clouds, no window frame, no reflections.",
+  "resolved_view": {
+    "id": "warsaw_center",
+    "label": "Sample building (Wola) · 3F",
+    "subtitle": "Varso Tower, Mennica Legacy Tower, Rondo 1",
+    "day": "data/apartments/loft/window_views/warsaw_day.jpg",
+    "night": "data/apartments/loft/window_views/warsaw_night.jpg",
+    "floor": 3,
+    "azimuth": 95.0,
+    "apartment_specific": true
+  },
+  "sun": {
+    "hour_local": 15.0,
+    "azimuth": 237.4,
+    "elevation": 50.1
+  },
+  "catalog": [
+    {
+      "id": "warsaw_center",
+      "label": "Warsaw Skyline · 7F",
+      "subtitle": "Varso Tower, PKiN & Śródmieście",
+      "day": "data/window_views/warsaw_day.jpg",
+      "night": "data/window_views/warsaw_night.jpg",
+      "floor": 7,
+      "azimuth": 350.0
+    },
+    {
+      "id": "warsaw_park",
+      "label": "Mokotów Park & Skyline · 4F",
+      "subtitle": "Treetops, Modernist Blocks & Horizon",
+      "day": "data/window_views/warsaw_park_day.jpg",
+      "night": "data/window_views/warsaw_park_night.jpg",
+      "floor": 4,
+      "azimuth": 340.0
+    }
+  ]
+}

@@ -1,0 +1,1182 @@
+{
+  "apt_id": "loft",
+  "map_path": "/Game/Maps/Apartment_loft",
+  "mood": "milanese",
+  "default_floor": "travertine_sand",
+  "default_wall": "linen_taupe",
+  "floor_presets": [
+    {
+      "id": "oak_natural",
+      "label": "Natural Oak",
+      "tex_key": "laminate_floor_02",
+      "tint": [
+        0.72,
+        0.65,
+        0.56,
+        1.0
+      ],
+      "rough_mult": 0.8,
+      "uv_scale": 1.0,
+      "specular": 0.48,
+      "swatch": "#C8A982",
+      "mi_path": "/Game/Materials/Instances/MI_Floor_oak_natural.MI_Floor_oak_natural"
+    },
+    {
+      "id": "oak_warm_parquet",
+      "label": "Warm Honey Oak",
+      "tex_key": "wood_floor",
+      "tint": [
+        0.66,
+        0.49,
+        0.34,
+        1.0
+      ],
+      "rough_mult": 0.74,
+      "uv_scale": 1.0,
+      "specular": 0.52,
+      "swatch": "#B58454",
+      "mi_path": "/Game/Materials/Instances/MI_Floor_oak_warm_parquet.MI_Floor_oak_warm_parquet"
+    },
+    {
+      "id": "walnut_dark",
+      "label": "Smoked Walnut",
+      "tex_key": "wood_floor",
+      "tint": [
+        0.15,
+        0.095,
+        0.06,
+        1.0
+      ],
+      "rough_mult": 0.68,
+      "uv_scale": 1.1,
+      "specular": 0.56,
+      "swatch": "#4E3426",
+      "mi_path": "/Game/Materials/Instances/MI_Floor_walnut_dark.MI_Floor_walnut_dark"
+    },
+    {
+      "id": "ash_scandi",
+      "label": "Bleached Scandi Ash",
+      "tex_key": "white_oak_veneer",
+      "tint": [
+        0.82,
+        0.78,
+        0.72,
+        1.0
+      ],
+      "rough_mult": 0.86,
+      "uv_scale": 1.0,
+      "specular": 0.42,
+      "swatch": "#DDD2C2",
+      "mi_path": "/Game/Materials/Instances/MI_Floor_ash_scandi.MI_Floor_ash_scandi"
+    },
+    {
+      "id": "travertine_sand",
+      "label": "Warm Travertine",
+      "tex_key": "marble_01",
+      "tint": [
+        0.82,
+        0.77,
+        0.7,
+        1.0
+      ],
+      "rough_mult": 0.42,
+      "uv_scale": 0.65,
+      "specular": 0.46,
+      "swatch": "#D5C8B7",
+      "mi_path": "/Game/Materials/Instances/MI_Floor_travertine_sand.MI_Floor_travertine_sand"
+    },
+    {
+      "id": "microcement",
+      "label": "Architectural Microcement",
+      "tex_key": "smooth_concrete_floor",
+      "tint": [
+        0.46,
+        0.45,
+        0.43,
+        1.0
+      ],
+      "rough_mult": 0.6,
+      "uv_scale": 0.85,
+      "specular": 0.56,
+      "swatch": "#98958E",
+      "mi_path": "/Game/Materials/Instances/MI_Floor_microcement.MI_Floor_microcement"
+    }
+  ],
+  "wall_presets": [
+    {
+      "id": "archviz_white",
+      "label": "Warm ArchViz White",
+      "rgb_linear": [
+        0.66,
+        0.64,
+        0.6,
+        1.0
+      ],
+      "roughness": 0.86,
+      "swatch": "#EFECE6",
+      "mi_path": "/Game/Materials/Instances/MI_Wall_archviz_white.MI_Wall_archviz_white"
+    },
+    {
+      "id": "soft_greige",
+      "label": "Soft Greige",
+      "rgb_linear": [
+        0.42,
+        0.39,
+        0.35,
+        1.0
+      ],
+      "roughness": 0.85,
+      "swatch": "#C6BEB2",
+      "mi_path": "/Game/Materials/Instances/MI_Wall_soft_greige.MI_Wall_soft_greige"
+    },
+    {
+      "id": "taupe_cashmere",
+      "label": "Milanese Taupe",
+      "rgb_linear": [
+        0.31,
+        0.25,
+        0.2,
+        1.0
+      ],
+      "roughness": 0.86,
+      "swatch": "#9E8D7F",
+      "mi_path": "/Game/Materials/Instances/MI_Wall_taupe_cashmere.MI_Wall_taupe_cashmere"
+    },
+    {
+      "id": "linen_taupe",
+      "label": "Taupe Linen Wallcovering",
+      "rgb_linear": [
+        0.4,
+        0.355,
+        0.31,
+        1.0
+      ],
+      "roughness": 0.92,
+      "swatch": "#A89C90",
+      "tex_key": "rough_linen",
+      "tex_blend": 1.0,
+      "tex_gain": 2.3,
+      "normal_strength": 1.0,
+      "uv_scale": 1.5,
+      "mi_path": "/Game/Materials/Instances/MI_Wall_linen_taupe.MI_Wall_linen_taupe"
+    },
+    {
+      "id": "linen_sand",
+      "label": "Sand Linen Wallcovering",
+      "rgb_linear": [
+        0.58,
+        0.52,
+        0.45,
+        1.0
+      ],
+      "roughness": 0.92,
+      "swatch": "#CBBFAE",
+      "tex_key": "rough_linen",
+      "tex_blend": 0.9,
+      "tex_gain": 2.1,
+      "normal_strength": 1.0,
+      "uv_scale": 3.2,
+      "mi_path": "/Game/Materials/Instances/MI_Wall_linen_sand.MI_Wall_linen_sand"
+    },
+    {
+      "id": "warm_cashmere",
+      "label": "Warm Cashmere",
+      "rgb_linear": [
+        0.5,
+        0.43,
+        0.36,
+        1.0
+      ],
+      "roughness": 0.85,
+      "swatch": "#D3C2AE",
+      "mi_path": "/Game/Materials/Instances/MI_Wall_warm_cashmere.MI_Wall_warm_cashmere"
+    },
+    {
+      "id": "sage_mist",
+      "label": "Sage Mist",
+      "rgb_linear": [
+        0.24,
+        0.32,
+        0.25,
+        1.0
+      ],
+      "roughness": 0.86,
+      "swatch": "#94A895",
+      "mi_path": "/Game/Materials/Instances/MI_Wall_sage_mist.MI_Wall_sage_mist"
+    },
+    {
+      "id": "nordic_blue",
+      "label": "Nordic Slate Blue",
+      "rgb_linear": [
+        0.18,
+        0.25,
+        0.34,
+        1.0
+      ],
+      "roughness": 0.84,
+      "swatch": "#7F97AE",
+      "mi_path": "/Game/Materials/Instances/MI_Wall_nordic_blue.MI_Wall_nordic_blue"
+    },
+    {
+      "id": "charcoal_accent",
+      "label": "Deep Charcoal",
+      "rgb_linear": [
+        0.055,
+        0.058,
+        0.064,
+        1.0
+      ],
+      "roughness": 0.8,
+      "swatch": "#34373C",
+      "mi_path": "/Game/Materials/Instances/MI_Wall_charcoal_accent.MI_Wall_charcoal_accent"
+    }
+  ],
+  "actors": {
+    "floor_wood_components": [
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.StaticMeshActor_0.StaticMeshComponent0"
+    ],
+    "walls_components": [
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.StaticMeshActor_3.StaticMeshComponent0"
+    ],
+    "window_backdrop_components": [
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.StaticMeshActor_8.StaticMeshComponent0"
+    ],
+    "ceiling_actors": [
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.StaticMeshActor_4"
+    ],
+    "sun": "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.DirectionalLight_0",
+    "sun_component": "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.DirectionalLight_0.LightComponent0",
+    "post_process": "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.PostProcessVolume_0",
+    "cine_cam": "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.CineCameraActor_0",
+    "cine_cam_component": "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.CineCameraActor_0.CameraComponent"
+  },
+  "doors": [
+    {
+      "id": "door_0",
+      "label": "Door 0",
+      "actor_path": "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.StaticMeshActor_10",
+      "hinge_ue": [
+        -550.0,
+        122.0,
+        0.0
+      ],
+      "closed_yaw": -90.0,
+      "open_yaw": -18.0,
+      "is_open": false
+    },
+    {
+      "id": "door_1",
+      "label": "Door 1",
+      "actor_path": "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.StaticMeshActor_11",
+      "hinge_ue": [
+        -282.0,
+        210.0,
+        0.0
+      ],
+      "closed_yaw": 90.0,
+      "open_yaw": 18.0,
+      "is_open": true
+    },
+    {
+      "id": "door_2",
+      "label": "Door 2",
+      "actor_path": "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.StaticMeshActor_12",
+      "hinge_ue": [
+        -405.0,
+        -223.0,
+        0.0
+      ],
+      "closed_yaw": 0.0,
+      "open_yaw": 72.0,
+      "is_open": true
+    }
+  ],
+  "lights": {
+    "ceiling": [
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_0.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_1.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_2.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_3.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_4.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_5.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_6.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_7.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_8.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_9.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_10.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_11.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_12.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_13.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_14.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_15.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_16.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_17.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.SpotLight_18.LightComponent0"
+    ],
+    "kitchen": [
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.RectLight_0.LightComponent0"
+    ],
+    "accent": [
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.PointLight_0.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.PointLight_1.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.PointLight_2.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.PointLight_3.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.PointLight_4.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.PointLight_5.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.PointLight_6.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.PointLight_7.LightComponent0",
+      "/Game/Maps/Apartment_loft.Apartment_loft:PersistentLevel.PointLight_8.LightComponent0"
+    ]
+  },
+  "cameras": [
+    {
+      "name": "hero_living",
+      "label": "Hero Living",
+      "location": [
+        130.0,
+        -460.0,
+        144.0
+      ],
+      "rotation": [
+        -3.12,
+        104.56,
+        0.0
+      ],
+      "lens_mm": 18.0,
+      "dof_macro": false,
+      "focus_distance_cm": 478.0,
+      "aperture": 5.6
+    },
+    {
+      "name": "hero_dining",
+      "label": "Hero Dining",
+      "location": [
+        245.0,
+        -283.0,
+        142.0
+      ],
+      "rotation": [
+        -3.68,
+        -171.77,
+        0.0
+      ],
+      "lens_mm": 18.0,
+      "dof_macro": false,
+      "focus_distance_cm": 420.2,
+      "aperture": 5.6
+    },
+    {
+      "name": "hero_kitchen",
+      "label": "Hero Kitchen",
+      "location": [
+        235.0,
+        47.0,
+        144.0
+      ],
+      "rotation": [
+        -3.9,
+        -141.05,
+        0.0
+      ],
+      "lens_mm": 18.0,
+      "dof_macro": false,
+      "focus_distance_cm": 470.4,
+      "aperture": 5.6
+    },
+    {
+      "name": "match_sofa",
+      "label": "Match Sofa",
+      "location": [
+        -125.0,
+        -108.0,
+        138.0
+      ],
+      "rotation": [
+        -3.37,
+        41.42,
+        0.0
+      ],
+      "lens_mm": 18.0,
+      "dof_macro": false,
+      "focus_distance_cm": 340.7,
+      "aperture": 5.6
+    },
+    {
+      "name": "hero_bed",
+      "label": "Hero Bed",
+      "location": [
+        85.0,
+        184.0,
+        140.0
+      ],
+      "rotation": [
+        -7.35,
+        88.85,
+        0.0
+      ],
+      "lens_mm": 18.0,
+      "dof_macro": false,
+      "focus_distance_cm": 250.1,
+      "aperture": 5.6
+    },
+    {
+      "name": "match_bed",
+      "label": "Match Bed",
+      "location": [
+        -90.0,
+        242.0,
+        140.0
+      ],
+      "rotation": [
+        -5.45,
+        24.12,
+        0.0
+      ],
+      "lens_mm": 18.0,
+      "dof_macro": false,
+      "focus_distance_cm": 368.7,
+      "aperture": 5.6
+    },
+    {
+      "name": "hero_bath_a",
+      "label": "Hero Bath A",
+      "location": [
+        -310.0,
+        327.0,
+        144.0
+      ],
+      "rotation": [
+        -6.64,
+        -139.54,
+        0.0
+      ],
+      "lens_mm": 16.0,
+      "dof_macro": false,
+      "focus_distance_cm": 224.9,
+      "aperture": 5.6
+    },
+    {
+      "name": "hero_wc",
+      "label": "Hero Wc",
+      "location": [
+        -448.0,
+        -242.0,
+        144.0
+      ],
+      "rotation": [
+        -7.66,
+        -19.65,
+        0.0
+      ],
+      "lens_mm": 16.0,
+      "dof_macro": false,
+      "focus_distance_cm": 150.0,
+      "aperture": 5.6
+    },
+    {
+      "name": "macro_table_detail",
+      "label": "Macro Table Detail",
+      "location": [
+        7.0,
+        -383.0,
+        107.0
+      ],
+      "rotation": [
+        -12.88,
+        27.9,
+        0.0
+      ],
+      "lens_mm": 65.0,
+      "dof_macro": true,
+      "focus_distance_cm": 98.7,
+      "aperture": 1.8
+    }
+  ],
+  "rooms": [
+    {
+      "n": 1,
+      "name": "pok. dzienny z aneksem kuch.",
+      "m2": 58.15,
+      "outdoor": false
+    },
+    {
+      "n": 2,
+      "name": "garderoba",
+      "m2": 2.87,
+      "outdoor": false
+    },
+    {
+      "n": 3,
+      "name": "łazienka",
+      "m2": 5.33,
+      "outdoor": false
+    },
+    {
+      "n": 4,
+      "name": "wc",
+      "m2": 1.99,
+      "outdoor": false
+    },
+    {
+      "n": 5,
+      "name": "przedpokój",
+      "m2": 4.5,
+      "outdoor": false
+    },
+    {
+      "n": 6,
+      "name": "loggia",
+      "m2": 17.03,
+      "outdoor": true
+    }
+  ],
+  "sun_scale": 9.333,
+  "sun_azimuth_offset": 100.0,
+  "window_view_mis": {
+    "warsaw_center_day": "/Game/Materials/Instances/MI_Window_warsaw_center_day_loft.MI_Window_warsaw_center_day_loft",
+    "warsaw_center_golden": "/Game/Materials/Instances/MI_Window_warsaw_center_golden_loft.MI_Window_warsaw_center_golden_loft",
+    "warsaw_center_night": "/Game/Materials/Instances/MI_Window_warsaw_center_night_loft.MI_Window_warsaw_center_night_loft",
+    "warsaw_park_day": "/Game/Materials/Instances/MI_Window_warsaw_park_day_loft.MI_Window_warsaw_park_day_loft",
+    "warsaw_park_golden": "/Game/Materials/Instances/MI_Window_warsaw_park_golden_loft.MI_Window_warsaw_park_golden_loft",
+    "warsaw_park_night": "/Game/Materials/Instances/MI_Window_warsaw_park_night_loft.MI_Window_warsaw_park_night_loft"
+  },
+  "default_window_view": "warsaw_center",
+  "walk_rects_ue": [
+    [
+      -208.0,
+      -504.0,
+      244.0,
+      -502.0
+    ],
+    [
+      -210.0,
+      -502.0,
+      246.0,
+      -474.0
+    ],
+    [
+      -210.0,
+      -474.0,
+      248.0,
+      -446.0
+    ],
+    [
+      -272.0,
+      -446.0,
+      -216.0,
+      -444.0
+    ],
+    [
+      -212.0,
+      -446.0,
+      314.0,
+      -444.0
+    ],
+    [
+      318.0,
+      -446.0,
+      320.0,
+      -444.0
+    ],
+    [
+      318.0,
+      442.0,
+      320.0,
+      444.0
+    ],
+    [
+      -274.0,
+      -444.0,
+      320.0,
+      -342.0
+    ],
+    [
+      -274.0,
+      -340.0,
+      320.0,
+      -162.0
+    ],
+    [
+      -274.0,
+      -160.0,
+      320.0,
+      -116.0
+    ],
+    [
+      -274.0,
+      -114.0,
+      320.0,
+      -54.0
+    ],
+    [
+      -274.0,
+      -44.0,
+      320.0,
+      -42.0
+    ],
+    [
+      -274.0,
+      144.0,
+      320.0,
+      178.0
+    ],
+    [
+      -274.0,
+      332.0,
+      320.0,
+      364.0
+    ],
+    [
+      -274.0,
+      366.0,
+      320.0,
+      442.0
+    ],
+    [
+      -288.0,
+      -342.0,
+      320.0,
+      -340.0
+    ],
+    [
+      -272.0,
+      -162.0,
+      320.0,
+      -160.0
+    ],
+    [
+      -272.0,
+      178.0,
+      320.0,
+      332.0
+    ],
+    [
+      -276.0,
+      -116.0,
+      320.0,
+      -114.0
+    ],
+    [
+      -276.0,
+      -42.0,
+      320.0,
+      -22.0
+    ],
+    [
+      -276.0,
+      22.0,
+      320.0,
+      130.0
+    ],
+    [
+      -276.0,
+      364.0,
+      320.0,
+      366.0
+    ],
+    [
+      -260.0,
+      -54.0,
+      320.0,
+      -44.0
+    ],
+    [
+      -276.0,
+      -22.0,
+      264.0,
+      -20.0
+    ],
+    [
+      -276.0,
+      20.0,
+      264.0,
+      22.0
+    ],
+    [
+      276.0,
+      -22.0,
+      320.0,
+      -20.0
+    ],
+    [
+      -276.0,
+      -20.0,
+      258.0,
+      -18.0
+    ],
+    [
+      280.0,
+      -20.0,
+      320.0,
+      -18.0
+    ],
+    [
+      280.0,
+      18.0,
+      320.0,
+      20.0
+    ],
+    [
+      -276.0,
+      -18.0,
+      256.0,
+      -16.0
+    ],
+    [
+      -276.0,
+      16.0,
+      256.0,
+      18.0
+    ],
+    [
+      284.0,
+      -18.0,
+      320.0,
+      -16.0
+    ],
+    [
+      284.0,
+      16.0,
+      320.0,
+      18.0
+    ],
+    [
+      -276.0,
+      -16.0,
+      254.0,
+      -14.0
+    ],
+    [
+      -276.0,
+      14.0,
+      254.0,
+      16.0
+    ],
+    [
+      286.0,
+      -16.0,
+      320.0,
+      -14.0
+    ],
+    [
+      286.0,
+      14.0,
+      320.0,
+      16.0
+    ],
+    [
+      -276.0,
+      -14.0,
+      252.0,
+      -12.0
+    ],
+    [
+      -276.0,
+      10.0,
+      252.0,
+      14.0
+    ],
+    [
+      288.0,
+      -14.0,
+      320.0,
+      -10.0
+    ],
+    [
+      288.0,
+      10.0,
+      320.0,
+      14.0
+    ],
+    [
+      -276.0,
+      -12.0,
+      250.0,
+      -6.0
+    ],
+    [
+      -276.0,
+      6.0,
+      250.0,
+      10.0
+    ],
+    [
+      290.0,
+      -10.0,
+      320.0,
+      -6.0
+    ],
+    [
+      290.0,
+      4.0,
+      320.0,
+      10.0
+    ],
+    [
+      -276.0,
+      -6.0,
+      248.0,
+      6.0
+    ],
+    [
+      292.0,
+      -6.0,
+      320.0,
+      4.0
+    ],
+    [
+      -276.0,
+      18.0,
+      260.0,
+      20.0
+    ],
+    [
+      274.0,
+      20.0,
+      320.0,
+      22.0
+    ],
+    [
+      -276.0,
+      130.0,
+      198.0,
+      132.0
+    ],
+    [
+      200.0,
+      130.0,
+      320.0,
+      132.0
+    ],
+    [
+      -274.0,
+      132.0,
+      -124.0,
+      134.0
+    ],
+    [
+      224.0,
+      132.0,
+      320.0,
+      142.0
+    ],
+    [
+      -254.0,
+      134.0,
+      -124.0,
+      142.0
+    ],
+    [
+      -254.0,
+      142.0,
+      212.0,
+      144.0
+    ],
+    [
+      214.0,
+      142.0,
+      320.0,
+      144.0
+    ],
+    [
+      -274.0,
+      442.0,
+      316.0,
+      444.0
+    ],
+    [
+      -274.0,
+      444.0,
+      314.0,
+      446.0
+    ],
+    [
+      -274.0,
+      446.0,
+      248.0,
+      502.0
+    ],
+    [
+      -272.0,
+      502.0,
+      248.0,
+      504.0
+    ],
+    [
+      -212.0,
+      504.0,
+      -136.0,
+      506.0
+    ],
+    [
+      -72.0,
+      504.0,
+      -56.0,
+      506.0
+    ],
+    [
+      -6.0,
+      504.0,
+      -4.0,
+      506.0
+    ],
+    [
+      186.0,
+      504.0,
+      190.0,
+      506.0
+    ],
+    [
+      236.0,
+      504.0,
+      246.0,
+      506.0
+    ],
+    [
+      -472.0,
+      -222.0,
+      -438.0,
+      -212.0
+    ],
+    [
+      -292.0,
+      -222.0,
+      -286.0,
+      -212.0
+    ],
+    [
+      -472.0,
+      -212.0,
+      -286.0,
+      -154.0
+    ],
+    [
+      -472.0,
+      -152.0,
+      -286.0,
+      -114.0
+    ],
+    [
+      -470.0,
+      -154.0,
+      -286.0,
+      -152.0
+    ],
+    [
+      -472.0,
+      -114.0,
+      -304.0,
+      -54.0
+    ],
+    [
+      -540.0,
+      146.0,
+      -460.0,
+      148.0
+    ],
+    [
+      -458.0,
+      146.0,
+      -446.0,
+      148.0
+    ],
+    [
+      -444.0,
+      146.0,
+      -302.0,
+      148.0
+    ],
+    [
+      -298.0,
+      146.0,
+      -290.0,
+      148.0
+    ],
+    [
+      -540.0,
+      148.0,
+      -288.0,
+      156.0
+    ],
+    [
+      -548.0,
+      156.0,
+      -288.0,
+      178.0
+    ],
+    [
+      -548.0,
+      178.0,
+      -290.0,
+      312.0
+    ],
+    [
+      -546.0,
+      312.0,
+      -290.0,
+      314.0
+    ],
+    [
+      -488.0,
+      314.0,
+      -290.0,
+      332.0
+    ],
+    [
+      -488.0,
+      332.0,
+      -288.0,
+      342.0
+    ],
+    [
+      -488.0,
+      346.0,
+      -288.0,
+      362.0
+    ],
+    [
+      -486.0,
+      342.0,
+      -290.0,
+      346.0
+    ],
+    [
+      -486.0,
+      362.0,
+      -288.0,
+      364.0
+    ],
+    [
+      -290.0,
+      364.0,
+      -286.0,
+      366.0
+    ],
+    [
+      -470.0,
+      -340.0,
+      -288.0,
+      -338.0
+    ],
+    [
+      -472.0,
+      -338.0,
+      -288.0,
+      -312.0
+    ],
+    [
+      -472.0,
+      -310.0,
+      -288.0,
+      -308.0
+    ],
+    [
+      -472.0,
+      -306.0,
+      -288.0,
+      -266.0
+    ],
+    [
+      -472.0,
+      -264.0,
+      -288.0,
+      -262.0
+    ],
+    [
+      -472.0,
+      -260.0,
+      -288.0,
+      -234.0
+    ],
+    [
+      -472.0,
+      -312.0,
+      -290.0,
+      -310.0
+    ],
+    [
+      -472.0,
+      -308.0,
+      -290.0,
+      -306.0
+    ],
+    [
+      -472.0,
+      -266.0,
+      -290.0,
+      -264.0
+    ],
+    [
+      -472.0,
+      -262.0,
+      -290.0,
+      -260.0
+    ],
+    [
+      -474.0,
+      -234.0,
+      -470.0,
+      -232.0
+    ],
+    [
+      -412.0,
+      -234.0,
+      -318.0,
+      -232.0
+    ],
+    [
+      -474.0,
+      -232.0,
+      -472.0,
+      -222.0
+    ],
+    [
+      -410.0,
+      -232.0,
+      -320.0,
+      -230.0
+    ],
+    [
+      -546.0,
+      -44.0,
+      -288.0,
+      -42.0
+    ],
+    [
+      -548.0,
+      -42.0,
+      -286.0,
+      -10.0
+    ],
+    [
+      -540.0,
+      -10.0,
+      -286.0,
+      132.0
+    ]
+  ],
+  "walk_grid": {
+    "origin_ue": [
+      -608.0,
+      -564.0
+    ],
+    "cell_cm": 4.0,
+    "w": 295,
+    "h": 283,
+    "body_cm": 20.0,
+    "bits": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB///+AAAAAAAAAAAAHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA////4AAAAAAAAAAAfgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf////////////////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP////////////////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH////////////////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/////////////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//////+AD+QL+QJ//gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//////4AAIAAIAAH/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/////4AAAAAAAAB/4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/////8AAAAAAAAA/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH/////+AAAAAAAAAf+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/////+AAAAAAAAAH4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB/////+AAAAAAAAADYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH/////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/////4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB/////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH/////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB/////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf////4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB/////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP////4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB/////AAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/////gAAAAAAAAAAAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf////wAAAAAAAAAADAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAP////4AAAAAAAAAABwA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAH////8AAAAAAAAAAA/D+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAH////+AAAAAAAAAAAf//gAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/////AAAAAAAAAAAP//wAAAAAAAAAAAAAAAAAAAAHgAAAAAAB/////gAAAAAAAAAAH//4AAAAAAAAAAAAAAAAAAAADwAAAAAAA/////wAAAAAAAAAAD//+AAAAAAAAAAAAAAAAAAAAB4AAAAAAAf////4AAAAAAAAAAB///4AAAAAAAAAAAAAAAAAAAAcAAAAAAAP////8AAAAAAAAAAA///8AAAAAAAAAAAAAAAAAAAAOAAAAAAAH////+AAAAAAAAAAAf//+AAAAAAAAAAAAAAAAAAAAHAAAAAAAD/////AAAAAAAAAAAP///AAAAAAAAAAAAAAAAAAAADgAAAAAAB/////gAAAAAAAAAAH///gAAAAAAAAAAAAAAAAAAABwAAAAAAA/////wAAAAAAAAAAD///wAAAAAAAAAAAAAAAAAAAA4AAAAAAAf////8AAAAAAAAAAD///4AAAAAAAAAAAAAAAAAAAAcAAAAAAAP////+AAAAAAAAAAB///8AAAAAAAAAAAAAAAAAAAAeAAAAAAAH/////AAAAAAAAAAA///+AAAAAAAAAAAAAAAAAAAAPAAAAAAAD/////wAAAAAAAAAA////AAAAAAAAAAAAAAAAAAAAHgAAAAAAB/////8AAAAAAAAAA////gAAAAAAAAAAAAAAAAAAAHwAAAAAAA/////+AAAAAAAAAAf///wAIAAAAAAAAAAAAAAAAAH4AAAAAAAf/////AAAAAAAAAAP///4AEAAAAAAAAAAAAAAAAAAcAAAAAAAP/////gAAAAAAAAAP///8ADAAAAAAAAAAAAAAAAAAGAAAAAAAH/////4AAAAAAAAAH///+ABwAAAQAAAAAAAAAAAAADAAAAAAAD/////8AAAAAAAAAD////AA8AAAYAAAAAAAAAAAAABgAAAAAAB/////2AAAAAAAAAD////gAfAAAcAAAAAAAAAAAAAAQAAAAAAA/////AAAAAAAAAAAD///wAPwAA+AAAAAAAAAAAAAAIAAAAAAAf///8AAAAAAAAAAAAP//wAD+AB/AAAAAAAAAAAAAAGAAAAAAAP///8AAAAAAAAAAAAD//4AB/4H/gAAAAAAAAAAAAADAAAAAAAH///8AAAAAAAAAAAAA//+AB////wAAAAAAAAAAAAABgAAAAAAD//h+AAAAAAAAAAAAAf//AA////4AAAAAAAAAAAAAB4AAAAAAB/+AHAAAAAAAAAAAAAP//gAf///8AAAAAAAAAAAAAA/gAAAAAA/+ABAAAAAAAAAAAAAD//4Af///+AAAAAAAAAAAAAAf4AAAAAAf/AAAAAAAAAAAAAAAB///h/////AAAAAAAAAAAAAAH+AAAAAAP/gAAAAAAAAAAAAAAA/////////gAAAAAAAAAAAAAD/4AAAAAH/gAAAAAAAAAAAAAAAf////////wAAAAAAAAAAB/AB//8AAAAD/wAAAAAAAAAAAAAAAP////////4AAAAAAAAAAA/gAf/+AAAAB/4AAAAAAAAAAAAAAAH////////8AAAAAAAAAAAf4AP//AAAAA/+AAAAAAAAAAAAAAAD////////+AAAAAAAAAAAP8AH//gAAAAf/AAAAAAAAAAAAAAAB/////////AAAAAAAAAAAH+AB//wAAAAH/gAAAAAAAAAAAAAAA/////////gAAAAAAAAAAD/gA//4AAAAB/4AAAAAAAAAAAAAAAf////////wAAAAAAAAAAB/wAf/+AAAAA/8AAAAAAAAAAAAAAAP////////4AAAAAAAAAAA/4AH//AAAAAf8AAAAAAAAAAAAAAAH////////8AAAAAAAAAAAf+AD//AAAAAH8AAAAAAAAAAAAAAAD////////+AAAAAAAAAAAP/AB//wAAAAD8AAAAAAAAAAAAAAAB/////////AAAAAAAAAAAH/gAf/4AAAAB+AAAAAAAAAAAAAAAA/////////gAAAAAAAAAAD/4AP/8AAAAA/AAAAAAAAAAAAAAAAf////////wAAAAAAAAAAB/8AP/+AAAAAfAAAAAAAAAAAAAAAAP//8H////wAAAAAAAAAAA/+AH//AAAAAPgAAAAAAAAAAAAAAAH//wAf///4AAAAAAAAAAAf/gD//AAAAAHwAAAAAAAAAAAAAAAD//wAH///4AAAAAAAAAAAP/4D//wAAAADwAAAAAAAAAAAAAAAB//4AD///8AAAAAAAAAAAH//v//4AAAAB4AAAAAAAAAAAAAAAA//8AB///+AAAAAAAAAAAD/////gAAAAA8AAAAAAAAAAAAAAAAf/8AAf//+AAAAAAAAAAAB/////gAAAAAfAAAAAAAAAAAAAAAAP/+AAP///AAAAAAAAAAAA/////wAAAAAPgAAAAAAAAAAAAAAAH//gAP///gAAAAAAAAAAAf////4AAAAAPwAAAAAAAAAAAAAAAD//wAH///4AAAAAAAAAAAP////4AAAAAH8AAAAAAAAAAAAAAAB//4AD///8AAAAAAAAAAAH////8AAAAAD+AAAAAAAAAAAAAAAA//8AB///+AAAAAAAAAAAD////+AAAAAD/gAAAAAAAAAAAAAAAf/+AA////gAAAAAAAAAAB/////AAAAAD/wAAAAAAAAAAAAAAAP//AAf///4AAAAAAAAAAA/////AAAAAB/8AAAAAAAAAAAAAAAH//gAP///8AAAAAAAAAAAf////wAAAAA//gAAAAAAAAAAAAAAD//wAH///+AAAAAAAAAAAP////4AAAAAf/+AgAAAAAAAAAAAAB//4AD////AAAAAAAAAAAH////4AAAAAP///wAAAAAAAAAAAAA//8AB////gAAAAAAAAAAD////8AAAAAH///wAAAAAAAAAAAAAf/+AA////wAAAAAAAAAAB////+AAAAAD///gAAAAAAAAAAAAAf//AAf///4AAAAAAAAAAAAD///gAAAAB///gAAAAAAAAAAAAAP//gAP///8AAAAAAAAAAAAAP//wAAAAA///gAAAAAAAAAAAAAH//wAH///+AAAAAAAAAAAAAD//4AAAAAf//gAAAAAAAAAAAAAH//4AD////AAAAAAAAAAAAAB//8AAAAAP//gAAAAAAAAAAAAAH//8AB////gAAAAAAAAAAAAA//+AAAAAH//wAAAAAAAAAAAAAf//+AA////gAAAAAAAAAAAAAP/+AAAAAD//wAAAAAAAAAAAH/////AAf///wAAAAAAAAAAAAAH//AAAAAD//4AAAAAAAAAAAB/////gAP///4AAAAAAAAAAAAAD//gAAAAB//4AAAAAAAAAAAA/////wAH///4AAAAAAAAAAAAAB//wAAAAA//8AAAAAAAAAAAAP////4AD///8AAAAAAAAAAAAAB//8AAAAA//+AAAAAAAAAAAAD////8AB///+AAAAAAAAAAAAAA//+AAAAD//+AAAAAAAAAAAAB////+AAf///AAAAAAAAAAAAAAf/4AAB/////AAAAAAAAAAAAA//+ADAAP///AAAAAAAAAAAAAAf/4AAB/////gAAAAAAAAAAAAP/4AAAAH///gAAAAAAAAAAAAB//8AAH/////wAAAABAAAAAAAH/4AAAAH///wAAAAAAAAAAH////+AA//////4AAAAAgAAAAAAD/8AAAAD///wAAAAAAAAAAD////+AAf/////8AAAAAQAAAAAAB/+AAAAB///wAAAAAAAAAAB/////AAH/////+AAAAAMAAAAAAAf+AAAAB///4AAAAAAAAAAAf////gAD//////gAAAAGAAAAAAAP/AAAAB///8AAAAAAAAAAAf////4AB//////wAAAAHAAAAAAAH/gAAAA///8AAAAAAAAAAAP////8AB//////4AAAADwAAAAAAD/wAAAAP//+AAAAAAAAAAAH////+AA//////+AAAAB8AAAAAAD/4AAAAH///gAAAAAAAAAAD/////gAf//////AAAAB/AAAAAAB/8AAAAD///wAAAAAAAAAAD/////+Af//////wAAAA/wAAAAAA//AAAAA///4AAAAAAAAAAB//////5///////4AAAA/8AAAAAAf/gAAAAf//+AAAAAAAAAAA//////////////+AAAA//AAAAAAf/wAAAAf///AAAAAAAAAAA///////////////gAAA//wAAAAAP/8AAAAP///wAAAAAAAAAD///////////////8AAA//8AAAAAH//AAAAH///+AAAAAAAAQD////////////////AAA//+AAAAAH//8AMAD////AAAAAAAAPP////////////////4AA///gAAAAD////+AB////AAAAAAAAH//////////////////gA///wAAAAD/////AA////gAAAAAAAD///////////////////D///8AAAAD/////gAf///wAAAAAAAB////////////////////////AAAAD/////wAP///wAAAAAAAA////////////////////////wAAAD/////4AH///4AAAAAAAAf///////////////////////8AAAD/////8AD///+AAAAAAAAP////////////////////////gAAD/////+AB////AAAAAAAAH/////////////////+AAAAAAAAAAAAH///AA////AAAAAAAAD////7////////////4AAAAAAAAAAAAAf//gAf///gAAAAAAAB//4AAAA//////////4AAAAAAAAAAAAAH//wAP///wAAAAAAAA//gAAAAD/////////8AAAAAAAAAAAAAD//4AH///4AAAAAAAAf/gAAAAA/////////+AAAAAAAAAAAAAB//8AD///4AAAAAAAAP/wAAAAAf////////+AAAAAAAAAAAAAAf/+AB///8AAAAAAAAH/4AAAAAP/////////AAAAAAAAAAAAAAP//AA////AAAAAAAAD/4AAAAAD/////////gAAAAAAAAAAAAAH//gAf///gAAAAAAAB/8AAAAAB/////////gAAAAAAAAAAAAAD//wAP///wAAAAAAAA/+AAAAAA////////+AAAAAAAAAAAAAAB//4AH///8AAAAAAAAf/AAAAAAf///////+AAAAAAAAAAAAAAA//8AD///+AAAAAAAAP4AAAAAAD////////AAAAAAAAAAAAAAAf/+AB////AAAAAAAAAAAAAAAAAAAf/////gAAAAAAAAAAAAAAP//AA////wAAAAAAAAAAAAAAAAAAB/////AAAAAAAAAAAAAAAD//gAf///4AAAAAAAAAAAAAAAAAAAf////AAAAAAAAAAAAAAAA//wAP///8AAAAAAAAAAAAAAAAAAAP////gAAAAAAAAAAAAAAAf/4AH////AAAAAAAAAAAAAAAAAAAH////wAAAAAAAAAAAAAAAP/4AB////AAAAAAAAAAAAAAAAAAAB////wAAAAAAAAAAAAAAAD/8AA////AAAAAAAAAAAAAAAAAAAA////4AAAAAAAAAAAAAAAB//AA////gAAAAAAAAAAAAAAAAAAAf///8AAAAAAAAAAAAAAAA/8AAf/75wAAAAAAAAAAAAAAAAAAAP////AAAAAAAAAAAAAAAA/8AAH/gAAAAAAAAAAAAAAAAAAAAAH////gAAAAAAAAAAAAAAAf+AAD/gAAAAAAAAAAAAAAAAAAAAAD////wAAAAAAAAAAAAAAAP/AAD/wAAAAAAAAAAAAAAAAAAAAAB////8AAAAAAAAAAAAAAAP/AAB/wAAAAAAAAAAAAAAAAAAAAAA/////wAAAAAAAAAAAAAA//gAA/4AAAAAAAAAAAAAAAAAAAAAAf///////8AAAAAAAAAAA//4AAf8AAAAAAAAAAAAAAAAAAAAAAP///////8AAAAAAAAAAAf/8AAP8AAAAAAAAAAAAAAAAAAAAAAH///////+AAAAAAAAAAAP/8AAH+AAAAAAAAAAAAAAAAAAAAAAD////////AAAAAAAAAAAH/+AAD/AAAAAAAAAAAAAAAAAAAAAAB////////wAAAAAAAAAAD//gAB/gAAAAAAAAAAAAAAAAAAAAAA////////4AAAAAAAAAAB//wAA/wAAAAAAAAAAAAAAAAAAAAAAf///////8AAAAAAAAAAB//4AAf4AAAAAAAAAAAAAAAAAAAAAAP////////AAAAAAAAAAA//4AAP4AAAAAAAAAAAAAAAAAAAAAAD////////wAAAAAAAAAAf/8AAH+AAAAAAAAAAAAAAAAAAAAAAAP///////8AAAAAAAAAAf//AAD/AAAAAAAAAAAAAAAAAAAAAAAA////////AAAAAAAAAB///gAB/AAAAAAAAAAAAAAAAAAAAAAAAD///////gAAAAAAAAf///gAA/wAAAAAAAAAAAAAAAAAAAAAAAAP//////4AAAAAAAAP///wAAf4AAAAAAAAAAAAAAAAAAAAAAAAA///////kAAAAAAAH///8AAP8AAAAAAAAAAAAAAAAAAAAAAAAAP//////+AAAAAAAD///+AAH/AAAAAAAAAAAAAAA/////AAAAAH///////AAAAAAAA///+AAD/wAAAAAAAAAAAAAAf////wAAAAD///////gAAAAAAAf///AAB/+AAAAAAAAAAAAAAP/////AAAAA///////wAAAAAAAP///wAA/+AAAAAAAAAAAAAAH//////8AAA///////4AAAAAAAH///wAAf4AAAAAAAAAAAAAAD///////wAAf//////8AAAAAAAH///4AAP4AAAAAAAAAAAAAAB////////AAP//////+AAAAAAAD///8AAH8AAAAAAAAAAAAAAA////////8AP///////AAAAAAAB///8AAD8AAAAAAAAAAAAAAAf////////w////////gAAAAAAA///+AAA+AAAAAAAAAAAAAAAP/////////////////wAAAAAAAf///gAAfAAAAAAAAAAAAAAAH/////////////////4AAAAAAAP///gAAfAAAAAAAAAAAAAAAD/////////////////+AAAAAAAP///wAAPgAAAAAAAAAAAAAAB/////////////////+AAAAAAAD///8AAHwAAAAAAAAAAAAAAA/////8D//////////+AAAAAAAA///8AAD4AAAAAAAAAAAAAAAf/wf/wAP//////////AAAAAAAAf//+AAB+AAAAAAAAAAAAAAAP/AB/wAD//////////gAAAAAAAP///AAA/AAAAAAAAAAAAAAAH/AAP4AAAA//8AAD//gAAAAAAAD///wAAfAAAAAAAAAAAAAAAD/AAD8AAAAD/wAAAP/wAAAAAAAB///wAAPgAAAAAAAAAAAAAAB/AAB8AAAAA/wAAAD/4AAAAAAAA///4AAHwAAAAAAAAAAAAAAA/gAAeAAAAAf4AAAB/8AAAAAAAAf//+AADwAAAAAAAAAAAAAAAfwAAPgAAAAP8AAAA/8AAAAAAAAH//+AAB4AAAAAAAAAAAAAAAPwAAHwAAAAD8AAAAP+AAAAAAAAD///AAA8AAAAAAAAAAAAAAAH4AAB4AAAAB+AAAAH/AAAAAAAAB///gAAcAAAAAAAAAAAAAAAH8AAA+AAAAA/AAAAD/gAAAAAAAA///4AAOAAAAAAAAAAAAAAAD8AAAfAAAAAfgAAAB/wAAAAAAAAf//4AAHAAAAAAAAAAAAAAAB+AAAPgAAAAPwAAAA/4AAAAAAAAP//8AADAAAAAAAAAAAAAAAB/AAAH4AAAAH4AAAAf8AAAAAAAAH///AABgAAAAAAAAAAAAAAX/gAAD4AAAAD8AAAAP+AAAAAAAAD///gAAwAAAAAAAAAAAAAAP/wAAB8AAAAB+AAAAH/AAAAAAAAB///wAAQAAAAAAAAAAAAAAH/4AAA/AAAAA/AAAAD/gAAAAAAAA///8AAIAAAAAAAAAAAAAAAAAAAAAAAAAAfgAAAB/wAAAAAAAAP///wAEAAAAAAAAAAAAAAAAAAAAAAAAAAPwAAAA/4AAAAAAAAP///8AAAAAAAAAAAAAAAAAAAAAAAAAAAAH4AAAAf8AAAAAAAAD///+AAAAAAAAAAAAAAAAAAAAAAAAAAAAD8AAAAP+AAAAAAAAB////AAAAAAAAAAAAAAAAAAAAAAAAAAAAB+AAAAH+AAAAAAAAA////gAAAAAAAAAAAAAAAAAAAAAAAAAAAA/AAAAD/gAAAAAAAAf///gAAAAAAAAAAAAAAAAAAAAAAAAAAAAfgAAAB/wAAAAAAAAf//gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPwAAAA/4AAAAAAAAP/+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH4AAAAf+AAAAAAAAH/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD8AAAAP/AAAAAAAAD/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB+AAAAH/gAAAAAAAB/+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/AAAAD/wAAAAAAAA/+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfgAAAB/4AAAAAAAAf/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPwAAAA/8AAAAAAAAP/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH4AAAAf+AAAAAAAAH/gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD8AAAAP+AAAAAAAAD/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB+AAAAH/AAAAAAAAB/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/AAAAD/gAAAAAAAA/4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfgAAAB/wAAAAAAAAf8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPwAAAAwYAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+  },
+  "height_cm": 293.0,
+  "spawn_ue": {
+    "location": [
+      -155.0,
+      -428.0,
+      162.0
+    ],
+    "rotation": [
+      0.0,
+      75.96,
+      0.0
+    ]
+  }
+}

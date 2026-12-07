@@ -1,0 +1,2670 @@
+{
+ "models": [
+  {
+   "priority": 1,
+   "name": "book_stack_white",
+   "file": "props/glb/book_stack_white.glb",
+   "source": "sketchfab",
+   "uid": "975887dad9a2474bacb9fec3850c48c5",
+   "title": "Stack of Books 3D scan",
+   "author": "zdenkoroman",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-975887dad9a2474bacb9fec3850c48c5",
+   "dims_m": [
+    0.3747,
+    0.2811,
+    0.0997
+   ],
+   "tris": 30000,
+   "kb": 3629,
+   "what": "stack of 3 large white art/architecture books, photoscan",
+   "room": "living",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.37
+   },
+   "notes": "Scale as imported looks real. Z-up. ORIGIN FAR FROM GEOMETRY (see bbox_as_imported): recentre before placing.",
+   "bbox_as_imported": {
+    "min": [
+     -0.4267,
+     -20.2137,
+     -35.0367
+    ],
+    "max": [
+     -0.052,
+     -19.9326,
+     -34.937
+    ]
+   },
+   "textures": 2
+  },
+  {
+   "priority": 1,
+   "name": "book_stack_magazines",
+   "file": "props/glb/book_stack_magazines.glb",
+   "source": "sketchfab",
+   "uid": "198d3bdc5384426b9695394a82bc3825",
+   "title": "Book Stack",
+   "author": "visthetique",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-198d3bdc5384426b9695394a82bc3825",
+   "dims_m": [
+    2.3967,
+    2.2408,
+    0.94
+   ],
+   "tris": 4265,
+   "kb": 848,
+   "what": "loose pile of ~5 magazines/books with graphic black-and-white covers",
+   "room": "living",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.34
+   },
+   "notes": "Imported ~7x too big, scale down. Slightly messy pile, good for the coffee table.",
+   "bbox_as_imported": {
+    "min": [
+     -0.0,
+     -0.0,
+     0.0
+    ],
+    "max": [
+     2.3967,
+     2.2408,
+     0.94
+    ]
+   },
+   "textures": 4
+  },
+  {
+   "priority": 1,
+   "name": "coffee_table_books",
+   "file": "props/glb/coffee_table_books.glb",
+   "source": "sketchfab",
+   "uid": "8aa681cf122c4ada832a78b7dc891d45",
+   "title": "Coffee Table Books",
+   "author": "DeezVertz",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-8aa681cf122c4ada832a78b7dc891d45",
+   "dims_m": [
+    0.1354,
+    0.1807,
+    0.0472
+   ],
+   "tris": 4536,
+   "kb": 15003,
+   "what": "two stacked coffee-table books, top cover is a B/W portrait photo",
+   "room": "living",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.3
+   },
+   "notes": "Imported ~0.6x, scale up. 15 MB of textures for 2 books.",
+   "bbox_as_imported": {
+    "min": [
+     -0.0678,
+     -0.0904,
+     -0.0005
+    ],
+    "max": [
+     0.0677,
+     0.0904,
+     0.0467
+    ]
+   },
+   "textures": 4
+  },
+  {
+   "priority": 1,
+   "name": "espresso_machine",
+   "file": "props/glb/espresso_machine.glb",
+   "source": "sketchfab",
+   "uid": "82059191facf47a090a90bac894c8efb",
+   "title": "Coffee Machine",
+   "author": "Artyooooom",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-82059191facf47a090a90bac894c8efb",
+   "dims_m": [
+    4.9099,
+    8.7516,
+    5.6244
+   ],
+   "tris": 56167,
+   "kb": 6054,
+   "what": "home espresso machine, black body with steel front, pressure gauge, portafilter",
+   "room": "kitchen",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.33
+   },
+   "notes": "Arbitrary scale (~17x). Upright and Z-up (checked in the file). Depth is large because the portafilter handle sticks out the front and a water tank sits at the back: at 0.33 m height the footprint is ~0.29 x 0.51 m.",
+   "bbox_as_imported": {
+    "min": [
+     -2.2302,
+     -4.4809,
+     -0.3391
+    ],
+    "max": [
+     2.6797,
+     4.2707,
+     5.2853
+    ]
+   },
+   "textures": 6
+  },
+  {
+   "priority": 1,
+   "name": "fruit_bowl",
+   "file": "props/glb/fruit_bowl.glb",
+   "source": "sketchfab",
+   "uid": "373c679b7bd644aea12373945834e973",
+   "title": "Fruit Bowl",
+   "author": "meerschaumdigital",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-373c679b7bd644aea12373945834e973",
+   "dims_m": [
+    0.2635,
+    0.2547,
+    0.1362
+   ],
+   "tris": 22736,
+   "kb": 20918,
+   "what": "ceramic bowl with painted blue rim holding apple, orange, bananas, kiwi, pomegranate",
+   "room": "kitchen",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.27
+   },
+   "notes": "Scale as imported looks real. Bowl pattern is blue/white, the only cool accent.",
+   "bbox_as_imported": {
+    "min": [
+     -0.1261,
+     -0.1261,
+     -0.0192
+    ],
+    "max": [
+     0.1374,
+     0.1286,
+     0.117
+    ]
+   },
+   "textures": 20
+  },
+  {
+   "priority": 1,
+   "name": "cutting_board_handle",
+   "file": "props/glb/cutting_board_handle.glb",
+   "source": "sketchfab",
+   "uid": "f347ad237093462c9413d0d89b0d714d",
+   "title": "Cutting Board. Wood",
+   "author": "risteralline",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-f347ad237093462c9413d0d89b0d714d",
+   "dims_m": [
+    0.3835,
+    0.2591,
+    0.0069
+   ],
+   "tris": 160,
+   "kb": 4950,
+   "what": "warm brown cutting board with handle cut-out and juice groove",
+   "room": "kitchen",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.38
+   },
+   "notes": "Scale as imported looks real, but only 7 mm thick: lean it against the backsplash or thicken in Z.",
+   "bbox_as_imported": {
+    "min": [
+     -0.3186,
+     -0.1333,
+     -0.0
+    ],
+    "max": [
+     0.065,
+     0.1259,
+     0.0069
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 2,
+   "name": "cutting_board_plain",
+   "file": "props/glb/cutting_board_plain.glb",
+   "source": "sketchfab",
+   "uid": "3cd5f83b88ec4a2a970cd97662ba1855",
+   "title": "Wooden cutting board",
+   "author": "tamminen",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-3cd5f83b88ec4a2a970cd97662ba1855",
+   "dims_m": [
+    2.9658,
+    2.0,
+    0.1515
+   ],
+   "tris": 881,
+   "kb": 429,
+   "what": "plain reddish-brown wood cutting board with hanging hole",
+   "room": "kitchen",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.4
+   },
+   "notes": "Imported ~7x too big.",
+   "bbox_as_imported": {
+    "min": [
+     -1.4829,
+     -1.0,
+     -0.0
+    ],
+    "max": [
+     1.4829,
+     1.0,
+     0.1515
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 1,
+   "name": "rug_boho_arches",
+   "file": "props/glb/rug_boho_arches.glb",
+   "source": "sketchfab",
+   "uid": "8d6aa52811c94e0884471bbbb9f3c480",
+   "title": "Boho Rug",
+   "author": "DeezVertz",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-8d6aa52811c94e0884471bbbb9f3c480",
+   "dims_m": [
+    1.84,
+    3.0172,
+    0.0066
+   ],
+   "tris": 10,
+   "kb": 8132,
+   "what": "flat rug: cream ground, taupe-brown and grey-green arches with fine line pattern",
+   "room": "living",
+   "real_size_m": {
+    "axis": "width",
+    "value": 3.0
+   },
+   "notes": "Imported 1.84 x 3.02 m, usable as is. Single quad-ish mesh (10 tris), all detail is in the texture.",
+   "bbox_as_imported": {
+    "min": [
+     -0.92,
+     -1.5086,
+     0.0
+    ],
+    "max": [
+     0.92,
+     1.5086,
+     0.0066
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 2,
+   "name": "rug_textured_beige",
+   "file": "props/glb/rug_textured_beige.glb",
+   "source": "sketchfab",
+   "uid": "4075a226519a4898b1c6661c3971c5ab",
+   "title": "Textured Area Rug | Crafted by jerovdl",
+   "author": "Jerovdl",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-4075a226519a4898b1c6661c3971c5ab",
+   "dims_m": [
+    4.94,
+    2.7168,
+    0.012
+   ],
+   "tris": 336,
+   "kb": 251,
+   "what": "flat rug: beige/grey abstract crosshatch weave texture",
+   "room": "bedroom",
+   "real_size_m": {
+    "axis": "width",
+    "value": 3.0
+   },
+   "notes": "Imported 4.94 x 2.72 m, scale to ~3.0 x 1.65 or non-uniformly to 3 x 2. Low-res texture (251 kb), better seen from standing height than close-up.",
+   "bbox_as_imported": {
+    "min": [
+     -2.47,
+     -1.3584,
+     0.0
+    ],
+    "max": [
+     2.47,
+     1.3584,
+     0.012
+    ]
+   },
+   "textures": 1
+  },
+  {
+   "priority": 1,
+   "name": "floor_lamp_slim",
+   "file": "props/glb/floor_lamp_slim.glb",
+   "source": "sketchfab",
+   "uid": "3e2a60cb3d2c42e5bdfab33d396f85e2",
+   "title": "floor lamp",
+   "author": "li82545683",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-3e2a60cb3d2c42e5bdfab33d396f85e2",
+   "dims_m": [
+    0.7021,
+    0.4044,
+    1.9204
+   ],
+   "tris": 3794,
+   "kb": 128,
+   "what": "slim black floor lamp, thin arc stem with small cylindrical spot head, round base",
+   "room": "living",
+   "real_size_m": {
+    "axis": "height",
+    "value": 1.55
+   },
+   "notes": "Imported 1.92 m tall. No textures (128 kb), plain black material: assign scene metal. No image textures, flat material colours only.",
+   "bbox_as_imported": {
+    "min": [
+     -0.351,
+     -0.2022,
+     -0.0
+    ],
+    "max": [
+     0.351,
+     0.2022,
+     1.9204
+    ]
+   },
+   "textures": 0
+  },
+  {
+   "priority": 2,
+   "name": "floor_lamp_drum",
+   "file": "props/glb/floor_lamp_drum.glb",
+   "source": "sketchfab",
+   "uid": "1aa6739d774348efa691340e3a12b870",
+   "title": "Drum shade floor lamp",
+   "author": "alpaca.",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-1aa6739d774348efa691340e3a12b870",
+   "dims_m": [
+    4.1995,
+    3.2159,
+    7.9742
+   ],
+   "tris": 67861,
+   "kb": 5991,
+   "what": "tripod floor lamp with black drum shade and visible bulb",
+   "room": "living",
+   "real_size_m": {
+    "axis": "height",
+    "value": 1.5
+   },
+   "notes": "Arbitrary scale (~5x). Model includes a power cable and a wall socket/plug: delete or hide the socket. Base is not at Z=0 (see bbox_as_imported): place by bbox bottom.",
+   "bbox_as_imported": {
+    "min": [
+     -1.5387,
+     -1.3698,
+     -7.3852
+    ],
+    "max": [
+     2.6608,
+     1.8461,
+     0.589
+    ]
+   },
+   "textures": 2
+  },
+  {
+   "priority": 1,
+   "name": "wine_decanter_glass",
+   "file": "props/glb/wine_decanter_glass.glb",
+   "source": "sketchfab",
+   "uid": "5649b0e9e72045a88deec9680b902402",
+   "title": "Wine Decanter and Glass",
+   "author": "jku08",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-5649b0e9e72045a88deec9680b902402",
+   "dims_m": [
+    0.341,
+    0.1951,
+    0.3085
+   ],
+   "tris": 109750,
+   "kb": 4285,
+   "what": "cut-crystal decanter with red wine plus one cut-glass tumbler",
+   "room": "dining",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.31
+   },
+   "notes": "Scale as imported looks real. 110k tris. Glass needs a translucent material in UE.",
+   "bbox_as_imported": {
+    "min": [
+     -0.0976,
+     -0.0976,
+     0.0
+    ],
+    "max": [
+     0.2435,
+     0.0976,
+     0.3085
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 1,
+   "name": "wine_glasses",
+   "file": "props/glb/wine_glasses.glb",
+   "source": "sketchfab",
+   "uid": "d6551b8eeef245559898c3f0eb6027bb",
+   "title": "Wine Glasses",
+   "author": "Intee",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-d6551b8eeef245559898c3f0eb6027bb",
+   "dims_m": [
+    2.7738,
+    0.6231,
+    1.3596
+   ],
+   "tris": 64960,
+   "kb": 2438,
+   "what": "set of four different stemmed/stemless wine glasses in a row",
+   "room": "dining",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.22
+   },
+   "notes": "Arbitrary scale (~6x). Glass needs a translucent material in UE. Glasses are separate, can be split and placed around the table. Base is not at Z=0 (see bbox_as_imported): place by bbox bottom. No image textures, flat material colours only.",
+   "bbox_as_imported": {
+    "min": [
+     -1.235,
+     -0.3066,
+     -1.5547
+    ],
+    "max": [
+     1.5388,
+     0.3165,
+     -0.1951
+    ]
+   },
+   "textures": 0
+  },
+  {
+   "priority": 1,
+   "name": "coffee_cup_white",
+   "file": "props/glb/coffee_cup_white.glb",
+   "source": "sketchfab",
+   "uid": "294c5f6a0dc94b808340c0b6654bcae5",
+   "title": "Cup of Coffee",
+   "author": "JoeDev",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-294c5f6a0dc94b808340c0b6654bcae5",
+   "dims_m": [
+    0.0945,
+    0.0975,
+    0.0436
+   ],
+   "tris": 20912,
+   "kb": 2806,
+   "what": "white cappuccino cup with latte art on a saucer, with spoon",
+   "room": "bedroom",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.15
+   },
+   "notes": "Imported ~0.6x, scale up.",
+   "bbox_as_imported": {
+    "min": [
+     -0.0453,
+     -0.0452,
+     0.0005
+    ],
+    "max": [
+     0.0492,
+     0.0523,
+     0.044
+    ]
+   },
+   "textures": 5
+  },
+  {
+   "priority": 2,
+   "name": "coffee_cup_black",
+   "file": "props/glb/coffee_cup_black.glb",
+   "source": "sketchfab",
+   "uid": "c5090fbf444c4cd0b9d9dd441f75be3e",
+   "title": "Upscale coffee",
+   "author": "kirigirinon",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-c5090fbf444c4cd0b9d9dd441f75be3e",
+   "dims_m": [
+    266.2363,
+    275.8673,
+    165.7385
+   ],
+   "tris": 10480,
+   "kb": 3738,
+   "what": "black espresso cup with gold rim, black saucer, gold spoon, latte art",
+   "room": "kitchen",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.15
+   },
+   "notes": "Imported in mm-like units (~1800x too big).",
+   "bbox_as_imported": {
+    "min": [
+     -130.7455,
+     -130.8877,
+     -22.4014
+    ],
+    "max": [
+     135.4909,
+     144.9796,
+     143.3372
+    ]
+   },
+   "textures": 6
+  },
+  {
+   "priority": 1,
+   "name": "towel_folded_white",
+   "file": "props/glb/towel_folded_white.glb",
+   "source": "sketchfab",
+   "uid": "35b76b90614d49a3aa92eeeb6afec60f",
+   "title": "White Towel",
+   "author": "anezka",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-35b76b90614d49a3aa92eeeb6afec60f",
+   "dims_m": [
+    305.893,
+    269.8735,
+    93.1969
+   ],
+   "tris": 828,
+   "kb": 4196,
+   "what": "single folded cream-white terry towel",
+   "room": "bathroom",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.35
+   },
+   "notes": "Imported ~870x too big. Duplicate 3x for a stack.",
+   "bbox_as_imported": {
+    "min": [
+     -203.3496,
+     -127.6016,
+     -33.9884
+    ],
+    "max": [
+     102.5434,
+     142.2719,
+     59.2085
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 2,
+   "name": "towels_rolled",
+   "file": "props/glb/towels_rolled.glb",
+   "source": "sketchfab",
+   "uid": "d33491d3eaf845a78028afa842bf9970",
+   "title": "Towel",
+   "author": "maestronoov",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-d33491d3eaf845a78028afa842bf9970",
+   "dims_m": [
+    64.8936,
+    241.0595,
+    32.6078
+   ],
+   "tris": 8404,
+   "kb": 5508,
+   "what": "eight rolled white towels in two loose groups",
+   "room": "bathroom",
+   "real_size_m": {
+    "axis": "width",
+    "value": 1.45
+   },
+   "notes": "Arbitrary scale. Three groups of rolls spread along Y; value is the whole spread, which makes each roll ~0.35 m long (estimate). Separate the groups for a shelf or basket.",
+   "bbox_as_imported": {
+    "min": [
+     -29.3572,
+     -121.6382,
+     -0.8537
+    ],
+    "max": [
+     35.5364,
+     119.4211,
+     31.7541
+    ]
+   },
+   "textures": 4
+  },
+  {
+   "priority": 2,
+   "name": "bath_set_bamboo",
+   "file": "props/glb/bath_set_bamboo.glb",
+   "source": "sketchfab",
+   "uid": "1103528bef074721a5a54d1a60ea56ab",
+   "title": "bathroom accesories",
+   "author": "gorzi90",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-1103528bef074721a5a54d1a60ea56ab",
+   "dims_m": [
+    13.4536,
+    3.0249,
+    12.1679
+   ],
+   "tris": 52726,
+   "kb": 3364,
+   "what": "bamboo bathroom set: soap dish, pump dispenser, tumbler, toilet brush holder with steel handle",
+   "room": "bathroom",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.4
+   },
+   "notes": "Arbitrary scale; height is the brush handle (estimate). Includes a toilet brush: place it by the WC, the rest on the vanity.",
+   "bbox_as_imported": {
+    "min": [
+     -5.3582,
+     -1.6176,
+     -0.024
+    ],
+    "max": [
+     8.0953,
+     1.4072,
+     12.1439
+    ]
+   },
+   "textures": 8
+  },
+  {
+   "priority": 1,
+   "name": "bath_set_black",
+   "file": "props/glb/bath_set_black.glb",
+   "source": "sketchfab",
+   "uid": "03b55bc42e8941b2bfda6251229bbf94",
+   "title": "BathroomAccessoriesPack",
+   "author": "torresgol10.rtd",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-03b55bc42e8941b2bfda6251229bbf94",
+   "dims_m": [
+    2.1642,
+    8.6156,
+    3.2197
+   ],
+   "tris": 12026,
+   "kb": 485,
+   "what": "matte black bathroom set: tumbler with toothbrushes, pump dispenser, wall paper-holder, bin",
+   "room": "bathroom",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.3
+   },
+   "notes": "Arbitrary scale; value is the bin, the tallest piece (estimate). Pieces are laid out in a row along Y: split before placing (tumbler + dispenser on the vanity, paper holder on the wall, bin on the floor). No image textures, flat material colours only.",
+   "bbox_as_imported": {
+    "min": [
+     -1.0,
+     -3.1183,
+     -0.3539
+    ],
+    "max": [
+     1.1642,
+     5.4974,
+     2.8658
+    ]
+   },
+   "textures": 0
+  },
+  {
+   "priority": 1,
+   "name": "key_tray_ceramic",
+   "file": "props/glb/key_tray_ceramic.glb",
+   "source": "sketchfab",
+   "uid": "379bbb95f08a4308a87e5513500e32e0",
+   "title": "Organic Ceramic Tray",
+   "author": "santiagoadrionieto98",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-379bbb95f08a4308a87e5513500e32e0",
+   "dims_m": [
+    0.0812,
+    0.3127,
+    0.0245
+   ],
+   "tris": 4704,
+   "kb": 345,
+   "what": "organic boat-shaped glossy black ceramic tray",
+   "room": "hallway",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.31
+   },
+   "notes": "Scale as imported looks real.",
+   "bbox_as_imported": {
+    "min": [
+     -0.0406,
+     -0.1564,
+     -0.0
+    ],
+    "max": [
+     0.0406,
+     0.1564,
+     0.0245
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 1,
+   "name": "keys",
+   "file": "props/glb/keys.glb",
+   "source": "sketchfab",
+   "uid": "aaccd2b9848d4e9d938cdc9d5293c7b3",
+   "title": "Keys",
+   "author": "imparity",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-aaccd2b9848d4e9d938cdc9d5293c7b3",
+   "dims_m": [
+    4.2256,
+    2.0343,
+    0.6163
+   ],
+   "tris": 3688,
+   "kb": 126,
+   "what": "key ring with a few house keys",
+   "room": "hallway",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.1
+   },
+   "notes": "Arbitrary scale (~40x). No textures, plain metal. No image textures, flat material colours only.",
+   "bbox_as_imported": {
+    "min": [
+     -2.4482,
+     -1.4007,
+     -0.3114
+    ],
+    "max": [
+     1.7773,
+     0.6336,
+     0.3049
+    ]
+   },
+   "textures": 0
+  },
+  {
+   "priority": 1,
+   "name": "vase_wheat_branches",
+   "file": "props/glb/vase_wheat_branches.glb",
+   "source": "sketchfab",
+   "uid": "b565e460f3c747c3a564fae416f1f4d5",
+   "title": "Vase and Wheat Branches Variations (Free)",
+   "author": "frkngnl",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-b565e460f3c747c3a564fae416f1f4d5",
+   "dims_m": [
+    0.9817,
+    0.4632,
+    1.7216
+   ],
+   "tris": 23644,
+   "kb": 1054,
+   "what": "three dark green glazed vases of different sizes with dried reed/wheat stems",
+   "room": "living",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.85
+   },
+   "notes": "Imported 1.72 m tall incl. stems, scale ~0.5. Closest find to pampas in a ceramic vase: three dark green glazed vases with gold necks. Vases can be split. ORIGIN FAR FROM GEOMETRY (see bbox_as_imported): recentre before placing.",
+   "bbox_as_imported": {
+    "min": [
+     15.1984,
+     -2.0886,
+     -0.0797
+    ],
+    "max": [
+     16.1801,
+     -1.6254,
+     1.6418
+    ]
+   },
+   "textures": 9
+  },
+  {
+   "priority": 1,
+   "name": "tray_wood",
+   "file": "props/glb/tray_wood.glb",
+   "source": "sketchfab",
+   "uid": "857eb67de4114e899789eb17de16711a",
+   "title": "Wood Tray",
+   "author": "unyxium",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-857eb67de4114e899789eb17de16711a",
+   "dims_m": [
+    0.5,
+    0.3,
+    0.085
+   ],
+   "tris": 548,
+   "kb": 1407,
+   "what": "light oak serving tray with cut-out handles",
+   "room": "living",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.5
+   },
+   "notes": "Scale as imported is real (0.50 x 0.30). Empty tray: put candles_jar_trio / coffee_cup on it.",
+   "bbox_as_imported": {
+    "min": [
+     -0.25,
+     -0.15,
+     -0.0
+    ],
+    "max": [
+     0.25,
+     0.15,
+     0.085
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 1,
+   "name": "candles_jar_trio",
+   "file": "props/glb/candles_jar_trio.glb",
+   "source": "sketchfab",
+   "uid": "bcfc870207ef433fa6938f8ab18d2a4f",
+   "title": "Jar Candle Decor",
+   "author": "fiona-beale",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-bcfc870207ef433fa6938f8ab18d2a4f",
+   "dims_m": [
+    43.17,
+    14.0,
+    14.9824
+   ],
+   "tris": 12452,
+   "kb": 6776,
+   "what": "three glass jar candles with paper labels, white/cream/orange wax",
+   "room": "living",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.3
+   },
+   "notes": "Arbitrary scale (~140x). Value is the row of three.",
+   "bbox_as_imported": {
+    "min": [
+     -21.59,
+     -7.0,
+     -0.0013
+    ],
+    "max": [
+     21.58,
+     7.0,
+     14.9811
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 1,
+   "name": "throw_pillows_beige",
+   "file": "props/glb/throw_pillows_beige.glb",
+   "source": "sketchfab",
+   "uid": "878f83e2a54f4f2d994062ee4d3695e3",
+   "title": "Throw Pillows",
+   "author": "oyugi",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-878f83e2a54f4f2d994062ee4d3695e3",
+   "dims_m": [
+    0.5124,
+    1.4698,
+    0.3588
+   ],
+   "tris": 58094,
+   "kb": 1870,
+   "what": "three linen throw pillows: two greige, one light grey patterned",
+   "room": "living",
+   "real_size_m": {
+    "axis": "width",
+    "value": 1.45
+   },
+   "notes": "Imported close to real (three ~0.45 m pillows in a row along Y). Split and place on sofa/armchair.",
+   "bbox_as_imported": {
+    "min": [
+     0.0141,
+     0.0078,
+     0.0026
+    ],
+    "max": [
+     0.5265,
+     1.4776,
+     0.3614
+    ]
+   },
+   "textures": 2
+  },
+  {
+   "priority": 1,
+   "name": "towels_folded_terracotta",
+   "file": "props/glb/towels_folded_terracotta.glb",
+   "source": "sketchfab",
+   "uid": "e19a76c4c94a4412be6e858fa8e14716",
+   "title": "Folded Towel Set",
+   "author": "paikfest",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-e19a76c4c94a4412be6e858fa8e14716",
+   "dims_m": [
+    0.4329,
+    0.4605,
+    0.1512
+   ],
+   "tris": 6006,
+   "kb": 2331,
+   "what": "two folded peach-terracotta terry towels, stacked",
+   "room": "bathroom",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.45
+   },
+   "notes": "Scale as imported looks real. Matches the rust palette.",
+   "bbox_as_imported": {
+    "min": [
+     -0.2211,
+     -0.2287,
+     -0.0
+    ],
+    "max": [
+     0.2118,
+     0.2318,
+     0.1512
+    ]
+   },
+   "textures": 4
+  },
+  {
+   "priority": 1,
+   "name": "glasses_round",
+   "file": "props/glb/glasses_round.glb",
+   "source": "sketchfab",
+   "uid": "6167fb73abe94fbda810020123d0dbdc",
+   "title": "Glasses",
+   "author": "Yanez-Designs",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-6167fb73abe94fbda810020123d0dbdc",
+   "dims_m": [
+    460.1522,
+    482.5619,
+    102.2836
+   ],
+   "tris": 2632,
+   "kb": 117,
+   "what": "round thin metal-frame reading glasses, unfolded",
+   "room": "bedroom",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.14
+   },
+   "notes": "Imported in mm-like units (~3400x too big). No textures. No image textures, flat material colours only.",
+   "bbox_as_imported": {
+    "min": [
+     -231.6669,
+     -6.5825,
+     -65.6796
+    ],
+    "max": [
+     228.4854,
+     475.9793,
+     36.6039
+    ]
+   },
+   "textures": 0
+  },
+  {
+   "priority": 1,
+   "name": "book_1984",
+   "file": "props/glb/book_1984.glb",
+   "source": "sketchfab",
+   "uid": "5ee608c32a8c4e5aa4034405c7e63a85",
+   "title": "Nineteen Eighty-Four (1984) by George Orwell",
+   "author": "byamazaky",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-5ee608c32a8c4e5aa4034405c7e63a85",
+   "dims_m": [
+    0.022,
+    0.142,
+    0.21
+   ],
+   "tris": 12,
+   "kb": 2537,
+   "what": "paperback, 'Nineteen Eighty-Four', graphic eye cover",
+   "room": "bedroom",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.21
+   },
+   "notes": "Scale as imported is real, but the book stands upright (thin in X): rotate 90 deg to lay it on the nightstand. Real published cover design on the texture. Base is not at Z=0 (see bbox_as_imported): place by bbox bottom.",
+   "bbox_as_imported": {
+    "min": [
+     -0.011,
+     -0.071,
+     -0.105
+    ],
+    "max": [
+     0.011,
+     0.071,
+     0.105
+    ]
+   },
+   "textures": 1
+  },
+  {
+   "priority": 1,
+   "name": "kettle_black",
+   "file": "props/glb/kettle_black.glb",
+   "source": "sketchfab",
+   "uid": "0445b3baee4b4a6fb40d7e03be4e8550",
+   "title": "Electrolux electric kettle",
+   "author": "gorzi90",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-0445b3baee4b4a6fb40d7e03be4e8550",
+   "dims_m": [
+    0.7998,
+    0.5685,
+    0.8951
+   ],
+   "tris": 63552,
+   "kb": 1880,
+   "what": "black electric kettle on base",
+   "room": "kitchen",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.25
+   },
+   "notes": "Imported ~3.6x too big. Brand logo visible on the front. ORIGIN FAR FROM GEOMETRY (see bbox_as_imported): recentre before placing.",
+   "bbox_as_imported": {
+    "min": [
+     -3.6793,
+     -7.7828,
+     3.2725
+    ],
+    "max": [
+     -2.8795,
+     -7.2143,
+     4.1675
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 1,
+   "name": "glass_jars_marble_lid",
+   "file": "props/glb/glass_jars_marble_lid.glb",
+   "source": "sketchfab",
+   "uid": "f5383b6b32eb4439b874473b6d52df0c",
+   "title": "Glass Jar with Marble Lid 2.0",
+   "author": "ingamestudio",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-f5383b6b32eb4439b874473b6d52df0c",
+   "dims_m": [
+    7.1613,
+    7.6613,
+    7.674
+   ],
+   "tris": 24334,
+   "kb": 2166,
+   "what": "three clear glass storage jars with marble lids, different heights",
+   "room": "kitchen",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.28
+   },
+   "notes": "Arbitrary scale (~27x). Value is the tallest jar. Empty jars; glass needs a translucent material in UE.",
+   "bbox_as_imported": {
+    "min": [
+     -2.9973,
+     -3.8306,
+     -0.0001
+    ],
+    "max": [
+     4.164,
+     3.8306,
+     7.6739
+    ]
+   },
+   "textures": 1
+  },
+  {
+   "priority": 2,
+   "name": "wine_bottles_set",
+   "file": "props/glb/wine_bottles_set.glb",
+   "source": "sketchfab",
+   "uid": "51afc2f857cb41b3b93b2f43835d2ba8",
+   "title": "Wine Objects",
+   "author": "nathan.d1563",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-51afc2f857cb41b3b93b2f43835d2ba8",
+   "dims_m": [
+    73.2317,
+    67.3423,
+    65.3434
+   ],
+   "tris": 12660,
+   "kb": 7087,
+   "what": "four wine bottles with labels, a glass of red wine, a white plate",
+   "room": "kitchen",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.32
+   },
+   "notes": "Imported ~200x too big. Value is bottle height (tallest element). Includes a glass of rose wine, a white plate and a cork: split, bottles to the counter. ORIGIN FAR FROM GEOMETRY (see bbox_as_imported): recentre before placing.",
+   "bbox_as_imported": {
+    "min": [
+     128.6448,
+     -60.3423,
+     -0.0589
+    ],
+    "max": [
+     201.8765,
+     7.0,
+     65.2845
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 1,
+   "name": "side_table_marble",
+   "file": "props/glb/side_table_marble.glb",
+   "source": "sketchfab",
+   "uid": "49e5ede6a16d4dd39386d6aa705fdbeb",
+   "title": "Round side coffee table marble top",
+   "author": "3DTechDesignCo.Ltd",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-49e5ede6a16d4dd39386d6aa705fdbeb",
+   "dims_m": [
+    0.4994,
+    0.5252,
+    0.4267
+   ],
+   "tris": 15240,
+   "kb": 681,
+   "what": "round side table: black marble top with white veining on a polished brass pedestal",
+   "room": "living",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.45
+   },
+   "notes": "Imported close to real (top dia 0.50, height 0.43). Matches Nero Marquina + brass. ORIGIN FAR FROM GEOMETRY (see bbox_as_imported): recentre before placing.",
+   "bbox_as_imported": {
+    "min": [
+     -3.8455,
+     -161.538,
+     -171.4966
+    ],
+    "max": [
+     -3.3462,
+     -161.0129,
+     -171.07
+    ]
+   },
+   "textures": 1
+  },
+  {
+   "priority": 1,
+   "name": "sculpture_gold_abstract",
+   "file": "props/glb/sculpture_gold_abstract.glb",
+   "source": "sketchfab",
+   "uid": "9d2b01153de5443e921f8761f2c04800",
+   "title": "Abstract Gold Infinity Sculpture Decorative",
+   "author": "supahwls",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-9d2b01153de5443e921f8761f2c04800",
+   "dims_m": [
+    0.3092,
+    0.4892,
+    0.9228
+   ],
+   "tris": 50000,
+   "kb": 2124,
+   "what": "abstract bronze-gold tabletop sculpture",
+   "room": "living",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.38
+   },
+   "notes": "Imported 0.92 m tall, scale ~0.4 for a console/shelf piece. Base is not at Z=0 (see bbox_as_imported): place by bbox bottom.",
+   "bbox_as_imported": {
+    "min": [
+     -0.1549,
+     -0.2443,
+     -0.4621
+    ],
+    "max": [
+     0.1542,
+     0.2449,
+     0.4607
+    ]
+   },
+   "textures": 1
+  },
+  {
+   "priority": 1,
+   "name": "tv_remote",
+   "file": "props/glb/tv_remote.glb",
+   "source": "sketchfab",
+   "uid": "38f2339bfc974f1e81fe7b1d2b96330a",
+   "title": "Apple TV remote",
+   "author": "niilo.poutanen",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-38f2339bfc974f1e81fe7b1d2b96330a",
+   "dims_m": [
+    0.1789,
+    0.0521,
+    0.6773
+   ],
+   "tris": 10513,
+   "kb": 435,
+   "what": "aluminium Apple TV remote",
+   "room": "living",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.136
+   },
+   "notes": "Imported STANDING upright (Z is the long side, 0.68): scale ~0.2 and rotate 90 deg to lay it flat on the coffee table. Base is not at Z=0 (see bbox_as_imported): place by bbox bottom.",
+   "bbox_as_imported": {
+    "min": [
+     -0.0879,
+     -0.0223,
+     -0.2686
+    ],
+    "max": [
+     0.0909,
+     0.0298,
+     0.4087
+    ]
+   },
+   "textures": 1
+  },
+  {
+   "priority": 1,
+   "name": "perfume_bottle",
+   "file": "props/glb/perfume_bottle.glb",
+   "source": "sketchfab",
+   "uid": "81b837b4ad9b41b6a48a1b2950d90981",
+   "title": "N°19 Chanel Paris (Eau De Parfum)",
+   "author": "hanjo.bru",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-81b837b4ad9b41b6a48a1b2950d90981",
+   "dims_m": [
+    0.1313,
+    0.1467,
+    0.0353
+   ],
+   "tris": 153736,
+   "kb": 4138,
+   "what": "square glass perfume bottle with pale yellow liquid and label",
+   "room": "bedroom",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.1
+   },
+   "notes": "Imported LYING on its back (Z = 0.035 is the bottle depth); longest horizontal side is the bottle height (~0.10 m). Rotate upright. 154k tris for a small object. Brand label on the bottle.",
+   "bbox_as_imported": {
+    "min": [
+     -0.0437,
+     -0.0902,
+     -0.0069
+    ],
+    "max": [
+     0.0876,
+     0.0565,
+     0.0284
+    ]
+   },
+   "textures": 4
+  },
+  {
+   "priority": 1,
+   "name": "house_slippers",
+   "file": "props/glb/house_slippers.glb",
+   "source": "sketchfab",
+   "uid": "ac25fc96e7ff4c138d8503b1072b7ea3",
+   "title": "house slippers",
+   "author": "headless_christ",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-ac25fc96e7ff4c138d8503b1072b7ea3",
+   "dims_m": [
+    5.61,
+    6.9936,
+    1.3901
+   ],
+   "tris": 3924,
+   "kb": 1742,
+   "what": "pair of grey felt house slippers",
+   "room": "bedroom",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.28
+   },
+   "notes": "Pair. Value is slipper length (longest horizontal side). Imported ~25x too big.",
+   "bbox_as_imported": {
+    "min": [
+     -3.2267,
+     -3.2044,
+     0.1662
+    ],
+    "max": [
+     2.3833,
+     3.7892,
+     1.5563
+    ]
+   },
+   "textures": 4
+  },
+  {
+   "priority": 2,
+   "name": "laptop",
+   "file": "props/glb/laptop.glb",
+   "source": "sketchfab",
+   "uid": "7ceb46a1425b475fa7f6bf192e01ed74",
+   "title": "MacBook Laptop",
+   "author": "sheshhh",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-7ceb46a1425b475fa7f6bf192e01ed74",
+   "dims_m": [
+    0.3221,
+    0.2772,
+    0.2239
+   ],
+   "tris": 24458,
+   "kb": 1252,
+   "what": "open aluminium laptop, colourful wallpaper on screen",
+   "room": "bedroom",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.32
+   },
+   "notes": "Scale as imported is real. Screen texture is bright pink/blue wallpaper: consider darkening or swapping it. ORIGIN FAR FROM GEOMETRY (see bbox_as_imported): recentre before placing.",
+   "bbox_as_imported": {
+    "min": [
+     6.5175,
+     -2.1595,
+     0.4049
+    ],
+    "max": [
+     6.8396,
+     -1.8823,
+     0.6288
+    ]
+   },
+   "textures": 2
+  },
+  {
+   "priority": 1,
+   "name": "alarm_clock_digital",
+   "file": "props/glb/alarm_clock_digital.glb",
+   "source": "sketchfab",
+   "uid": "f47db77d09fa4b9ca59927b02e2b33e9",
+   "title": "alarm clock",
+   "author": "Andre.Malaha",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-f47db77d09fa4b9ca59927b02e2b33e9",
+   "dims_m": [
+    3.3096,
+    0.7744,
+    1.5206
+   ],
+   "tris": 3919,
+   "kb": 278,
+   "what": "black digital alarm clock with white LED digits",
+   "room": "bedroom",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.15
+   },
+   "notes": "Imported ~22x too big. Digits may want an emissive material.",
+   "bbox_as_imported": {
+    "min": [
+     -1.724,
+     0.0465,
+     0.2295
+    ],
+    "max": [
+     1.5856,
+     0.821,
+     1.7501
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 1,
+   "name": "handbag_burgundy",
+   "file": "props/glb/handbag_burgundy.glb",
+   "source": "sketchfab",
+   "uid": "5c1fbd5bb1fd4c3f952293cd5afaf4fc",
+   "title": "SHOULDER HANDBAG",
+   "author": "eeelabvisual",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-5c1fbd5bb1fd4c3f952293cd5afaf4fc",
+   "dims_m": [
+    106.0665,
+    55.9653,
+    228.3872
+   ],
+   "tris": 3892,
+   "kb": 1572,
+   "what": "burgundy leather shoulder bag with strap",
+   "room": "hallway",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.6
+   },
+   "notes": "Imported in mm-like units. Height includes the strap standing up (bag body ~0.28 wide x 0.23 high). Estimate. Hang it on coat_rack_stand or put it on the console. ORIGIN FAR FROM GEOMETRY (see bbox_as_imported): recentre before placing.",
+   "bbox_as_imported": {
+    "min": [
+     -803.0619,
+     -26.9764,
+     -11.4668
+    ],
+    "max": [
+     -696.9954,
+     28.9889,
+     216.9204
+    ]
+   },
+   "textures": 1
+  },
+  {
+   "priority": 1,
+   "name": "coat_rack_stand",
+   "file": "props/glb/coat_rack_stand.glb",
+   "source": "sketchfab",
+   "uid": "321c50da4e884d528ca3082fa0c328ac",
+   "title": "Coat Rack Stand",
+   "author": "siogodennya",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-321c50da4e884d528ca3082fa0c328ac",
+   "dims_m": [
+    2.3079,
+    2.3079,
+    8.0997
+   ],
+   "tris": 17116,
+   "kb": 505,
+   "what": "black bentwood standing coat rack",
+   "room": "hallway",
+   "real_size_m": {
+    "axis": "height",
+    "value": 1.85
+   },
+   "notes": "Imported ~4.4x too big. Empty rack: hang handbag_burgundy on it. No image textures, flat material colours only.",
+   "bbox_as_imported": {
+    "min": [
+     -1.154,
+     -1.154,
+     -0.0162
+    ],
+    "max": [
+     1.154,
+     1.154,
+     8.0835
+    ]
+   },
+   "textures": 0
+  },
+  {
+   "priority": 2,
+   "name": "bath_mat",
+   "file": "props/glb/bath_mat.glb",
+   "source": "sketchfab",
+   "uid": "3f0baf6b6a2c4a919c85c1cee0f0eb2f",
+   "title": "Bathroom Rug",
+   "author": "robfitzy",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-3f0baf6b6a2c4a919c85c1cee0f0eb2f",
+   "dims_m": [
+    0.635,
+    1.27,
+    0.0069
+   ],
+   "tris": 496,
+   "kb": 187,
+   "what": "mauve-burgundy tufted bath mat with rounded corners",
+   "room": "bathroom",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.9
+   },
+   "notes": "Imported 0.635 x 1.27 m, scale ~0.7. Flat mesh, texture is a little coarse: fine on the floor, not for close-ups.",
+   "bbox_as_imported": {
+    "min": [
+     -0.3175,
+     -0.635,
+     -0.0
+    ],
+    "max": [
+     0.3175,
+     0.635,
+     0.0069
+    ]
+   },
+   "textures": 1
+  },
+  {
+   "priority": 1,
+   "name": "lavender_vase",
+   "file": "props/glb/lavender_vase.glb",
+   "source": "sketchfab",
+   "uid": "7c92205759f24f8fb0a0974d192e2c74",
+   "title": "lavender_vase",
+   "author": "mounica.choco9",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-7c92205759f24f8fb0a0974d192e2c74",
+   "dims_m": [
+    1.5899,
+    1.3438,
+    2.0
+   ],
+   "tris": 63984,
+   "kb": 6220,
+   "what": "lavender stems in a white egg-shaped ceramic vase",
+   "room": "bathroom",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.4
+   },
+   "notes": "Imported 2.0 m tall, scale 0.2. Base is not at Z=0 (see bbox_as_imported): place by bbox bottom.",
+   "bbox_as_imported": {
+    "min": [
+     -0.795,
+     -0.6719,
+     -1.0
+    ],
+    "max": [
+     0.795,
+     0.6719,
+     1.0
+    ]
+   },
+   "textures": 8
+  },
+  {
+   "priority": 1,
+   "name": "candle_black_jar",
+   "file": "props/glb/candle_black_jar.glb",
+   "source": "sketchfab",
+   "uid": "0af91cf4e4834430b9a5c138fd257560",
+   "title": "Black Matte Candle with Wooden Wick & Lid",
+   "author": "thethreedproject",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-0af91cf4e4834430b9a5c138fd257560",
+   "dims_m": [
+    1.3519,
+    1.3519,
+    1.0562
+   ],
+   "tris": 23282,
+   "kb": 7642,
+   "what": "matte black jar candle with wooden lid and label",
+   "room": "bathroom",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.12
+   },
+   "notes": "Imported ~9x too big. The lid floats above the jar in the model: move it down or lay it beside the candle. Label text on the jar.",
+   "bbox_as_imported": {
+    "min": [
+     -0.6609,
+     -0.6865,
+     0.0046
+    ],
+    "max": [
+     0.691,
+     0.6654,
+     1.0645
+    ]
+   },
+   "textures": 4
+  },
+  {
+   "priority": 1,
+   "name": "basil_pot",
+   "file": "props/glb/basil_pot.glb",
+   "source": "sketchfab",
+   "uid": "66923d135a1c4cb7814358cbdb80fda6",
+   "title": "Basil plant",
+   "author": "ellievaskali",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-66923d135a1c4cb7814358cbdb80fda6",
+   "dims_m": [
+    0.18,
+    0.1853,
+    0.3
+   ],
+   "tris": 39243,
+   "kb": 2769,
+   "what": "basil plant in a terracotta pot",
+   "room": "kitchen",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.3
+   },
+   "notes": "Scale as imported is real.",
+   "bbox_as_imported": {
+    "min": [
+     -0.0929,
+     -0.0876,
+     0.0
+    ],
+    "max": [
+     0.0872,
+     0.0977,
+     0.3
+    ]
+   },
+   "textures": 1
+  },
+  {
+   "priority": 1,
+   "name": "outdoor_table_monti",
+   "file": "props/glb/outdoor_table_monti.glb",
+   "source": "sketchfab",
+   "uid": "472c42cf01fa443a8ef9d0e788885d71",
+   "title": "Monti Indoor/Outdoor Coffee Table",
+   "author": "eltayerkebulan",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-472c42cf01fa443a8ef9d0e788885d71",
+   "dims_m": [
+    0.7931,
+    0.847,
+    0.2778
+   ],
+   "tris": 34660,
+   "kb": 4858,
+   "what": "low round white coffee table on three slab legs, indoor/outdoor",
+   "room": "loggia",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.85
+   },
+   "notes": "Scale as imported is real: top ~0.8 m, only 0.28 m high (low lounge table). Base is not at Z=0 (see bbox_as_imported): place by bbox bottom.",
+   "bbox_as_imported": {
+    "min": [
+     0.0699,
+     -0.4235,
+     -0.4783
+    ],
+    "max": [
+     0.863,
+     0.4235,
+     -0.2005
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 1,
+   "name": "tea_set_tray_black",
+   "file": "props/glb/tea_set_tray_black.glb",
+   "source": "sketchfab",
+   "uid": "99c0bcbb59fa4efebbb918df747e86a5",
+   "title": "Japanese Tea Set",
+   "author": "juyo",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-99c0bcbb59fa4efebbb918df747e86a5",
+   "dims_m": [
+    18.0671,
+    11.4543,
+    3.6428
+   ],
+   "tris": 9038,
+   "kb": 1121,
+   "what": "Japanese tea set: light wood tray, black cast teapot, five black cups",
+   "room": "loggia",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.4
+   },
+   "notes": "Imported ~45x too big. Light grey teapot, five dark cups on a pale wood tray.",
+   "bbox_as_imported": {
+    "min": [
+     -8.703,
+     -3.8156,
+     -0.3354
+    ],
+    "max": [
+     9.3641,
+     7.6387,
+     3.3075
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 2,
+   "name": "magazine_stack",
+   "file": "props/glb/magazine_stack.glb",
+   "source": "sketchfab",
+   "uid": "081bbc6af697476da7f057ad89697f62",
+   "title": "Books Magazines",
+   "author": "3dwalkabout",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-081bbc6af697476da7f057ad89697f62",
+   "dims_m": [
+    0.6938,
+    0.3678,
+    0.3662
+   ],
+   "tris": 1936,
+   "kb": 8967,
+   "what": "two tall stacks of design magazines with visible spines",
+   "room": "living",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.32
+   },
+   "notes": "Imported close to real (two stacks side by side, 0.69 wide, 0.37 high). Real magazine titles on the spines/covers.",
+   "bbox_as_imported": {
+    "min": [
+     -0.3571,
+     -0.2665,
+     -0.0
+    ],
+    "max": [
+     0.3366,
+     0.1013,
+     0.3662
+    ]
+   },
+   "textures": 4
+  },
+  {
+   "priority": 2,
+   "name": "soundbar",
+   "file": "props/glb/soundbar.glb",
+   "source": "sketchfab",
+   "uid": "7cf33febf603401586ffa5e18c312d31",
+   "title": "Q-Acoustics M3 Soundbar",
+   "author": "armourhome",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-7cf33febf603401586ffa5e18c312d31",
+   "dims_m": [
+    31.6353,
+    31.6353,
+    2.2701
+   ],
+   "tris": 849,
+   "kb": 653,
+   "what": "black fabric-front soundbar",
+   "room": "living",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.71
+   },
+   "notes": "Model sits DIAGONALLY (45 deg about Z) in the file, so bbox X = Y. Bar length should be ~1.0 m, which is a bbox side of 0.71 m. Rotate -45 deg to align with the TV wall.",
+   "bbox_as_imported": {
+    "min": [
+     -15.7069,
+     -16.2488,
+     0.0182
+    ],
+    "max": [
+     15.9284,
+     15.3865,
+     2.2882
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 2,
+   "name": "speaker_floor",
+   "file": "props/glb/speaker_floor.glb",
+   "source": "sketchfab",
+   "uid": "fca2467a01fa4b218c373fb699ebd0ac",
+   "title": "Photon's optimized Hifi speaker 3",
+   "author": "Professor_E12",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-fca2467a01fa4b218c373fb699ebd0ac",
+   "dims_m": [
+    0.2626,
+    0.4523,
+    1.053
+   ],
+   "tris": 7765,
+   "kb": 1016,
+   "what": "black floorstanding hi-fi speaker with copper cones",
+   "room": "living",
+   "real_size_m": {
+    "axis": "height",
+    "value": 1.05
+   },
+   "notes": "Scale as imported is real. Single speaker: duplicate for a stereo pair by the TV. Base is not at Z=0 (see bbox_as_imported): place by bbox bottom.",
+   "bbox_as_imported": {
+    "min": [
+     -0.1319,
+     -0.1387,
+     -0.296
+    ],
+    "max": [
+     0.1307,
+     0.3136,
+     0.757
+    ]
+   },
+   "textures": 11
+  },
+  {
+   "priority": 2,
+   "name": "pillows_basket",
+   "file": "props/glb/pillows_basket.glb",
+   "source": "sketchfab",
+   "uid": "71aa7653f4234514a9431ab9fb464a27",
+   "title": "Pillows in a Basket",
+   "author": "visthetique",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-71aa7653f4234514a9431ab9fb464a27",
+   "dims_m": [
+    141.7686,
+    148.6424,
+    119.1961
+   ],
+   "tris": 25334,
+   "kb": 6129,
+   "what": "wicker basket holding patterned cushions and a throw",
+   "room": "living",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.55
+   },
+   "notes": "Imported in cm-like units. Cushions are grey/charcoal geometric print, throw is brown burlap-like. Closest find to a casual blanket basket.",
+   "bbox_as_imported": {
+    "min": [
+     0.0,
+     -148.6424,
+     -0.0
+    ],
+    "max": [
+     141.7686,
+     -0.0,
+     119.1961
+    ]
+   },
+   "textures": 5
+  },
+  {
+   "priority": 2,
+   "name": "vase_blossom_black",
+   "file": "props/glb/vase_blossom_black.glb",
+   "source": "sketchfab",
+   "uid": "0f58352d377840cdbeef0bd71b24aff6",
+   "title": "flowers with the vase",
+   "author": "Gajk.Mv",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-0f58352d377840cdbeef0bd71b24aff6",
+   "dims_m": [
+    0.9261,
+    0.9771,
+    1.2137
+   ],
+   "tris": 83452,
+   "kb": 7487,
+   "what": "tall black vase with pink blossom branches",
+   "room": "bedroom",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.7
+   },
+   "notes": "Imported 1.21 m tall incl. branches (vase alone ~0.35 m at this scale). Echoes the blossom panel over the bed in the reference.",
+   "bbox_as_imported": {
+    "min": [
+     -0.4829,
+     -0.3758,
+     0.0
+    ],
+    "max": [
+     0.4431,
+     0.6013,
+     1.2137
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 2,
+   "name": "toaster_steel",
+   "file": "props/glb/toaster_steel.glb",
+   "source": "sketchfab",
+   "uid": "0dd620043178479db6752ab103b1e04e",
+   "title": "Toaster",
+   "author": "temp0.crazy",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-0dd620043178479db6752ab103b1e04e",
+   "dims_m": [
+    185.3826,
+    356.4149,
+    232.5541
+   ],
+   "tris": 4331,
+   "kb": 1363,
+   "what": "brushed steel two-slice toaster",
+   "room": "kitchen",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.19
+   },
+   "notes": "Imported in mm-like units. Brand name on the side; steel has light smudges.",
+   "bbox_as_imported": {
+    "min": [
+     -92.6913,
+     -170.1302,
+     -0.017
+    ],
+    "max": [
+     92.6913,
+     186.2845,
+     232.5371
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 2,
+   "name": "sculpture_figure8",
+   "file": "props/glb/sculpture_figure8.glb",
+   "source": "sketchfab",
+   "uid": "5d5dff084d854039aa38d5f272ba469a",
+   "title": "Figure 8 Sculpture",
+   "author": "robgon-art",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-5d5dff084d854039aa38d5f272ba469a",
+   "dims_m": [
+    76.5863,
+    75.5666,
+    177.8
+   ],
+   "tris": 5006,
+   "kb": 94,
+   "what": "white figure-eight abstract sculpture on a square plinth",
+   "room": "hallway",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.4
+   },
+   "notes": "Imported in cm-like units. Plain white: assign plaster or Calacatta marble. No image textures, flat material colours only.",
+   "bbox_as_imported": {
+    "min": [
+     -37.4986,
+     -40.0125,
+     -0.0
+    ],
+    "max": [
+     39.0877,
+     35.5541,
+     177.8
+    ]
+   },
+   "textures": 0
+  },
+  {
+   "priority": 1,
+   "name": "throw_blanket_grey",
+   "file": "props/glb/throw_blanket_grey.glb",
+   "source": "sketchfab",
+   "uid": "06963f2b245143da90a0ad3fedc055c5",
+   "title": "Shapespark low poly blankets kit",
+   "author": "shapespark",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-06963f2b245143da90a0ad3fedc055c5",
+   "dims_m": [
+    10.0,
+    10.0,
+    0.8134
+   ],
+   "tris": 7074,
+   "kb": 8944,
+   "what": "two grey knitted throw blankets, each draped over an edge",
+   "room": "living",
+   "real_size_m": {
+    "axis": "width",
+    "value": 10.0
+   },
+   "notes": "SCALE FACTOR 1.0: the file is in real metres, and the value 10.0 is only the 10 x 10 m floor plane that ships in the file. Delete 'Plane' (floor) and 'Cube.001' (white bench block); keep 'blanket_01' (0.53 x 0.89 x 0.42 m, hangs over an edge) and 'blanket_02' (0.52 x 0.37 x 0.35 m, hangs over a corner). They were draped over a 0.74 m high block, so they fit a sofa arm, the bed bench or the bed edge, not a flat surface.",
+   "bbox_as_imported": {
+    "min": [
+     -5.0,
+     -5.0,
+     -0.0
+    ],
+    "max": [
+     5.0,
+     5.0,
+     0.8134
+    ]
+   },
+   "textures": 1
+  },
+  {
+   "priority": 1,
+   "name": "towel_rail_hanging",
+   "file": "props/glb/towel_rail_hanging.glb",
+   "source": "sketchfab",
+   "uid": "c0ec4981fc8a44e3a3ca5fc80633ebde",
+   "title": "Towel Rail",
+   "author": "lonkplus",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-c0ec4981fc8a44e3a3ca5fc80633ebde",
+   "dims_m": [
+    0.2419,
+    2.1215,
+    1.4607
+   ],
+   "tris": 89260,
+   "kb": 4771,
+   "what": "chrome towel rail with a light grey patterned bath towel and two hand towels hanging",
+   "room": "bathroom",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.65
+   },
+   "notes": "Imported 2.12 m wide, scale ~0.31 (height then ~0.45 m). Wall-mounted: back of the rail goes against the wall, rail runs along Y. 89k tris.",
+   "bbox_as_imported": {
+    "min": [
+     -0.1319,
+     -1.4156,
+     0.0005
+    ],
+    "max": [
+     0.11,
+     0.7059,
+     1.4612
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 1,
+   "name": "lantern_black",
+   "file": "props/glb/lantern_black.glb",
+   "source": "sketchfab",
+   "uid": "dd0a255416fa47ddb9e5c179d86ef437",
+   "title": "Candle Lantern",
+   "author": "LaetitiaIrata",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-dd0a255416fa47ddb9e5c179d86ef437",
+   "dims_m": [
+    196.8504,
+    196.8505,
+    360.942
+   ],
+   "tris": 6313,
+   "kb": 680,
+   "what": "black metal candle lantern with glass panes, cross bars and a lit candle",
+   "room": "loggia",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.35
+   },
+   "notes": "Imported in mm-like units. Candle flame may want an emissive material. Floor or table lantern for the loggia.",
+   "bbox_as_imported": {
+    "min": [
+     0.0,
+     -0.0,
+     -9.8426
+    ],
+    "max": [
+     196.8504,
+     196.8505,
+     351.0994
+    ]
+   },
+   "textures": 6
+  },
+  {
+   "priority": 1,
+   "name": "folded_blankets_stack",
+   "file": "props/glb/folded_blankets_stack.glb",
+   "source": "sketchfab",
+   "uid": "ac31c5ae6eb0449091c371556bb63e00",
+   "title": "Stack of Folded Clothes | Crafted by jerovdl",
+   "author": "Jerovdl",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-ac31c5ae6eb0449091c371556bb63e00",
+   "dims_m": [
+    0.4902,
+    0.4122,
+    0.3612
+   ],
+   "tris": 5512,
+   "kb": 263,
+   "what": "neat stack of six folded textiles in grey, sand, olive, navy, white and black",
+   "room": "bedroom",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.49
+   },
+   "notes": "Scale as imported is real (0.49 x 0.41 x 0.36 m). Use on the bed bench or in the wardrobe as folded blankets/linen. Low-res textures (263 kb).",
+   "bbox_as_imported": {
+    "min": [
+     -0.2451,
+     -0.2061,
+     0.0
+    ],
+    "max": [
+     0.2451,
+     0.2061,
+     0.3612
+    ]
+   },
+   "textures": 1
+  },
+  {
+   "priority": 1,
+   "name": "high_heels_pair",
+   "file": "props/glb/high_heels_pair.glb",
+   "source": "sketchfab",
+   "uid": "e968fd35a2f1474996bc1536ae85970f",
+   "title": "Classic high heel pumps",
+   "author": "Earl_1",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-e968fd35a2f1474996bc1536ae85970f",
+   "dims_m": [
+    12.0781,
+    10.5684,
+    9.47
+   ],
+   "tris": 65042,
+   "kb": 1569,
+   "what": "pair of grey-lilac suede stiletto pumps",
+   "room": "hallway",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.25
+   },
+   "notes": "Arbitrary scale (~48x); value is shoe length. Flat material colour only. ORIGIN FAR FROM GEOMETRY (see bbox_as_imported): recentre before placing. No image textures, flat material colours only.",
+   "bbox_as_imported": {
+    "min": [
+     -2.8226,
+     -21.0104,
+     -4.6243
+    ],
+    "max": [
+     9.2555,
+     -10.442,
+     4.8458
+    ]
+   },
+   "textures": 0
+  },
+  {
+   "priority": 1,
+   "name": "plates_stack_white",
+   "file": "props/glb/plates_stack_white.glb",
+   "source": "sketchfab",
+   "uid": "3f9cd1e822f04de4bfb4f96ed1a57d74",
+   "title": "Plates",
+   "author": "Sylla00",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-3f9cd1e822f04de4bfb4f96ed1a57d74",
+   "dims_m": [
+    326.2218,
+    326.2218,
+    107.5074
+   ],
+   "tris": 142848,
+   "kb": 5104,
+   "what": "stack of eight plain white dinner plates",
+   "room": "dining",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.27
+   },
+   "notes": "Imported in mm-like units; value is plate diameter. 143k tris for a simple stack: fine as one hero stack on the counter or table end, do not duplicate many times. No image textures, flat material colours only.",
+   "bbox_as_imported": {
+    "min": [
+     -163.1109,
+     -163.1109,
+     -0.7246
+    ],
+    "max": [
+     163.1109,
+     163.1109,
+     106.7828
+    ]
+   },
+   "textures": 0
+  },
+  {
+   "priority": 2,
+   "name": "cutlery_set_steel",
+   "file": "props/glb/cutlery_set_steel.glb",
+   "source": "sketchfab",
+   "uid": "4b7c5f0ce7bf475bac9b2108bcd4531f",
+   "title": "Simple cutlery set",
+   "author": "akeelah",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-4b7c5f0ce7bf475bac9b2108bcd4531f",
+   "dims_m": [
+    7.6994,
+    5.7399,
+    0.5364
+   ],
+   "tris": 1204,
+   "kb": 876,
+   "what": "stainless steel cutlery laid in a row: 2 forks, 2 spoons, 2 knives",
+   "room": "dining",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.31
+   },
+   "notes": "Arbitrary scale (~25x); value is the row width, which makes a knife ~0.23 m long (estimate). Split the pieces for place settings.",
+   "bbox_as_imported": {
+    "min": [
+     -1.2098,
+     -4.6759,
+     -0.3372
+    ],
+    "max": [
+     6.4897,
+     1.064,
+     0.1991
+    ]
+   },
+   "textures": 10
+  },
+  {
+   "priority": 2,
+   "name": "place_setting",
+   "file": "props/glb/place_setting.glb",
+   "source": "sketchfab",
+   "uid": "7e3aeb6622ce4672968d8cabbb63cbd3",
+   "title": "Low Poly Tableware",
+   "author": "Yanez-Designs",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-7e3aeb6622ce4672968d8cabbb63cbd3",
+   "dims_m": [
+    297.3533,
+    481.0803,
+    101.1942
+   ],
+   "tris": 2920,
+   "kb": 677,
+   "what": "one place setting on a woven charcoal placemat: white plate, knife, fork on a grey napkin, water glass",
+   "room": "dining",
+   "real_size_m": {
+    "axis": "width",
+    "value": 0.45
+   },
+   "notes": "Imported in mm-like units; value is the placemat's long side. Simple geometry (2.9k tris), reads fine at table distance, not for close-ups. The glass is opaque grey: give it a glass material. Duplicate 4-6x around the table.",
+   "bbox_as_imported": {
+    "min": [
+     -148.6767,
+     -240.5401,
+     -0.0001
+    ],
+    "max": [
+     148.6767,
+     240.5401,
+     101.1941
+    ]
+   },
+   "textures": 5
+  },
+  {
+   "priority": 2,
+   "name": "champagne_bottle",
+   "file": "props/glb/champagne_bottle.glb",
+   "source": "sketchfab",
+   "uid": "a3947c1c74484bc2940e60ffd2e84b9a",
+   "title": "Bottle of Champagne",
+   "author": "Sirolalo",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-a3947c1c74484bc2940e60ffd2e84b9a",
+   "dims_m": [
+    0.0928,
+    0.0928,
+    0.3773
+   ],
+   "tris": 9216,
+   "kb": 3408,
+   "what": "dark champagne bottle with silver-cream foil and a cream label",
+   "room": "dining",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.32
+   },
+   "notes": "Imported 0.377 m tall, scale ~0.85. A real champagne brand name is on the label.",
+   "bbox_as_imported": {
+    "min": [
+     -0.0464,
+     -0.0464,
+     -0.0022
+    ],
+    "max": [
+     0.0464,
+     0.0464,
+     0.3751
+    ]
+   },
+   "textures": 6
+  },
+  {
+   "priority": 2,
+   "name": "phone",
+   "file": "props/glb/phone.glb",
+   "source": "sketchfab",
+   "uid": "4328dea00e47497dbeac73c556121bc9",
+   "title": "Apple iPhone 13 Pro Max",
+   "author": "DatSketch",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-4328dea00e47497dbeac73c556121bc9",
+   "dims_m": [
+    0.4873,
+    0.0633,
+    0.9905
+   ],
+   "tris": 28063,
+   "kb": 1585,
+   "what": "smartphone, light blue aluminium back with triple camera",
+   "room": "bedroom",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.161
+   },
+   "notes": "Imported STANDING upright and ~6x too big (Z is the long side): scale and rotate 90 deg to lay it on the nightstand, screen or back up. Brand logo on the back. Base is not at Z=0 (see bbox_as_imported): place by bbox bottom.",
+   "bbox_as_imported": {
+    "min": [
+     -0.2437,
+     -0.0379,
+     -0.4953
+    ],
+    "max": [
+     0.2436,
+     0.0254,
+     0.4952
+    ]
+   },
+   "textures": 3
+  },
+  {
+   "priority": 1,
+   "name": "vase_black",
+   "file": "props/glb/vase_black.glb",
+   "source": "sketchfab",
+   "uid": "4d6810fae48b49928d765c4bcdd06f29",
+   "title": "Black Vase",
+   "author": "inven2000",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-4d6810fae48b49928d765c4bcdd06f29",
+   "dims_m": [
+    0.2773,
+    0.2773,
+    0.4355
+   ],
+   "tris": 39840,
+   "kb": 1544,
+   "what": "matte black bottle-shaped vase with long neck and glossy lip",
+   "room": "dining",
+   "real_size_m": {
+    "axis": "height",
+    "value": 0.4
+   },
+   "notes": "Scale as imported is close to real (0.44 m). Empty vase: good centre piece for the dining table or the hallway console. Base is not at Z=0 (see bbox_as_imported): place by bbox bottom.",
+   "bbox_as_imported": {
+    "min": [
+     -0.1386,
+     -0.1386,
+     -0.2177
+    ],
+    "max": [
+     0.1386,
+     0.1386,
+     0.2177
+    ]
+   },
+   "textures": 3
+  }
+ ],
+ "polyhaven": [
+  {
+   "id": "ceramic_vase_01",
+   "what": "white glazed bottle-neck ceramic vase",
+   "room": "living",
+   "real_height_m": 0.401,
+   "dims_mm": [
+    205,
+    206,
+    401
+   ]
+  },
+  {
+   "id": "ceramic_vase_02",
+   "what": "white matte wide-shoulder ceramic vase",
+   "room": "dining",
+   "real_height_m": 0.309,
+   "dims_mm": [
+    220,
+    221,
+    309
+   ]
+  },
+  {
+   "id": "ceramic_vase_04",
+   "what": "white matte ceramic jug-vase with small handle",
+   "room": "bedroom",
+   "real_height_m": 0.342,
+   "dims_mm": [
+    183,
+    182,
+    342
+   ]
+  },
+  {
+   "id": "ceramic_vase_03",
+   "what": "tall square white ceramic vase",
+   "room": "hallway",
+   "real_height_m": 0.414,
+   "dims_mm": [
+    112,
+    112,
+    414
+   ]
+  },
+  {
+   "id": "marble_bust_01",
+   "what": "white marble classical bust on a round base, for the sideboard or a console",
+   "room": "living",
+   "real_height_m": 0.515,
+   "dims_mm": [
+    272,
+    300,
+    515
+   ]
+  },
+  {
+   "id": "chess_set",
+   "what": "marble chess board with pieces, black and white",
+   "room": "living",
+   "real_height_m": 0.112,
+   "dims_mm": [
+    553,
+    553,
+    112
+   ]
+  },
+  {
+   "id": "wooden_bowl_01",
+   "what": "live-edge carved wooden bowl, warm brown",
+   "room": "dining",
+   "real_height_m": 0.094,
+   "dims_mm": [
+    313,
+    309,
+    94
+   ]
+  },
+  {
+   "id": "wine_bottles_01",
+   "what": "four wine/sparkling bottles with labels",
+   "room": "kitchen",
+   "real_height_m": 0.331,
+   "dims_mm": [
+    676,
+    81,
+    331
+   ]
+  },
+  {
+   "id": "lemon",
+   "what": "single lemon, photoscan; scatter 3-4 in a bowl or on a board",
+   "room": "kitchen",
+   "real_height_m": 0.095,
+   "dims_mm": [
+    69,
+    68,
+    95
+   ]
+  },
+  {
+   "id": "croissant",
+   "what": "croissant, photoscan; on a plate next to the coffee cup",
+   "room": "kitchen",
+   "real_height_m": 0.062,
+   "dims_mm": [
+    200,
+    76,
+    62
+   ]
+  },
+  {
+   "id": "standing_picture_frame_01",
+   "what": "black standing photo frame with white mat, B/W canal photo",
+   "room": "bedroom",
+   "real_height_m": 0.25,
+   "dims_mm": [
+    201,
+    100,
+    250
+   ]
+  },
+  {
+   "id": "wall_clock",
+   "what": "round brushed-steel wall clock, white dial",
+   "room": "kitchen",
+   "real_height_m": 0.32,
+   "dims_mm": [
+    320,
+    47,
+    320
+   ]
+  }
+ ],
+ "art": [
+  {
+   "name": "art_dining_large",
+   "file": "props/art/art_dining_large.jpg",
+   "title": "Chrysanthemums by a Stream",
+   "artist": "Ogata Kōrin (Japanese, 1658–1716)",
+   "date": "c. 1715–30 or after",
+   "source_url": "https://clevelandart.org/art/1958.206.2",
+   "license": "CC0 (Cleveland Museum of Art Open Access)",
+   "px": [
+    2560,
+    1208
+   ],
+   "where": "dining wall, large statement piece (wide gold screen, ~2.1:1; hang ~2.6-3.0 m wide)"
+  },
+  {
+   "name": "art_dining_large_alt",
+   "file": "props/art/art_dining_large_alt.jpg",
+   "title": "Winter and Summer Flowers",
+   "artist": "Kaihō Yūshō (Japanese, 1533–1615)",
+   "date": "c. 1600",
+   "source_url": "https://clevelandart.org/art/1987.40.2",
+   "license": "CC0 (Cleveland Museum of Art Open Access)",
+   "px": [
+    2560,
+    1185
+   ],
+   "where": "alternative for the dining wall or living wall (paler gold, quieter)"
+  },
+  {
+   "name": "art_hall_pair_a",
+   "file": "props/art/art_hall_pair_a.jpg",
+   "title": "South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji",
+   "artist": "Katsushika Hokusai (Japanese, 1760–1849)",
+   "date": "early 1830s",
+   "source_url": "https://clevelandart.org/art/1930.189",
+   "license": "CC0 (Cleveland Museum of Art Open Access)",
+   "px": [
+    1686,
+    1155
+   ],
+   "where": "hallway, left of the pair"
+  },
+  {
+   "name": "art_hall_pair_b",
+   "file": "props/art/art_hall_pair_b.jpg",
+   "title": "Rain Below the Mountain (from the series Thirty-six Views of Mt. Fuji)",
+   "artist": "Katsushika Hokusai (Japanese, 1760–1849)",
+   "date": "early 1830s",
+   "source_url": "https://clevelandart.org/art/1940.1002",
+   "license": "CC0 (Cleveland Museum of Art Open Access)",
+   "px": [
+    1686,
+    1138
+   ],
+   "where": "hallway, right of the pair"
+  },
+  {
+   "name": "art_bedroom",
+   "file": "props/art/art_bedroom.jpg",
+   "title": "Chrysanthemum",
+   "artist": "Piet Mondrian (Dutch, 1872–1944)",
+   "date": "1906–42",
+   "source_url": "https://clevelandart.org/art/1958.38",
+   "license": "CC0 (Cleveland Museum of Art Open Access)",
+   "px": [
+    1686,
+    1808
+   ],
+   "where": "bedroom, above bed or opposite wall"
+  },
+  {
+   "name": "art_living_mondrian",
+   "file": "props/art/art_living_mondrian.jpg",
+   "title": "Composition with Red, Yellow, and Blue",
+   "artist": "Piet Mondrian (Dutch, 1872–1944)",
+   "date": "1927",
+   "source_url": "https://clevelandart.org/art/1967.215",
+   "license": "CC0 (Cleveland Museum of Art Open Access)",
+   "px": [
+    1686,
+    1710
+   ],
+   "where": "living room"
+  },
+  {
+   "name": "art_living_freundlich",
+   "file": "props/art/art_living_freundlich.jpg",
+   "title": "Composition",
+   "artist": "Otto Freundlich (German, 1878–1943)",
+   "date": "1924",
+   "source_url": "https://clevelandart.org/art/1992.277",
+   "license": "CC0 (Cleveland Museum of Art Open Access)",
+   "px": [
+    1686,
+    2344
+   ],
+   "where": "living room or hallway end wall"
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+  "textures": {
+    "tex_nero_marquina": {
+      "id": "tex_nero_marquina",
+      "status": "cached",
+      "path": "data/apartments/loft/higgsfield_assets/textures/tex_nero_marquina.jpg"
+    },
+    "tex_calacatta_gold": {
+      "id": "tex_calacatta_gold",
+      "status": "cached",
+      "path": "data/apartments/loft/higgsfield_assets/textures/tex_calacatta_gold.jpg"
+    },
+    "tex_pietra_grey": {
+      "id": "tex_pietra_grey",
+      "status": "cached",
+      "path": "data/apartments/loft/higgsfield_assets/textures/tex_pietra_grey.jpg"
+    }
+  },
+  "studio": {
+    "terracotta_dining_chair": {
+      "id": "terracotta_dining_chair",
+      "status": "cached",
+      "path": "data/apartments/loft/higgsfield_assets/studio/terracotta_dining_chair.jpg"
+    },
+    "terracotta_bolster_sofa": {
+      "id": "terracotta_bolster_sofa",
+      "status": "cached",
+      "path": "data/apartments/loft/higgsfield_assets/studio/terracotta_bolster_sofa.jpg"
+    },
+    "cream_boucle_armchair": {
+      "id": "cream_boucle_armchair",
+      "status": "cached",
+      "path": "data/apartments/loft/higgsfield_assets/studio/cream_boucle_armchair.jpg"
+    },
+    "terracotta_luxury_bed": {
+      "id": "terracotta_luxury_bed",
+      "status": "cached",
+      "path": "data/apartments/loft/higgsfield_assets/studio/terracotta_luxury_bed.jpg"
+    },
+    "terracotta_ribbed_bench": {
+      "id": "terracotta_ribbed_bench",
+      "status": "cached",
+      "path": "data/apartments/loft/higgsfield_assets/studio/terracotta_ribbed_bench.jpg"
+    },
+    "nested_marble_coffee_tables": {
+      "id": "nested_marble_coffee_tables",
+      "status": "cached",
+      "path": "data/apartments/loft/higgsfield_assets/studio/nested_marble_coffee_tables.jpg"
+    },
+    "sculpted_ceramic_bowl": {
+      "id": "sculpted_ceramic_bowl",
+      "status": "cached",
+      "path": "data/apartments/loft/higgsfield_assets/studio/sculpted_ceramic_bowl.jpg"
+    },
+    "cylindrical_nightstand": {
+      "id": "cylindrical_nightstand",
+      "status": "cached",
+      "path": "data/apartments/loft/higgsfield_assets/studio/cylindrical_nightstand.jpg"
+    },
+    "rattan_loggia_chair": {
+      "id": "rattan_loggia_chair",
+      "status": "cached",
+      "path": "data/apartments/loft/higgsfield_assets/studio/rattan_loggia_chair.jpg"
+    },
+    "kitchen_ceramic_set": {
+      "id": "kitchen_ceramic_set",
+      "status": "cached",
+      "path": "data/apartments/loft/higgsfield_assets/studio/kitchen_ceramic_set.jpg"
+    },
+    "wood_sun_lounger": {
+      "id": "wood_sun_lounger",
+      "status": "cached",
+      "path": "data/apartments/loft/higgsfield_assets/studio/wood_sun_lounger.jpg"
+    },
+    "hydrangea_glass_vase": {
+      "id": "hydrangea_glass_vase",
+      "status": "generated",
+      "path": "data/apartments/loft/higgsfield_assets/studio/hydrangea_glass_vase.jpg",
+      "url": "<redacted>",
+      "duration_s": 21.2
+    }
+  },
+  "models_3d": {
+    "terracotta_bolster_sofa": {
+      "id": "terracotta_bolster_sofa",
+      "status": "generated",
+      "glb_path": "data/apartments/loft/higgsfield_assets/glb/terracotta_bolster_sofa.glb",
+      "url": "<redacted>",
+      "quality": "detailed",
+      "size_kb": 11674,
+      "duration_s": 137.8
+    },
+    "terracotta_dining_chair": {
+      "id": "terracotta_dining_chair",
+      "status": "generated",
+      "glb_path": "data/apartments/loft/higgsfield_assets/glb/terracotta_dining_chair.glb",
+      "url": "<redacted>",
+      "quality": "detailed",
+      "size_kb": 12702,
+      "duration_s": 173.7
+    },
+    "cream_boucle_armchair": {
+      "id": "cream_boucle_armchair",
+      "status": "generated",
+      "glb_path": "data/apartments/loft/higgsfield_assets/glb/cream_boucle_armchair.glb",
+      "url": "<redacted>",
+      "quality": "detailed",
+      "size_kb": 17765,
+      "duration_s": 202.1
+    },
+    "nested_marble_coffee_tables": {
+      "id": "nested_marble_coffee_tables",
+      "status": "generated",
+      "glb_path": "data/apartments/loft/higgsfield_assets/glb/nested_marble_coffee_tables.glb",
+      "url": "<redacted>",
+      "quality": "standard",
+      "size_kb": 4082,
+      "duration_s": 103.0
+    },
+    "terracotta_luxury_bed": {
+      "id": "terracotta_luxury_bed",
+      "status": "generated",
+      "glb_path": "data/apartments/loft/higgsfield_assets/glb/terracotta_luxury_bed.glb",
+      "url": "<redacted>",
+      "quality": "detailed",
+      "size_kb": 10047,
+      "duration_s": 171.7
+    },
+    "terracotta_ribbed_bench": {
+      "id": "terracotta_ribbed_bench",
+      "status": "generated",
+      "glb_path": "data/apartments/loft/higgsfield_assets/glb/terracotta_ribbed_bench.glb",
+      "url": "<redacted>",
+      "quality": "detailed",
+      "size_kb": 15923,
+      "duration_s": 139.6
+    },
+    "sculpted_ceramic_bowl": {
+      "id": "sculpted_ceramic_bowl",
+      "status": "generated",
+      "glb_path": "data/apartments/loft/higgsfield_assets/glb/sculpted_ceramic_bowl.glb",
+      "url": "<redacted>",
+      "quality": "standard",
+      "size_kb": 4622,
+      "duration_s": 106.5
+    },
+    "hydrangea_glass_vase": {
+      "id": "hydrangea_glass_vase",
+      "status": "generated",
+      "glb_path": "data/apartments/loft/higgsfield_assets/glb/hydrangea_glass_vase.glb",
+      "url": "<redacted>",
+      "quality": "standard",
+      "size_kb": 4919,
+      "duration_s": 136.2
+    },
+    "cylindrical_nightstand": {
+      "id": "cylindrical_nightstand",
+      "status": "generated",
+      "glb_path": "data/apartments/loft/higgsfield_assets/glb/cylindrical_nightstand.glb",
+      "url": "<redacted>",
+      "quality": "standard",
+      "size_kb": 3170,
+      "duration_s": 165.9
+    },
+    "wood_sun_lounger": {
+      "id": "wood_sun_lounger",
+      "status": "generated",
+      "glb_path": "data/apartments/loft/higgsfield_assets/glb/wood_sun_lounger.glb",
+      "url": "<redacted>",
+      "quality": "standard",
+      "size_kb": 3741,
+      "duration_s": 109.2
+    },
+    "rattan_loggia_chair": {
+      "id": "rattan_loggia_chair",
+      "status": "generated",
+      "glb_path": "data/apartments/loft/higgsfield_assets/glb/rattan_loggia_chair.glb",
+      "url": "<redacted>",
+      "quality": "standard",
+      "size_kb": 4853,
+      "duration_s": 166.9
+    },
+    "kitchen_ceramic_set": {
+      "id": "kitchen_ceramic_set",
+      "status": "generated",
+      "glb_path": "data/apartments/loft/higgsfield_assets/glb/kitchen_ceramic_set.glb",
+      "url": "<redacted>",
+      "quality": "standard",
+      "size_kb": 3138,
+      "duration_s": 137.3
+    }
+  },
+  "errors": [],
+  "account_status": "<redacted>"
+}

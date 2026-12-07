@@ -1,0 +1,182 @@
+[
+ {
+  "name": "x_coffee",
+  "location": [
+   95.0,
+   -118.0,
+   170.0
+  ],
+  "rotation": [
+   -53.47,
+   90.0,
+   0.0
+  ],
+  "lens_mm": 22,
+  "aperture": 5.6
+ },
+ {
+  "name": "x_credenza",
+  "location": [
+   50.0,
+   -88.0,
+   125.0
+  ],
+  "rotation": [
+   -12.68,
+   90.0,
+   0.0
+  ],
+  "lens_mm": 20,
+  "aperture": 5.6
+ },
+ {
+  "name": "x_kitchen_counter",
+  "location": [
+   -70.0,
+   -218.0,
+   150.0
+  ],
+  "rotation": [
+   -16.39,
+   180.0,
+   0.0
+  ],
+  "lens_mm": 18,
+  "aperture": 5.6
+ },
+ {
+  "name": "x_dining_wall",
+  "location": [
+   60.0,
+   -78.0,
+   150.0
+  ],
+  "rotation": [
+   -1.36,
+   -90.0,
+   0.0
+  ],
+  "lens_mm": 18,
+  "aperture": 5.6
+ },
+ {
+  "name": "x_hall",
+  "location": [
+   -340.0,
+   82.0,
+   150.0
+  ],
+  "rotation": [
+   -16.6,
+   -116.57,
+   0.0
+  ],
+  "lens_mm": 16,
+  "aperture": 5.6
+ },
+ {
+  "name": "x_hall_art",
+  "location": [
+   -410.0,
+   -18.0,
+   150.0
+  ],
+  "rotation": [
+   -1.91,
+   90.0,
+   0.0
+  ],
+  "lens_mm": 16,
+  "aperture": 5.6
+ },
+ {
+  "name": "x_bed_side",
+  "location": [
+   260.0,
+   252.0,
+   150.0
+  ],
+  "rotation": [
+   -15.94,
+   145.18,
+   0.0
+  ],
+  "lens_mm": 18,
+  "aperture": 5.6
+ },
+ {
+  "name": "x_bed_credenza",
+  "location": [
+   90.0,
+   352.0,
+   140.0
+  ],
+  "rotation": [
+   -17.53,
+   -90.0,
+   0.0
+  ],
+  "lens_mm": 18,
+  "aperture": 5.6
+ },
+ {
+  "name": "x_bath_vanity",
+  "location": [
+   -380.0,
+   332.0,
+   150.0
+  ],
+  "rotation": [
+   -16.39,
+   -90.0,
+   0.0
+  ],
+  "lens_mm": 16,
+  "aperture": 5.6
+ },
+ {
+  "name": "x_armchair",
+  "location": [
+   110.0,
+   -88.0,
+   145.0
+  ],
+  "rotation": [
+   -16.55,
+   146.31,
+   0.0
+  ],
+  "lens_mm": 18,
+  "aperture": 5.6
+ },
+ {
+  "name": "x_loggia",
+  "location": [
+   420.0,
+   142.0,
+   150.0
+  ],
+  "rotation": [
+   -15.52,
+   -90.8,
+   0.0
+  ],
+  "lens_mm": 18,
+  "aperture": 5.6
+ },
+ {
+  "name": "x_wardrobe",
+  "location": [
+   200.0,
+   322.0,
+   145.0
+  ],
+  "rotation": [
+   -2.95,
+   164.05,
+   0.0
+  ],
+  "lens_mm": 16,
+  "aperture": 5.6
+ }
+]

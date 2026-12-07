@@ -1,0 +1,239 @@
+{
+  "apartment_specific": true,
+  "generated_at": "2026-12-06T13:31:05Z",
+  "source": "mflux Z-Image Turbo (contributed panorama)",
+  "cost_usd": 0.0,
+  "backend": "mflux",
+  "model": "filipstrand/Z-Image-Turbo-mflux-4bit",
+  "note": "Prompt and seed were not recorded. Generated at a 110° FOV (2:1, 1536x768) from the building coordinates [20.985465, 52.232258]; centre crop keeps PKiN and Varso.",
+  "alternatives": {
+    "fal": {
+      "apartment_specific": true,
+      "generated_at": "2026-12-06T11:59:15Z",
+      "source": "fal-ai/nano-banana-pro + fal-ai/nano-banana-pro/edit (run via fal MCP tool, no FAL_KEY in env)",
+      "cost_usd": 0.3,
+      "building_slug": "sample-building",
+      "floor": 3,
+      "eye_height_m": 12,
+      "azimuth_deg": 95.0,
+      "tile_hfov_deg": 90.0,
+      "files": {
+        "warsaw_day_fal.jpg": {
+          "width": 2752,
+          "height": 1536,
+          "fal_request_id": "01a24b36-5412-7bb3-9146-bf7961941de5"
+        },
+        "warsaw_night_fal.jpg": {
+          "width": 2752,
+          "height": 1536,
+          "fal_request_id": "01a24b37-1277-7b73-acf8-e8af460b7313"
+        }
+      },
+      "prompts": {
+        "day": "Photorealistic eye-level architectural photograph, 90-degree horizontal field of view, camera exactly level so the horizon line sits at the vertical centre of the frame, perfectly straight vertical lines (tilt-shift corrected). Taken from a 3rd-floor apartment window, 12 m above the street, in the Wola district of Warsaw, Poland, looking east toward Warsaw city centre. No window frame, no glass, no reflections, no people close up, no text, no watermark.\n\nForeground and lower half: the street below with mature linden trees whose crowns reach just about eye level, parked cars and pavement, and across the street a row of 6-8 storey buildings: renovated red-brick former brewery buildings and contemporary residential and office blocks with light stone and glass facades. Their rooftops sit around eye level, so the distant skyline rises above them.\n\nUpper half, 0.7-1.3 km away, the real Warsaw skyline seen from the west, at true scale and in these horizontal positions (0% = left edge, 100% = right edge): left 0-35%: lower 1960s residential blocks of Mirow and treetops, no skyscrapers; 40%: Cosmopolitan Twarda 4, slender 160 m residential glass tower with a curved crown; 52%: Q22, angular faceted grey-glass office tower 155 m; 60%: Rondo 1, dark glass rectangular office tower 192 m, and directly behind it and slightly right the Palace of Culture and Science, stone Socialist-realist tower with pinnacles and a tall thin spire, 237 m, partly hidden; 61-71%: Warsaw Financial Center, Zlota 44 (sail-shaped curved glass residential tower) and the InterContinental hotel tower; 87%: Varso Tower, the tallest, very slim light glass skyscraper with a long needle spire, 310 m; 91%: the Warsaw Marriott hotel tower with a rooftop antenna; 100% edge: Mennica Legacy Tower, a closer 140 m glass office tower.\n\nNatural daylight, mild late morning, soft scattered white clouds in a pale blue sky, gentle atmospheric haze on the distant towers, realistic colours, high detail, sharp, Canon EOS R5 24 mm rectilinear lens.",
+        "night": "Turn this exact photograph into the same view at night, about one hour after sunset (late blue hour). Keep the camera, framing, horizon, every building, tower, tree, street and car in exactly the same position, shape and size; change only the lighting. Deep navy-blue sky with a faint glow near the horizon, no stars, no moon. Office towers with many lit windows in warm white and cool white, the Palace of Culture and Science floodlit in warm golden light, red aviation lights on the tallest towers and spires, foreground buildings with some warm lit apartment windows, warm street lamps, car lights, trees lit softly from below. Photorealistic long-exposure night photograph, clean, low noise, straight verticals, no window frame, no reflections, no text or watermark."
+      },
+      "visible_landmarks": [
+        {
+          "name": "Varso Tower",
+          "distance_m": 1003,
+          "bearing_deg": 132.2,
+          "offset_deg": 37.2,
+          "side": "right",
+          "height_m": 310,
+          "look": "Varso Tower, a slim glass skyscraper with a tall needle spire",
+          "tile_x": 0.91,
+          "elev_deg": 16.5
+        },
+        {
+          "name": "Mennica Legacy Tower",
+          "distance_m": 468,
+          "bearing_deg": 141.2,
+          "offset_deg": 46.2,
+          "side": "right",
+          "height_m": 140,
+          "look": "Mennica Legacy Tower, a closer glass office tower",
+          "tile_x": 1.0,
+          "elev_deg": 15.3
+        },
+        {
+          "name": "Rondo 1",
+          "distance_m": 815,
+          "bearing_deg": 99.4,
+          "offset_deg": 4.4,
+          "side": "center",
+          "height_m": 192,
+          "look": "Rondo 1 dark glass office tower",
+          "tile_x": 0.55,
+          "elev_deg": 12.4
+        },
+        {
+          "name": "Q22",
+          "distance_m": 683,
+          "bearing_deg": 93.7,
+          "offset_deg": -1.3,
+          "side": "center",
+          "height_m": 155,
+          "look": "Q22 angular faceted glass tower",
+          "tile_x": 0.49,
+          "elev_deg": 11.8
+        },
+        {
+          "name": "Cosmopolitan Twarda 4",
+          "distance_m": 862,
+          "bearing_deg": 85.6,
+          "offset_deg": -9.4,
+          "side": "center",
+          "height_m": 160,
+          "look": "Cosmopolitan Twarda 4, slender residential glass tower with a curved crown",
+          "tile_x": 0.4,
+          "elev_deg": 9.7
+        },
+        {
+          "name": "Palace of Culture and Science",
+          "distance_m": 1288,
+          "bearing_deg": 104.4,
+          "offset_deg": 9.4,
+          "side": "center",
+          "height_m": 237,
+          "look": "the Palace of Culture and Science with its tall spire and clock",
+          "tile_x": 0.6,
+          "elev_deg": 9.9
+        },
+        {
+          "name": "Złota 44",
+          "distance_m": 1054,
+          "bearing_deg": 110.3,
+          "offset_deg": 15.3,
+          "side": "right",
+          "height_m": 192,
+          "look": "Złota 44, sail-shaped curved glass residential tower",
+          "tile_x": 0.67,
+          "elev_deg": 9.7
+        },
+        {
+          "name": "Warsaw Financial Center",
+          "distance_m": 1124,
+          "bearing_deg": 105.4,
+          "offset_deg": 10.4,
+          "side": "center",
+          "height_m": 165,
+          "look": "Warsaw Financial Center, granite-and-glass office tower",
+          "tile_x": 0.62,
+          "elev_deg": 7.7
+        },
+        {
+          "name": "Warsaw Marriott",
+          "distance_m": 1201,
+          "bearing_deg": 131.5,
+          "offset_deg": 36.5,
+          "side": "right",
+          "height_m": 170,
+          "look": "the Marriott tower with rooftop antenna",
+          "tile_x": 0.91,
+          "elev_deg": 7.5
+        }
+      ]
+    }
+  },
+  "building_slug": "sample-building",
+  "floor": 3,
+  "eye_height_m": 12,
+  "azimuth_deg": 95.0,
+  "tile_hfov_deg": 90.0,
+  "files": {
+    "warsaw_day.jpg": {
+      "width": 1365,
+      "height": 768,
+      "crop": "centre crop 85..1450 of 1536x768 (16:9 for the 90° tile)",
+      "source_file": "<contributed>"
+    },
+    "warsaw_night.jpg": {
+      "width": 1365,
+      "height": 768,
+      "crop": "centre crop 85..1450 of 1536x768 (16:9 for the 90° tile)",
+      "source_file": "<contributed>"
+    }
+  },
+  "prompts": {},
+  "visible_landmarks": [
+    {
+      "name": "Liberty Tower",
+      "distance_m": 97,
+      "dist_exact_m": 97.21021094462667,
+      "bearing_deg": 83.6,
+      "offset_deg": -11.4,
+      "off_exact_deg": -11.39822165290559,
+      "side": "center",
+      "height_m": 150,
+      "look": "Liberty Tower, a 150 m residential tower",
+      "tile_x": 0.37,
+      "elev_deg": 54.8
+    },
+    {
+      "name": "Unique Tower",
+      "distance_m": 163,
+      "dist_exact_m": 162.7478046746068,
+      "bearing_deg": 130.3,
+      "offset_deg": 35.3,
+      "off_exact_deg": 35.28636704617156,
+      "side": "right",
+      "height_m": 96,
+      "look": "Unique Tower, a 96 m residential tower",
+      "tile_x": 0.89,
+      "elev_deg": 27.3
+    },
+    {
+      "name": "Varso Tower",
+      "distance_m": 1003,
+      "dist_exact_m": 1003.438953359891,
+      "bearing_deg": 132.2,
+      "offset_deg": 37.2,
+      "off_exact_deg": 37.220305101334816,
+      "side": "right",
+      "height_m": 310,
+      "look": "Varso Tower, a slim glass skyscraper with a tall needle spire",
+      "tile_x": 0.91,
+      "elev_deg": 16.5
+    },
+    {
+      "name": "Rondo 1",
+      "distance_m": 815,
+      "dist_exact_m": 815.3339691876656,
+      "bearing_deg": 99.4,
+      "offset_deg": 4.4,
+      "off_exact_deg": 4.363161840251905,
+      "side": "center",
+      "height_m": 192,
+      "look": "Rondo 1, a dark glass office tower",
+      "tile_x": 0.55,
+      "elev_deg": 12.4
+    },
+    {
+      "name": "Q22",
+      "distance_m": 683,
+      "dist_exact_m": 683.187629568283,
+      "bearing_deg": 93.7,
+      "offset_deg": -1.3,
+      "off_exact_deg": -1.289215407687493,
+      "side": "center",
+      "height_m": 155,
+      "look": "Q22, a modern glass tower with angular facets",
+      "tile_x": 0.49,
+      "elev_deg": 11.8
+    },
+    {
+      "name": "Palace of Culture and Science",
+      "distance_m": 1288,
+      "dist_exact_m": 1288.137701315587,
+      "bearing_deg": 104.4,
+      "offset_deg": 9.4,
+      "off_exact_deg": 9.410065490698798,
+      "side": "center",
+      "height_m": 237,
+      "look": "the Palace of Culture and Science, a 1950s socialist-realist skyscraper with a tall spire and clock",
+      "tile_x": 0.6,
+      "elev_deg": 9.9
+    }
+  ]
+}

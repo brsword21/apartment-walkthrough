@@ -1,0 +1,187 @@
+{
+  "apt_id": "loft",
+  "started_at": "2026-12-06T09:50:02Z",
+  "status": "completed",
+  "meta": {
+    "input": "data/apartments/loft/floorplan.pdf",
+    "mood": "milanese",
+    "building": "sample-building",
+    "floor": 3,
+    "azimuth": 95.0,
+    "max_credits": 15,
+    "dry_run": false
+  },
+  "credits_used": 0,
+  "credits_cap": 15,
+  "stages": [
+    {
+      "id": "parse",
+      "label": "Parse Floorplan Geometry",
+      "status": "done",
+      "duration_s": 0.0,
+      "summary": "6 rooms (72.8 m²), 3 doors, 3 windows",
+      "details": {
+        "rooms": 6,
+        "indoor_m2": 72.8
+      }
+    },
+    {
+      "id": "stage",
+      "label": "Spatial Staging & Asset Cache",
+      "status": "done",
+      "duration_s": 0.07,
+      "summary": "69 staged objects, 8 hero cameras, 0/15 Higgsfield credits",
+      "details": {
+        "items": 69,
+        "qa": {}
+      }
+    },
+    {
+      "id": "window_view",
+      "label": "Real GPS Window View",
+      "status": "done",
+      "duration_s": 0.04,
+      "summary": "Warsaw Skyline · 7F · Visible: Varso Tower, Rondo 1, Q22",
+      "details": {
+        "building_slug": "sample-building",
+        "building_name": "Sample building (Wola)",
+        "floor": 3,
+        "eye_height_m": 12,
+        "azimuth_deg": 95.0,
+        "direction": "east",
+        "visible_landmarks": [
+          {
+            "name": "Varso Tower",
+            "distance_m": 1074,
+            "bearing_deg": 120.3,
+            "offset_deg": 25.3,
+            "side": "right",
+            "height_m": 310,
+            "look": "Varso Tower, a slim glass skyscraper with a tall needle spire"
+          },
+          {
+            "name": "Rondo 1",
+            "distance_m": 989,
+            "bearing_deg": 90.0,
+            "offset_deg": -5.0,
+            "side": "center",
+            "height_m": 192,
+            "look": "Rondo 1 dark glass office tower"
+          },
+          {
+            "name": "Q22",
+            "distance_m": 870,
+            "bearing_deg": 84.2,
+            "offset_deg": -10.8,
+            "side": "center",
+            "height_m": 155,
+            "look": "Q22 angular faceted glass tower"
+          },
+          {
+            "name": "Palace of Culture and Science",
+            "distance_m": 1444,
+            "bearing_deg": 97.5,
+            "offset_deg": 2.5,
+            "side": "center",
+            "height_m": 237,
+            "look": "the Palace of Culture and Science with its tall spire and clock"
+          },
+          {
+            "name": "Warsaw Marriott",
+            "distance_m": 1271,
+            "bearing_deg": 121.5,
+            "offset_deg": 26.5,
+            "side": "right",
+            "height_m": 170,
+            "look": "the Marriott tower with rooftop antenna"
+          },
+          {
+            "name": "Złote Tarasy",
+            "distance_m": 1251,
+            "bearing_deg": 108.5,
+            "offset_deg": 13.5,
+            "side": "right",
+            "height_m": 40,
+            "look": "Złote Tarasy shopping mall with its undulating glass roof"
+          }
+        ],
+        "prompt_day": "Photorealistic wide panoramic photograph of Warsaw, Poland from 12m above street level (floor 3), looking east. Low floor: eye level just above tree tops, street and facades fill the lower half. Visible landmarks: Varso Tower, a slim glass skyscraper with a tall needle spire (right, 1074 m); Rondo 1 dark glass office tower (center, 989 m); Q22 angular faceted glass tower (center, 870 m); the Palace of Culture and Science with its tall spire and clock (center, 1444 m); the Marriott tower with rooftop antenna (right, 1271 m); Złote Tarasy shopping mall with its undulating glass roof (right, 1251 m). Horizon centered vertically, straight verticals, daytime soft natural clouds, no window frame, no reflections.",
+        "resolved_view": {
+          "id": "warsaw_center",
+          "label": "Warsaw Skyline · 7F",
+          "subtitle": "Varso Tower, PKiN & Śródmieście",
+          "day": "data/window_views/warsaw_day.jpg",
+          "night": "data/window_views/warsaw_night.jpg",
+          "floor": 7,
+          "azimuth": 350.0
+        },
+        "sun": {
+          "hour_local": 15.0,
+          "azimuth": 237.4,
+          "elevation": 50.1
+        },
+        "catalog": [
+          {
+            "id": "warsaw_center",
+            "label": "Warsaw Skyline · 7F",
+            "subtitle": "Varso Tower, PKiN & Śródmieście",
+            "day": "data/window_views/warsaw_day.jpg",
+            "night": "data/window_views/warsaw_night.jpg",
+            "floor": 7,
+            "azimuth": 350.0
+          },
+          {
+            "id": "warsaw_park",
+            "label": "Mokotów Park & Skyline · 4F",
+            "subtitle": "Treetops, Modernist Blocks & Horizon",
+            "day": "data/window_views/warsaw_park_day.jpg",
+            "night": "data/window_views/warsaw_park_night.jpg",
+            "floor": 4,
+            "azimuth": 340.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "export_3d",
+      "label": "Modular 3D Shell & Furniture",
+      "status": "done",
+      "duration_s": 103.32,
+      "summary": "10 GLB modules, 3 hinged doors, 102 walk rects",
+      "details": {
+        "modules": [
+          "shell_floor_wood",
+          "shell_floor_bath",
+          "shell_floor_terrace",
+          "shell_walls",
+          "shell_ceiling",
+          "shell_trim",
+          "shell_windows_frame",
+          "shell_windows_glass",
+          "shell_window_backdrop",
+          "furniture"
+        ]
+      }
+    },
+    {
+      "id": "build_ue5",
+      "label": "Headless UE 5.8 Lumen Build",
+      "status": "done",
+      "duration_s": 112.37,
+      "summary": "Built /Game/Maps/Apartment_loft · 6 floors, 7 walls, 6 sky views",
+      "details": {
+        "map_path": "/Game/Maps/Apartment_loft"
+      }
+    },
+    {
+      "id": "deploy",
+      "label": "Live Pixel Streaming 2 Deploy",
+      "status": "done",
+      "duration_s": 13.47,
+      "summary": "LIVE at 1920x1080@60 H.264 NVENC · Apartment_loft"
+    }
+  ],
+  "error": null,
+  "total_duration_s": 229.28,
+  "finished_at": "2026-12-06T09:53:51Z"
+}

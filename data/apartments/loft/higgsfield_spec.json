@@ -1,0 +1,169 @@
+{
+  "apt_id": "loft",
+  "textures": [
+    {
+      "id": "tex_nero_marquina",
+      "refs": [
+        "data/apartments/loft/higgsfield_inputs/refs/03_living_kitchen.jpg"
+      ],
+      "aspect_ratio": "16:9",
+      "resolution": "2k",
+      "prompt": "Seamless top-down flat architectural stone slab texture of Nero Marquina luxury black marble with dramatic diagonal fine white and subtle warm gold veins, evenly lit diffuse albedo PBR texture, zero perspective distortion, zero reflections, zero shadows, crisp stone photography"
+    },
+    {
+      "id": "tex_calacatta_gold",
+      "refs": [
+        "data/apartments/loft/higgsfield_inputs/refs/02_dining_marble.jpg"
+      ],
+      "aspect_ratio": "16:9",
+      "resolution": "2k",
+      "prompt": "Seamless top-down flat architectural stone slab texture of Calacatta Gold Italian warm cream-white marble with soft organic golden-ochre and warm grey veins, evenly lit diffuse albedo PBR texture, zero perspective distortion, zero glare, ultra sharp architectural marble"
+    },
+    {
+      "id": "tex_pietra_grey",
+      "refs": [
+        "data/apartments/loft/higgsfield_inputs/refs/08_bathroom_master.jpg"
+      ],
+      "aspect_ratio": "1:1",
+      "resolution": "2k",
+      "prompt": "Seamless top-down flat architectural stone slab texture of Pietra Grey luxury dark warm-charcoal grey marble with delicate fine ivory white veins, large format honed matte stone tile, evenly lit diffuse albedo PBR texture, zero perspective distortion, zero glare"
+    }
+  ],
+  "models": [
+    {
+      "id": "terracotta_dining_chair",
+      "quality": "detailed",
+      "face_limit": 45000,
+      "refs": [
+        "data/apartments/loft/higgsfield_inputs/01_terracotta_dining_chair.jpg",
+        "data/apartments/loft/higgsfield_inputs/refs/02_dining_marble.jpg"
+      ],
+      "aspect_ratio": "1:1",
+      "resolution": "1k",
+      "prompt": "Single isolated luxury Italian designer dining chair matching the reference photo, three-quarter front studio product view centered on a pure seamless solid white background, warm burnt-terracotta woven wool-velvet upholstery, curved shell backrest with horizontal channel quilting and open lower lumbar cutout, thick rounded seat cushion, four slender tapered brushed chrome metal legs, crisp studio lighting, no table, no other objects, no floor shadow clutter"
+    },
+    {
+      "id": "terracotta_bolster_sofa",
+      "quality": "detailed",
+      "face_limit": 55000,
+      "refs": [
+        "data/apartments/loft/higgsfield_inputs/02_terracotta_bolster_sofa.jpg",
+        "data/apartments/loft/higgsfield_inputs/refs/03_living_kitchen.jpg"
+      ],
+      "aspect_ratio": "16:9",
+      "resolution": "1k",
+      "prompt": "Single isolated luxury modern 3-seat designer sofa matching the reference photo, three-quarter front studio product view centered on a pure seamless solid white background, rich burnt-terracotta rust woven textured fabric upholstery, deep plush boxed seat cushions, wide cylindrical bolster armrests topped with strapped fold-over armrest cushions, structured back cushions with matching square throw pillows, low recessed dark bronze sled legs, crisp studio catalog photo, completely isolated, no rug, no other furniture"
+    },
+    {
+      "id": "cream_boucle_armchair",
+      "quality": "detailed",
+      "face_limit": 45000,
+      "refs": [
+        "data/apartments/loft/higgsfield_inputs/refs/01_dining_wide.jpg"
+      ],
+      "aspect_ratio": "1:1",
+      "resolution": "1k",
+      "prompt": "Single isolated sculptural Italian luxury lounge accent armchair, three-quarter front studio product view centered on a pure seamless solid white background, soft warm ivory-oatmeal bouclé textured fabric, enveloping curved crescent backrest and armrests, plush rounded seat on a sleek low brushed champagne-bronze swivel base, ultra clean architectural studio product shot, no background objects"
+    },
+    {
+      "id": "terracotta_luxury_bed",
+      "quality": "detailed",
+      "face_limit": 55000,
+      "refs": [
+        "data/apartments/loft/higgsfield_inputs/refs/05_bedroom_front.jpg",
+        "data/apartments/loft/higgsfield_inputs/refs/06_bedroom_angle.jpg"
+      ],
+      "aspect_ratio": "4:3",
+      "resolution": "1k",
+      "prompt": "Single isolated luxury Italian upholstered king platform bed matching the reference photos, three-quarter front studio product view centered on a pure seamless solid white background, rounded burnt-terracotta rust fabric upholstered headboard and thick padded surround frame on a recessed dark marble plinth, crisp white hotel linen bedding with two large fluffy white sleeping pillows, one dusty rose velvet center pillow, terracotta textured duvet cover and folded deep burgundy wool throw blanket across foot of bed, no bench, no nightstands, no rug, completely isolated studio catalog shot"
+    },
+    {
+      "id": "terracotta_ribbed_bench",
+      "quality": "detailed",
+      "face_limit": 40000,
+      "refs": [
+        "data/apartments/loft/higgsfield_inputs/refs/06_bedroom_angle.jpg"
+      ],
+      "aspect_ratio": "4:3",
+      "resolution": "1k",
+      "prompt": "Single isolated luxury rounded rectangular bedroom bench ottoman matching the reference photo, three-quarter studio product view centered on a pure seamless solid white background, pill-shaped soft rounded corners, burnt-terracotta woven fabric sides with fine ribbed corduroy-striped terracotta top cushion and dark bronze contrast piping, recessed dark espresso wood base plinth, clean studio catalog photo, isolated on white"
+    },
+    {
+      "id": "nested_marble_coffee_tables",
+      "quality": "standard",
+      "face_limit": 40000,
+      "refs": [
+        "data/apartments/loft/higgsfield_inputs/refs/01_dining_wide.jpg"
+      ],
+      "aspect_ratio": "4:3",
+      "resolution": "1k",
+      "prompt": "Isolated luxury pair of overlapping nested round architectural coffee tables, three-quarter studio product view centered on a pure seamless solid white background, larger lower table in warm honed cream-beige travertine stone cylinder plinth and round beveled top, slightly taller smaller overlapping table in smoked dark bronze fluted base with Calacatta gold marble top, crisp architectural furniture studio photo, isolated on white"
+    },
+    {
+      "id": "hydrangea_glass_vase",
+      "quality": "standard",
+      "face_limit": 40000,
+      "refs": [
+        "data/apartments/loft/higgsfield_inputs/refs/02_dining_marble.jpg"
+      ],
+      "aspect_ratio": "1:1",
+      "resolution": "1k",
+      "prompt": "Single isolated luxury floral dining table centerpiece matching the reference photo, front three-quarter studio product view centered on a pure seamless solid white background, lush fresh green-and-cream hydrangea blooms with dark green eucalyptus sprigs arranged organically in a wide clear rounded glass fishbowl vase, clean botanical studio photo, completely isolated on white"
+    },
+    {
+      "id": "sculpted_ceramic_bowl",
+      "quality": "standard",
+      "face_limit": 35000,
+      "refs": [
+        "data/apartments/loft/higgsfield_inputs/refs/01_dining_wide.jpg"
+      ],
+      "aspect_ratio": "4:3",
+      "resolution": "1k",
+      "prompt": "Isolated pair of luxury sculptural ruffled-fluted matte travertine-cream ceramic centerpiece bowls (one large, one small nested beside it) matching the reference dining table centerpiece, three-quarter studio product shot centered on a pure seamless solid white background, organic pleated coral-like ceramic rim, clean studio photo"
+    },
+    {
+      "id": "cylindrical_nightstand",
+      "quality": "standard",
+      "face_limit": 35000,
+      "refs": [
+        "data/apartments/loft/higgsfield_inputs/refs/06_bedroom_angle.jpg"
+      ],
+      "aspect_ratio": "1:1",
+      "resolution": "1k",
+      "prompt": "Single isolated luxury modern cylindrical bedside nightstand table matching the reference photo, three-quarter studio product view centered on a pure seamless solid white background, dark charcoal-bronze matte lacquered drum body with subtle curved drawer front, recessed brushed champagne-brass base ring, smooth dark stone top, no lamp, completely isolated on white"
+    },
+    {
+      "id": "rattan_loggia_chair",
+      "quality": "standard",
+      "face_limit": 40000,
+      "refs": [
+        "data/apartments/loft/higgsfield_inputs/refs/01_dining_wide.jpg"
+      ],
+      "aspect_ratio": "1:1",
+      "resolution": "1k",
+      "prompt": "Single isolated luxury Italian outdoor terrace lounge armchair matching the loggia chair in the reference photo, three-quarter front studio product view centered on a pure seamless solid white background, open-weave natural honey rattan curved slatted shell frame with thick plush cream-white linen seat and back cushion, clean teak wood legs, isolated studio catalog photo"
+    },
+    {
+      "id": "wood_sun_lounger",
+      "quality": "standard",
+      "face_limit": 40000,
+      "refs": [
+        "data/apartments/loft/higgsfield_inputs/refs/06_bedroom_angle.jpg"
+      ],
+      "aspect_ratio": "16:9",
+      "resolution": "1k",
+      "prompt": "Single isolated luxury architectural teak wood outdoor sun lounger matching the loggia reference photo, three-quarter studio product view centered on a pure seamless solid white background, warm oiled teak slatted reclining frame with dark rear wheels, tailored off-white outdoor fabric mattress pad and rolled headrest bolster pillow, isolated studio catalog shot"
+    },
+    {
+      "id": "kitchen_ceramic_set",
+      "quality": "standard",
+      "face_limit": 35000,
+      "refs": [
+        "data/apartments/loft/higgsfield_inputs/refs/03_living_kitchen.jpg"
+      ],
+      "aspect_ratio": "4:3",
+      "resolution": "1k",
+      "prompt": "Isolated minimalist luxury kitchen counter styling group matching the reference photo, three-quarter studio product view centered on a pure seamless solid white background, matte jet-black Japanese ceramic teapot with brass handle, two matte black espresso mugs, and a sleek dark stone tray holding white minimalist ceramic utensil canisters with wooden spoons, crisp studio product photo"
+    }
+  ]
+}

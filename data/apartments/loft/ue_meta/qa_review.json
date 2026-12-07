@@ -1,0 +1,1067 @@
+{
+  "apt": "loft",
+  "generated_at": "2026-12-06T13:04:00+00:00",
+  "counts": {
+    "overlap": 0,
+    "in_wall": 1,
+    "z_fight": 35,
+    "floating": 3,
+    "by_severity": {
+      "high": 0,
+      "medium": 0,
+      "low": 39
+    }
+  },
+  "thresholds": {
+    "overlap_cm": 1.5,
+    "soft_overlap_cm": 4.0,
+    "wall_cm": 3.0,
+    "zfight_dist_mm": 1.5,
+    "zfight_area_cm2": 25.0,
+    "floating_cm": 3.0
+  },
+  "items_checked": 116,
+  "pairs_checked": 53,
+  "skipped": [],
+  "runtime_s": 18.2,
+  "findings": [
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_trim",
+        "shell_trim"
+      ],
+      "plan_xy_m": [
+        7.42,
+        0.61
+      ],
+      "ue_cm": [
+        112.0,
+        -517.0,
+        290.5
+      ],
+      "metric": {
+        "area_cm2": 96437.0,
+        "object_pairs": 153,
+        "worst_area_cm2": 11100.0,
+        "plane_dist_mm": 0.04,
+        "same_facing": true,
+        "worst_obj_a": "walls_structural_000_crown_low",
+        "worst_obj_b": "walls_structural_000_crown_top",
+        "shell_internal": true
+      },
+      "fix_hint": "Shell: 153 pairs of duplicated faces in shell_trim/shell_trim; remove the duplicates in the shell generator."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_trim",
+        "shell_walls"
+      ],
+      "plan_xy_m": [
+        0.97,
+        5.235
+      ],
+      "ue_cm": [
+        -533.0,
+        -54.5,
+        249.0
+      ],
+      "metric": {
+        "area_cm2": 15599.0,
+        "object_pairs": 71,
+        "worst_area_cm2": 1174.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "worst_obj_a": "walls_structural_030",
+        "worst_obj_b": "walls_structural_033_crown_low",
+        "shell_internal": true
+      },
+      "fix_hint": "Shell: 71 pairs of duplicated faces in shell_trim/shell_walls; remove the duplicates in the shell generator."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_windows_frame",
+        "shell_windows_glass"
+      ],
+      "plan_xy_m": [
+        9.54,
+        8.875
+      ],
+      "ue_cm": [
+        324.0,
+        309.5,
+        1.8
+      ],
+      "metric": {
+        "area_cm2": 2416.0,
+        "object_pairs": 12,
+        "worst_area_cm2": 337.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "worst_obj_a": "win1_rail0",
+        "worst_obj_b": "win1_glass",
+        "shell_internal": true
+      },
+      "fix_hint": "Shell: 12 pairs of duplicated faces in shell_windows_frame/shell_windows_glass; remove the duplicates in the shell generator."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_windows_frame",
+        "shell_windows_frame"
+      ],
+      "plan_xy_m": [
+        9.61,
+        5.363
+      ],
+      "ue_cm": [
+        331.0,
+        -41.7,
+        39.8
+      ],
+      "metric": {
+        "area_cm2": 2208.0,
+        "object_pairs": 26,
+        "worst_area_cm2": 132.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "worst_obj_a": "win0_slider_rail0",
+        "worst_obj_b": "win0_slider_stile1",
+        "shell_internal": true
+      },
+      "fix_hint": "Shell: 26 pairs of duplicated faces in shell_windows_frame/shell_windows_frame; remove the duplicates in the shell generator."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_walls",
+        "shell_walls"
+      ],
+      "plan_xy_m": [
+        0.485,
+        5.531
+      ],
+      "ue_cm": [
+        -581.5,
+        -24.9,
+        146.5
+      ],
+      "metric": {
+        "area_cm2": 2204.0,
+        "object_pairs": 5,
+        "worst_area_cm2": 688.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "worst_obj_a": "door0_vestibule_s1",
+        "worst_obj_b": "walls_structural_018",
+        "shell_internal": true
+      },
+      "fix_hint": "Shell: 5 pairs of duplicated faces in shell_walls/shell_walls; remove the duplicates in the shell generator."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_walls",
+        "shell_windows_frame"
+      ],
+      "plan_xy_m": [
+        9.504,
+        9.925
+      ],
+      "ue_cm": [
+        320.4,
+        414.5,
+        0.0
+      ],
+      "metric": {
+        "area_cm2": 513.0,
+        "object_pairs": 5,
+        "worst_area_cm2": 108.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "worst_obj_a": "walls_structural_012",
+        "worst_obj_b": "win1_rail0",
+        "shell_internal": true
+      },
+      "fix_hint": "Shell: 5 pairs of duplicated faces in shell_walls/shell_windows_frame; remove the duplicates in the shell generator."
+    },
+    {
+      "kind": "in_wall",
+      "severity": "low",
+      "items": [
+        "hf_kitchen_ceramic_set",
+        "shell_walls"
+      ],
+      "plan_xy_m": [
+        3.522,
+        4.398
+      ],
+      "ue_cm": [
+        -277.8,
+        -138.2,
+        93.8
+      ],
+      "metric": {
+        "depth_cm": 4.1,
+        "area_cm2": 284.0,
+        "samples_inside": 71
+      },
+      "fix_hint": "Move hf_kitchen_ceramic_set ~5 cm away from the wall."
+    },
+    {
+      "kind": "floating",
+      "severity": "low",
+      "items": [
+        "hallway_console_lamp"
+      ],
+      "plan_xy_m": [
+        2.55,
+        6.88
+      ],
+      "ue_cm": [
+        -375.0,
+        110.0,
+        87.6
+      ],
+      "metric": {
+        "gap_cm": 3.6,
+        "z_min_cm": 87.6
+      },
+      "fix_hint": "Lower hallway_console_lamp by ~3 cm."
+    },
+    {
+      "kind": "floating",
+      "severity": "low",
+      "items": [
+        "bed_lamp_l"
+      ],
+      "plan_xy_m": [
+        5.95,
+        10.4
+      ],
+      "ue_cm": [
+        -35.0,
+        462.0,
+        54.1
+      ],
+      "metric": {
+        "gap_cm": 3.5,
+        "z_min_cm": 54.1
+      },
+      "fix_hint": "Lower bed_lamp_l by ~3 cm."
+    },
+    {
+      "kind": "floating",
+      "severity": "low",
+      "items": [
+        "bed_lamp_r"
+      ],
+      "plan_xy_m": [
+        8.45,
+        10.4
+      ],
+      "ue_cm": [
+        215.0,
+        462.0,
+        54.1
+      ],
+      "metric": {
+        "gap_cm": 3.5,
+        "z_min_cm": 54.1
+      },
+      "fix_hint": "Lower bed_lamp_r by ~3 cm."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_trim",
+        "sample_kitchen"
+      ],
+      "plan_xy_m": [
+        3.639,
+        4.102
+      ],
+      "ue_cm": [
+        -266.1,
+        -167.8,
+        293.0
+      ],
+      "metric": {
+        "area_cm2": 126.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "shell_trim",
+        "item_b": "sample_kitchen",
+        "obj_a": "walls_partition_010_crown_top",
+        "obj_b": "sample_kitchen_upper"
+      },
+      "fix_hint": "Move sample_kitchen_upper 2 mm away from shell_trim (or trim the shared face)."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_trim",
+        "sample_kitchen"
+      ],
+      "plan_xy_m": [
+        3.639,
+        4.633
+      ],
+      "ue_cm": [
+        -266.1,
+        -114.7,
+        293.0
+      ],
+      "metric": {
+        "area_cm2": 126.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "shell_trim",
+        "item_b": "sample_kitchen",
+        "obj_a": "walls_structural_032_crown_top",
+        "obj_b": "sample_kitchen_upper"
+      },
+      "fix_hint": "Move sample_kitchen_upper 2 mm away from shell_trim (or trim the shared face)."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "bedroom_walnut_floor",
+        "hf_nightstand_l"
+      ],
+      "plan_xy_m": [
+        6.718,
+        10.03
+      ],
+      "ue_cm": [
+        41.8,
+        425.0,
+        0.2
+      ],
+      "metric": {
+        "area_cm2": 115.0,
+        "plane_dist_mm": 1.49,
+        "same_facing": true,
+        "item_a": "bedroom_walnut_floor",
+        "item_b": "hf_nightstand_l",
+        "obj_a": "bedroom_walnut_floor",
+        "obj_b": "tripo_node_397932b5-4b3a-4131-90c7-cb40fe73c3e0"
+      },
+      "fix_hint": "Move bedroom_walnut_floor 2 mm away from hf_nightstand_l (or trim the shared face)."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "bedroom_walnut_floor",
+        "hf_nightstand_r"
+      ],
+      "plan_xy_m": [
+        7.967,
+        10.024
+      ],
+      "ue_cm": [
+        166.7,
+        424.4,
+        0.2
+      ],
+      "metric": {
+        "area_cm2": 112.0,
+        "plane_dist_mm": 1.48,
+        "same_facing": true,
+        "item_a": "bedroom_walnut_floor",
+        "item_b": "hf_nightstand_r",
+        "obj_a": "bedroom_walnut_floor",
+        "obj_b": "tripo_node_397932b5-4b3a-4131-90c7-cb40fe73c3e0.001"
+      },
+      "fix_hint": "Move bedroom_walnut_floor 2 mm away from hf_nightstand_r (or trim the shared face)."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_trim",
+        "shell_windows_frame"
+      ],
+      "plan_xy_m": [
+        9.44,
+        9.826
+      ],
+      "ue_cm": [
+        314.0,
+        404.6,
+        293.0
+      ],
+      "metric": {
+        "area_cm2": 108.0,
+        "object_pairs": 3,
+        "worst_area_cm2": 53.0,
+        "plane_dist_mm": 0.04,
+        "same_facing": true,
+        "worst_obj_a": "walls_structural_015_crown_top",
+        "worst_obj_b": "win1_rail1",
+        "shell_internal": true
+      },
+      "fix_hint": "Shell: 3 pairs of duplicated faces in shell_trim/shell_windows_frame; remove the duplicates in the shell generator."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_trim",
+        "wc_pietra_w"
+      ],
+      "plan_xy_m": [
+        1.597,
+        3.064
+      ],
+      "ue_cm": [
+        -470.3,
+        -271.6,
+        293.0
+      ],
+      "metric": {
+        "area_cm2": 99.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "shell_trim",
+        "item_b": "wc_pietra_w",
+        "obj_a": "walls_structural_026_crown_top",
+        "obj_b": "wc_pietra_w"
+      },
+      "fix_hint": "Move wc_pietra_w 2 mm away from shell_trim (or trim the shared face)."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_trim",
+        "sample_kitchen"
+      ],
+      "plan_xy_m": [
+        3.639,
+        4.371
+      ],
+      "ue_cm": [
+        -266.1,
+        -140.9,
+        293.0
+      ],
+      "metric": {
+        "area_cm2": 98.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "shell_trim",
+        "item_b": "sample_kitchen",
+        "obj_a": "walls_partition_011_crown_top",
+        "obj_b": "sample_kitchen_upper"
+      },
+      "fix_hint": "Move sample_kitchen_upper 2 mm away from shell_trim (or trim the shared face)."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_trim",
+        "sample_kitchen"
+      ],
+      "plan_xy_m": [
+        3.64,
+        3.626
+      ],
+      "ue_cm": [
+        -266.0,
+        -215.4,
+        293.0
+      ],
+      "metric": {
+        "area_cm2": 90.0,
+        "plane_dist_mm": 0.02,
+        "same_facing": true,
+        "item_a": "shell_trim",
+        "item_b": "sample_kitchen",
+        "obj_a": "walls_partition_001_crown_top",
+        "obj_b": "sample_kitchen_upper"
+      },
+      "fix_hint": "Move sample_kitchen_upper 2 mm away from shell_trim (or trim the shared face)."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "bedroom_walnut_floor",
+        "soul_house_slippers"
+      ],
+      "plan_xy_m": [
+        5.768,
+        8.843
+      ],
+      "ue_cm": [
+        -53.2,
+        306.3,
+        0.1
+      ],
+      "metric": {
+        "area_cm2": 77.0,
+        "plane_dist_mm": 1.27,
+        "same_facing": true,
+        "item_a": "bedroom_walnut_floor",
+        "item_b": "soul_house_slippers",
+        "obj_a": "bedroom_walnut_floor",
+        "obj_b": "Object_2.006"
+      },
+      "fix_hint": "Move bedroom_walnut_floor 2 mm away from soul_house_slippers (or trim the shared face)."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "wc_navy_vanity",
+        "wc_navy_vanity"
+      ],
+      "plan_xy_m": [
+        2.899,
+        3.142
+      ],
+      "ue_cm": [
+        -340.1,
+        -263.8,
+        88.5
+      ],
+      "metric": {
+        "area_cm2": 74.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "wc_navy_vanity",
+        "item_b": "wc_navy_vanity",
+        "obj_a": "wc_navy_vanity_b_f",
+        "obj_b": "wc_navy_vanity_b_l"
+      },
+      "fix_hint": "Pull back one of the panels (wc_navy_vanity_b_f or wc_navy_vanity_b_l) by 1–2 mm or delete the duplicated face."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "wc_navy_vanity",
+        "wc_navy_vanity"
+      ],
+      "plan_xy_m": [
+        2.9,
+        2.699
+      ],
+      "ue_cm": [
+        -340.0,
+        -308.1,
+        87.6
+      ],
+      "metric": {
+        "area_cm2": 74.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "wc_navy_vanity",
+        "item_b": "wc_navy_vanity",
+        "obj_a": "wc_navy_vanity_b_f",
+        "obj_b": "wc_navy_vanity_b_r"
+      },
+      "fix_hint": "Pull back one of the panels (wc_navy_vanity_b_f or wc_navy_vanity_b_r) by 1–2 mm or delete the duplicated face."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "bath_charcoal_vanity",
+        "bath_charcoal_vanity"
+      ],
+      "plan_xy_m": [
+        2.328,
+        7.419
+      ],
+      "ue_cm": [
+        -397.2,
+        163.9,
+        88.5
+      ],
+      "metric": {
+        "area_cm2": 74.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "bath_charcoal_vanity",
+        "item_b": "bath_charcoal_vanity",
+        "obj_a": "bath_charcoal_vanity_b_b",
+        "obj_b": "bath_charcoal_vanity_b_r"
+      },
+      "fix_hint": "Pull back one of the panels (bath_charcoal_vanity_b_b or bath_charcoal_vanity_b_r) by 1–2 mm or delete the duplicated face."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "bath_charcoal_vanity",
+        "bath_charcoal_vanity"
+      ],
+      "plan_xy_m": [
+        2.329,
+        7.7
+      ],
+      "ue_cm": [
+        -397.1,
+        192.0,
+        87.6
+      ],
+      "metric": {
+        "area_cm2": 74.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "bath_charcoal_vanity",
+        "item_b": "bath_charcoal_vanity",
+        "obj_a": "bath_charcoal_vanity_b_f",
+        "obj_b": "bath_charcoal_vanity_b_r"
+      },
+      "fix_hint": "Pull back one of the panels (bath_charcoal_vanity_b_f or bath_charcoal_vanity_b_r) by 1–2 mm or delete the duplicated face."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "wc_navy_vanity",
+        "wc_navy_vanity"
+      ],
+      "plan_xy_m": [
+        3.18,
+        3.141
+      ],
+      "ue_cm": [
+        -312.0,
+        -263.9,
+        89.4
+      ],
+      "metric": {
+        "area_cm2": 74.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "wc_navy_vanity",
+        "item_b": "wc_navy_vanity",
+        "obj_a": "wc_navy_vanity_b_b",
+        "obj_b": "wc_navy_vanity_b_l"
+      },
+      "fix_hint": "Pull back one of the panels (wc_navy_vanity_b_b or wc_navy_vanity_b_l) by 1–2 mm or delete the duplicated face."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "bath_charcoal_vanity",
+        "bath_charcoal_vanity"
+      ],
+      "plan_xy_m": [
+        2.772,
+        7.701
+      ],
+      "ue_cm": [
+        -352.8,
+        192.1,
+        88.5
+      ],
+      "metric": {
+        "area_cm2": 74.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "bath_charcoal_vanity",
+        "item_b": "bath_charcoal_vanity",
+        "obj_a": "bath_charcoal_vanity_b_f",
+        "obj_b": "bath_charcoal_vanity_b_l"
+      },
+      "fix_hint": "Pull back one of the panels (bath_charcoal_vanity_b_f or bath_charcoal_vanity_b_l) by 1–2 mm or delete the duplicated face."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "bath_charcoal_vanity",
+        "bath_charcoal_vanity"
+      ],
+      "plan_xy_m": [
+        2.771,
+        7.42
+      ],
+      "ue_cm": [
+        -352.9,
+        164.0,
+        89.4
+      ],
+      "metric": {
+        "area_cm2": 74.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "bath_charcoal_vanity",
+        "item_b": "bath_charcoal_vanity",
+        "obj_a": "bath_charcoal_vanity_b_b",
+        "obj_b": "bath_charcoal_vanity_b_l"
+      },
+      "fix_hint": "Pull back one of the panels (bath_charcoal_vanity_b_b or bath_charcoal_vanity_b_l) by 1–2 mm or delete the duplicated face."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "wc_navy_vanity",
+        "wc_navy_vanity"
+      ],
+      "plan_xy_m": [
+        3.181,
+        2.698
+      ],
+      "ue_cm": [
+        -311.9,
+        -308.2,
+        88.5
+      ],
+      "metric": {
+        "area_cm2": 74.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "wc_navy_vanity",
+        "item_b": "wc_navy_vanity",
+        "obj_a": "wc_navy_vanity_b_b",
+        "obj_b": "wc_navy_vanity_b_r"
+      },
+      "fix_hint": "Pull back one of the panels (wc_navy_vanity_b_b or wc_navy_vanity_b_r) by 1–2 mm or delete the duplicated face."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "bedroom_rug",
+        "hf_nightstand_l"
+      ],
+      "plan_xy_m": [
+        6.611,
+        9.798
+      ],
+      "ue_cm": [
+        31.1,
+        401.8,
+        0.4
+      ],
+      "metric": {
+        "area_cm2": 72.0,
+        "plane_dist_mm": 1.47,
+        "same_facing": true,
+        "item_a": "bedroom_rug",
+        "item_b": "hf_nightstand_l",
+        "obj_a": "bedroom_rug",
+        "obj_b": "tripo_node_397932b5-4b3a-4131-90c7-cb40fe73c3e0"
+      },
+      "fix_hint": "Move bedroom_rug 2 mm away from hf_nightstand_l (or trim the shared face)."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "bedroom_rug",
+        "hf_nightstand_r"
+      ],
+      "plan_xy_m": [
+        8.08,
+        9.976
+      ],
+      "ue_cm": [
+        178.0,
+        419.6,
+        0.5
+      ],
+      "metric": {
+        "area_cm2": 57.0,
+        "plane_dist_mm": 1.48,
+        "same_facing": true,
+        "item_a": "bedroom_rug",
+        "item_b": "hf_nightstand_r",
+        "obj_a": "bedroom_rug",
+        "obj_b": "tripo_node_397932b5-4b3a-4131-90c7-cb40fe73c3e0.001"
+      },
+      "fix_hint": "Move bedroom_rug 2 mm away from hf_nightstand_r (or trim the shared face)."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "bed_bronze_mirror_strip",
+        "hf_terracotta_bed"
+      ],
+      "plan_xy_m": [
+        7.542,
+        10.744
+      ],
+      "ue_cm": [
+        124.2,
+        496.4,
+        48.2
+      ],
+      "metric": {
+        "area_cm2": 49.0,
+        "plane_dist_mm": 1.47,
+        "same_facing": true,
+        "item_a": "bed_bronze_mirror_strip",
+        "item_b": "hf_terracotta_bed",
+        "obj_a": "bed_bronze_mirror_strip",
+        "obj_b": "tripo_node_d9f9142f-2806-4701-9d4f-bf92b292724c"
+      },
+      "fix_hint": "Move bed_bronze_mirror_strip 2 mm away from hf_terracotta_bed (or trim the shared face)."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "hf_kitchen_ceramic_set",
+        "sample_kitchen"
+      ],
+      "plan_xy_m": [
+        3.906,
+        4.532
+      ],
+      "ue_cm": [
+        -239.4,
+        -124.8,
+        90.4
+      ],
+      "metric": {
+        "area_cm2": 47.0,
+        "plane_dist_mm": 1.5,
+        "same_facing": true,
+        "item_a": "hf_kitchen_ceramic_set",
+        "item_b": "sample_kitchen",
+        "obj_a": "tripo_node_93121e63-897b-42c5-937d-28afc94d0323",
+        "obj_b": "sample_kitchen_hob"
+      },
+      "fix_hint": "Move tripo_node_93121e63-897b-42c5-937d-28afc94d0323 2 mm away from sample_kitchen (or trim the shared face)."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_walls",
+        "loggia_planter_east"
+      ],
+      "plan_xy_m": [
+        11.109,
+        6.644
+      ],
+      "ue_cm": [
+        480.9,
+        86.4,
+        0.0
+      ],
+      "metric": {
+        "area_cm2": 42.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "shell_walls",
+        "item_b": "loggia_planter_east",
+        "obj_a": "walls_structural_039",
+        "obj_b": "loggia_planter_east_base"
+      },
+      "fix_hint": "Check the normals of loggia_planter_east_base (the back lying on the wall shows through a flipped front) or move it 2 mm off the wall."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_walls",
+        "loggia_planter_east"
+      ],
+      "plan_xy_m": [
+        11.111,
+        6.617
+      ],
+      "ue_cm": [
+        481.1,
+        83.7,
+        0.0
+      ],
+      "metric": {
+        "area_cm2": 36.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "shell_walls",
+        "item_b": "loggia_planter_east",
+        "obj_a": "walls_structural_041",
+        "obj_b": "loggia_planter_east_base"
+      },
+      "fix_hint": "Check the normals of loggia_planter_east_base (the back lying on the wall shows through a flipped front) or move it 2 mm off the wall."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_trim",
+        "sample_kitchen"
+      ],
+      "plan_xy_m": [
+        3.636,
+        4.62
+      ],
+      "ue_cm": [
+        -266.4,
+        -116.0,
+        293.0
+      ],
+      "metric": {
+        "area_cm2": 35.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "shell_trim",
+        "item_b": "sample_kitchen",
+        "obj_a": "walls_structural_032_crown_low",
+        "obj_b": "sample_kitchen_upper"
+      },
+      "fix_hint": "Move sample_kitchen_upper 2 mm away from shell_trim (or trim the shared face)."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_trim",
+        "sample_kitchen"
+      ],
+      "plan_xy_m": [
+        3.636,
+        4.087
+      ],
+      "ue_cm": [
+        -266.4,
+        -169.3,
+        293.0
+      ],
+      "metric": {
+        "area_cm2": 34.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "shell_trim",
+        "item_b": "sample_kitchen",
+        "obj_a": "walls_partition_010_crown_low",
+        "obj_b": "sample_kitchen_upper"
+      },
+      "fix_hint": "Move sample_kitchen_upper 2 mm away from shell_trim (or trim the shared face)."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_trim",
+        "wc_pietra_w"
+      ],
+      "plan_xy_m": [
+        1.581,
+        2.83
+      ],
+      "ue_cm": [
+        -471.9,
+        -295.0,
+        293.0
+      ],
+      "metric": {
+        "area_cm2": 32.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "shell_trim",
+        "item_b": "wc_pietra_w",
+        "obj_a": "walls_structural_029_crown_top",
+        "obj_b": "wc_pietra_w"
+      },
+      "fix_hint": "Move wc_pietra_w 2 mm away from shell_trim (or trim the shared face)."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_walls",
+        "loggia_planter_east"
+      ],
+      "plan_xy_m": [
+        11.109,
+        6.588
+      ],
+      "ue_cm": [
+        480.9,
+        80.8,
+        0.0
+      ],
+      "metric": {
+        "area_cm2": 28.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "shell_walls",
+        "item_b": "loggia_planter_east",
+        "obj_a": "walls_structural_038",
+        "obj_b": "loggia_planter_east_base"
+      },
+      "fix_hint": "Check the normals of loggia_planter_east_base (the back lying on the wall shows through a flipped front) or move it 2 mm off the wall."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_trim",
+        "sample_kitchen"
+      ],
+      "plan_xy_m": [
+        3.628,
+        3.931
+      ],
+      "ue_cm": [
+        -267.2,
+        -184.9,
+        293.0
+      ],
+      "metric": {
+        "area_cm2": 27.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "shell_trim",
+        "item_b": "sample_kitchen",
+        "obj_a": "walls_partition_009_crown_top",
+        "obj_b": "sample_kitchen_upper"
+      },
+      "fix_hint": "Move sample_kitchen_upper 2 mm away from shell_trim (or trim the shared face)."
+    },
+    {
+      "kind": "z_fight",
+      "severity": "low",
+      "items": [
+        "shell_trim",
+        "sample_kitchen"
+      ],
+      "plan_xy_m": [
+        3.636,
+        4.36
+      ],
+      "ue_cm": [
+        -266.4,
+        -142.0,
+        293.0
+      ],
+      "metric": {
+        "area_cm2": 26.0,
+        "plane_dist_mm": 0.0,
+        "same_facing": true,
+        "item_a": "shell_trim",
+        "item_b": "sample_kitchen",
+        "obj_a": "walls_partition_011_crown_low",
+        "obj_b": "sample_kitchen_upper"
+      },
+      "fix_hint": "Move sample_kitchen_upper 2 mm away from shell_trim (or trim the shared face)."
+    }
+  ]
+}

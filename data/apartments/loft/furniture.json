@@ -1,0 +1,1832 @@
+{
+ "scene_style": {
+  "wall_color": [
+   0.62,
+   0.55,
+   0.49
+  ],
+  "bath_tile_image": "higgsfield_assets/textures/tex_pietra_grey.jpg",
+  "terrace_wood": true,
+  "frame_color": [
+   0.78,
+   0.77,
+   0.75
+  ],
+  "terrace_doors": [
+   [
+    9.54,
+    4.0
+   ]
+  ],
+  "walk_start": {
+   "pos": [
+    4.75,
+    1.5
+   ],
+   "target": [
+    6.0,
+    6.5
+   ]
+  }
+ },
+ "items": [
+  {
+   "primitive": "glossy_kitchen_run",
+   "name": "sample_kitchen",
+   "x": 3.87,
+   "y": 3.3,
+   "rot": -90,
+   "width": 3.9,
+   "depth": 0.62,
+   "backsplash_image": "higgsfield_assets/textures/tex_nero_marquina.jpg"
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/kitchen_ceramic_set.glb",
+   "name": "hf_kitchen_ceramic_set",
+   "x": 3.92,
+   "y": 4.35,
+   "z": 0.9,
+   "rot": -90,
+   "fit": "width",
+   "fit_size": 0.46,
+   "decimate": 30000,
+   "snap": true,
+   "snap_from": 1.35
+  },
+  {
+   "primitive": "marble_dining_table",
+   "name": "sample_dining_table",
+   "x": 7.05,
+   "y": 2.4,
+   "rot": 0,
+   "size": [
+    2.28,
+    1.02,
+    0.75
+   ],
+   "image": "higgsfield_assets/textures/tex_calacatta_gold.jpg"
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/terracotta_dining_chair.glb",
+   "name": "hf_chair_n1",
+   "x": 6.32,
+   "y": 1.66,
+   "rot": 0,
+   "fit": "width",
+   "fit_size": 0.58,
+   "decimate": 35000,
+   "orient": "auto",
+   "fabric": true,
+   "normal": 0.35
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/terracotta_dining_chair.glb",
+   "name": "hf_chair_n2",
+   "x": 7.05,
+   "y": 1.66,
+   "rot": 0,
+   "fit": "width",
+   "fit_size": 0.58,
+   "decimate": 35000,
+   "orient": "auto",
+   "fabric": true,
+   "normal": 0.35
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/terracotta_dining_chair.glb",
+   "name": "hf_chair_n3",
+   "x": 7.78,
+   "y": 1.66,
+   "rot": 0,
+   "fit": "width",
+   "fit_size": 0.58,
+   "decimate": 35000,
+   "orient": "auto",
+   "fabric": true,
+   "normal": 0.35
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/terracotta_dining_chair.glb",
+   "name": "hf_chair_s1",
+   "x": 6.32,
+   "y": 3.14,
+   "rot": 180,
+   "fit": "width",
+   "fit_size": 0.58,
+   "decimate": 35000,
+   "orient": "auto",
+   "fabric": true,
+   "normal": 0.35
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/terracotta_dining_chair.glb",
+   "name": "hf_chair_s2",
+   "x": 7.05,
+   "y": 3.14,
+   "rot": 180,
+   "fit": "width",
+   "fit_size": 0.58,
+   "decimate": 35000,
+   "orient": "auto",
+   "fabric": true,
+   "normal": 0.35
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/terracotta_dining_chair.glb",
+   "name": "hf_chair_s3",
+   "x": 7.78,
+   "y": 3.14,
+   "rot": 180,
+   "fit": "width",
+   "fit_size": 0.58,
+   "decimate": 35000,
+   "orient": "auto",
+   "fabric": true,
+   "normal": 0.35
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/hydrangea_glass_vase.glb",
+   "name": "gen_table_setting",
+   "x": 7.22,
+   "y": 2.4,
+   "z": 0.76,
+   "rot": 15,
+   "fit": "height",
+   "fit_size": 0.44,
+   "decimate": 35000,
+   "snap": true,
+   "snap_from": 1.35
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/sculpted_ceramic_bowl.glb",
+   "name": "hf_ceramic_bowl",
+   "x": 6.45,
+   "y": 2.4,
+   "z": 0.76,
+   "rot": -10,
+   "fit": "width",
+   "fit_size": 0.36,
+   "decimate": 30000,
+   "snap": true,
+   "snap_from": 1.35
+  },
+  {
+   "primitive": "tiered_chandelier",
+   "name": "dining_chandelier",
+   "x": 7.05,
+   "y": 2.4,
+   "drop": 0.72,
+   "scale": 1.04
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/terracotta_bolster_sofa.glb",
+   "name": "hf_terracotta_sofa",
+   "x": 7.0,
+   "y": 4.3,
+   "rot": 0,
+   "fit": "width",
+   "fit_size": 2.88,
+   "decimate": 50000,
+   "orient": "auto",
+   "fabric": true,
+   "normal": 0.38
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/cream_boucle_armchair.glb",
+   "name": "hf_cream_armchair",
+   "x": 5.65,
+   "y": 5.55,
+   "rot": 65,
+   "fit": "width",
+   "fit_size": 0.88,
+   "decimate": 40000,
+   "orient": "auto",
+   "fabric": true,
+   "normal": 0.35
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/nested_marble_coffee_tables.glb",
+   "name": "hf_coffee_tables",
+   "x": 7.25,
+   "y": 5.63,
+   "rot": 15,
+   "fit": "width",
+   "fit_size": 1.32,
+   "decimate": 35000,
+   "orient": "auto"
+  },
+  {
+   "primitive": "ribbed_wood_panel",
+   "name": "tv_walnut_ribbed",
+   "x": 6.8,
+   "y": 7.08,
+   "z": 0.0,
+   "rot": 0,
+   "size": [
+    2.6,
+    0.04,
+    2.928
+   ]
+  },
+  {
+   "primitive": "box",
+   "name": "tv_living_credenza",
+   "x": 6.8,
+   "y": 6.84,
+   "z": 0.0,
+   "rot": 0,
+   "size": [
+    2.75,
+    0.4,
+    0.42
+   ],
+   "mat": "credenza_travertine",
+   "image": "higgsfield_assets/textures/tex_calacatta_gold.jpg",
+   "rough": 0.24,
+   "uv": 1.4
+  },
+  {
+   "primitive": "box",
+   "name": "tv_living_oled",
+   "x": 6.8,
+   "y": 7.03,
+   "z": 1.15,
+   "rot": 0,
+   "size": [
+    1.65,
+    0.035,
+    0.94
+   ],
+   "mat": "tv_oled",
+   "color": [
+    0.01,
+    0.01,
+    0.012
+   ],
+   "rough": 0.07
+  },
+  {
+   "primitive": "fluted_lamp",
+   "name": "sconce_tv_left",
+   "x": 5.26,
+   "y": 7.02,
+   "z": 1.44,
+   "radius": 0.075,
+   "height": 0.38
+  },
+  {
+   "primitive": "fluted_lamp",
+   "name": "sconce_tv_right",
+   "x": 8.34,
+   "y": 7.02,
+   "z": 1.44,
+   "radius": 0.075,
+   "height": 0.38
+  },
+  {
+   "primitive": "box",
+   "name": "bedroom_walnut_floor",
+   "x": 6.52,
+   "y": 9.05,
+   "z": 0.002,
+   "rot": 0,
+   "size": [
+    5.85,
+    3.55,
+    0.004
+   ],
+   "mat": "bed_walnut_planks",
+   "asset": "wood_floor",
+   "tint": [
+    0.58,
+    0.45,
+    0.34
+   ],
+   "rough": 0.38,
+   "uv": 1.5
+  },
+  {
+   "primitive": "box",
+   "name": "bedroom_rug",
+   "x": 7.2,
+   "y": 9.15,
+   "z": 0.006,
+   "rot": 0,
+   "size": [
+    3.1,
+    2.8,
+    0.014
+   ],
+   "mat": "bed_silk_rug",
+   "asset": "fabric_pattern_07",
+   "color_map": false,
+   "color": [
+    0.54,
+    0.47,
+    0.41
+   ],
+   "rough": 0.9,
+   "uv": 0.5
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/terracotta_luxury_bed.glb",
+   "name": "hf_terracotta_bed",
+   "x": 7.2,
+   "y": 9.64,
+   "rot": 180,
+   "fit": "depth",
+   "fit_size": 2.2,
+   "decimate": 50000,
+   "orient": "bed",
+   "fabric": true,
+   "normal": 0.36,
+   "z": 0.021
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/terracotta_ribbed_bench.glb",
+   "name": "hf_terracotta_bench",
+   "x": 7.2,
+   "y": 8.15,
+   "rot": 0,
+   "fit": "width",
+   "fit_size": 1.48,
+   "decimate": 35000,
+   "orient": "auto",
+   "fabric": true,
+   "normal": 0.36,
+   "z": 0.021
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/cylindrical_nightstand.glb",
+   "name": "hf_nightstand_l",
+   "x": 5.95,
+   "y": 10.4,
+   "rot": 0,
+   "fit": "width",
+   "fit_size": 0.5,
+   "decimate": 30000
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/cylindrical_nightstand.glb",
+   "name": "hf_nightstand_r",
+   "x": 8.45,
+   "y": 10.4,
+   "rot": 0,
+   "fit": "width",
+   "fit_size": 0.5,
+   "decimate": 30000
+  },
+  {
+   "primitive": "fluted_lamp",
+   "name": "bed_lamp_l",
+   "x": 5.95,
+   "y": 10.4,
+   "z": 0.51,
+   "radius": 0.095,
+   "height": 0.32
+  },
+  {
+   "primitive": "fluted_lamp",
+   "name": "bed_lamp_r",
+   "x": 8.45,
+   "y": 10.4,
+   "z": 0.51,
+   "radius": 0.095,
+   "height": 0.32
+  },
+  {
+   "primitive": "tiered_chandelier",
+   "name": "bedroom_chandelier",
+   "x": 7.2,
+   "y": 9.35,
+   "drop": 0.72,
+   "scale": 0.96
+  },
+  {
+   "primitive": "box",
+   "name": "bed_bronze_mirror_strip",
+   "x": 7.161,
+   "y": 10.74,
+   "z": 0.0,
+   "rot": 0,
+   "size": [
+    3.234,
+    0.016,
+    1.15
+   ],
+   "mat": "bronze_mirror",
+   "color": [
+    0.58,
+    0.52,
+    0.46
+   ],
+   "rough": 0.04,
+   "metal": 0.94
+  },
+  {
+   "primitive": "art",
+   "name": "art_bedroom_panel",
+   "x": 7.2,
+   "y": 10.71,
+   "z": 1.24,
+   "rot": 180,
+   "size": [
+    1.08,
+    0.3
+   ],
+   "mat_border": false,
+   "image": "props/art/art_bedroom_panel_crop.jpg"
+  },
+  {
+   "primitive": "box",
+   "name": "tv_bed_credenza",
+   "x": 7.2,
+   "y": 7.46,
+   "z": 0.0,
+   "rot": 0,
+   "size": [
+    2.25,
+    0.36,
+    0.42
+   ],
+   "mat": "credenza_travertine",
+   "image": "higgsfield_assets/textures/tex_calacatta_gold.jpg",
+   "rough": 0.24,
+   "uv": 1.4
+  },
+  {
+   "primitive": "box",
+   "name": "tv_bed_oled",
+   "x": 7.2,
+   "y": 7.29,
+   "z": 1.15,
+   "rot": 0,
+   "size": [
+    1.42,
+    0.035,
+    0.8
+   ],
+   "mat": "tv_oled",
+   "color": [
+    0.01,
+    0.01,
+    0.012
+   ],
+   "rough": 0.07
+  },
+  {
+   "primitive": "box",
+   "name": "wardrobe_taupe_w",
+   "x": 3.88,
+   "y": 9.82,
+   "z": 0.0,
+   "rot": 0,
+   "size": [
+    0.62,
+    1.98,
+    2.91
+   ],
+   "mat": "wardrobe_gloss_taupe",
+   "color": [
+    0.43,
+    0.38,
+    0.34
+   ],
+   "rough": 0.14,
+   "metal": 0.04,
+   "fronts": {
+    "faces": [
+     "+x"
+    ],
+    "cols": 4,
+    "z0": 0.08
+   }
+  },
+  {
+   "primitive": "box",
+   "name": "wardrobe_taupe_e",
+   "x": 5.22,
+   "y": 9.82,
+   "z": 0.0,
+   "rot": 0,
+   "size": [
+    0.6,
+    1.98,
+    2.91
+   ],
+   "mat": "wardrobe_gloss_taupe",
+   "color": [
+    0.43,
+    0.38,
+    0.34
+   ],
+   "rough": 0.14,
+   "metal": 0.04,
+   "fronts": {
+    "faces": [
+     "+x",
+     "-x"
+    ],
+    "cols": 4,
+    "z0": 0.08
+   }
+  },
+  {
+   "primitive": "marble_console",
+   "name": "hallway_console",
+   "x": 2.2,
+   "y": 6.88,
+   "rot": 180,
+   "size": [
+    1.05,
+    0.36,
+    0.84
+   ],
+   "image": "higgsfield_assets/textures/tex_calacatta_gold.jpg"
+  },
+  {
+   "primitive": "fluted_lamp",
+   "name": "hallway_console_lamp",
+   "x": 2.55,
+   "y": 6.88,
+   "z": 0.84,
+   "radius": 0.095,
+   "height": 0.36
+  },
+  {
+   "ph": "potted_plant_04",
+   "name": "hallway_succulent",
+   "x": 1.9,
+   "y": 6.88,
+   "z": 0.84,
+   "rot": 20,
+   "fit": "height",
+   "fit_size": 0.28,
+   "decimate": 18000
+  },
+  {
+   "primitive": "box",
+   "name": "wc_pietra_n",
+   "x": 2.48,
+   "y": 2.38,
+   "z": 0.0,
+   "rot": 0,
+   "size": [
+    1.8,
+    0.016,
+    2.928
+   ],
+   "mat": "pietra_grey_slab",
+   "image": "higgsfield_assets/textures/tex_pietra_grey.jpg",
+   "rough": 0.24,
+   "uv": 1.4
+  },
+  {
+   "primitive": "box",
+   "name": "wc_pietra_e",
+   "x": 3.35,
+   "y": 2.92,
+   "z": 0.0,
+   "rot": 90,
+   "size": [
+    1.14,
+    0.016,
+    2.93
+   ],
+   "mat": "pietra_grey_slab",
+   "image": "higgsfield_assets/textures/tex_pietra_grey.jpg",
+   "rough": 0.24,
+   "uv": 1.4
+  },
+  {
+   "primitive": "box",
+   "name": "wc_pietra_w",
+   "x": 1.6,
+   "y": 2.92,
+   "z": 0.0,
+   "rot": 90,
+   "size": [
+    1.14,
+    0.016,
+    2.93
+   ],
+   "mat": "pietra_grey_slab",
+   "image": "higgsfield_assets/textures/tex_pietra_grey.jpg",
+   "rough": 0.24,
+   "uv": 1.4
+  },
+  {
+   "primitive": "vessel_vanity",
+   "name": "wc_navy_vanity",
+   "x": 3.06,
+   "y": 2.92,
+   "rot": 90,
+   "size": [
+    1.02,
+    0.48,
+    0.82
+   ],
+   "color": [
+    0.13,
+    0.19,
+    0.25
+   ],
+   "floating": true
+  },
+  {
+   "primitive": "backlit_pill_mirror",
+   "name": "wc_backlit_mirror",
+   "x": 3.31,
+   "y": 2.92,
+   "z": 1.54,
+   "rot": -90,
+   "size": [
+    0.72,
+    1.04
+   ]
+  },
+  {
+   "primitive": "art",
+   "name": "wc_art",
+   "x": 1.64,
+   "y": 2.92,
+   "z": 1.54,
+   "rot": 90,
+   "size": [
+    0.64,
+    0.86
+   ],
+   "mat_border": false,
+   "image": "props/art/art_wc_crop.jpg"
+  },
+  {
+   "url": "https://v3b.fal.media/files/b/0ab54470/RgkqttDjXilqvXgdmPi1H_model.glb",
+   "name": "wc_toilet_powder",
+   "x": 1.98,
+   "y": 2.86,
+   "z": 0.06,
+   "rot": 90,
+   "yaw": -153,
+   "fit": "height",
+   "fit_size": 0.38,
+   "decimate": 35000,
+   "flat": {
+    "color": [
+     0.92,
+     0.92,
+     0.91
+    ],
+    "roughness": 0.08
+   }
+  },
+  {
+   "primitive": "box",
+   "name": "bath_pietra_n",
+   "x": 2.14,
+   "y": 7.26,
+   "z": 0.0,
+   "rot": 0,
+   "size": [
+    2.56,
+    0.016,
+    2.928
+   ],
+   "mat": "pietra_grey_slab",
+   "image": "higgsfield_assets/textures/tex_pietra_grey.jpg",
+   "rough": 0.24,
+   "uv": 1.4
+  },
+  {
+   "primitive": "box",
+   "name": "bath_pietra_w",
+   "x": 0.88,
+   "y": 8.09,
+   "z": 0.0,
+   "rot": 90,
+   "size": [
+    1.66,
+    0.016,
+    2.93
+   ],
+   "mat": "pietra_grey_slab",
+   "image": "higgsfield_assets/textures/tex_pietra_grey.jpg",
+   "rough": 0.24,
+   "uv": 1.4
+  },
+  {
+   "primitive": "box",
+   "name": "bath_pietra_s",
+   "x": 2.14,
+   "y": 9.4,
+   "z": 0.0,
+   "rot": 0,
+   "size": [
+    2.56,
+    0.016,
+    2.93
+   ],
+   "mat": "pietra_grey_slab",
+   "image": "higgsfield_assets/textures/tex_pietra_grey.jpg",
+   "rough": 0.24,
+   "uv": 1.4
+  },
+  {
+   "primitive": "vessel_vanity",
+   "name": "bath_charcoal_vanity",
+   "x": 2.55,
+   "y": 7.54,
+   "rot": 180,
+   "size": [
+    1.46,
+    0.5,
+    0.82
+   ],
+   "color": [
+    0.13,
+    0.13,
+    0.14
+   ],
+   "floating": true
+  },
+  {
+   "primitive": "backlit_pill_mirror",
+   "name": "bath_backlit_mirror",
+   "x": 2.55,
+   "y": 7.29,
+   "z": 1.54,
+   "rot": 0,
+   "size": [
+    0.96,
+    1.04
+   ]
+  },
+  {
+   "primitive": "box",
+   "name": "bath_shower_glass",
+   "x": 1.72,
+   "y": 8.12,
+   "z": 0.01,
+   "rot": 90,
+   "size": [
+    1.55,
+    0.012,
+    2.25
+   ],
+   "glass": true
+  },
+  {
+   "primitive": "box",
+   "name": "bath_shower_arm",
+   "x": 1.24,
+   "y": 7.65,
+   "z": 2.15,
+   "rot": 0,
+   "size": [
+    0.46,
+    0.022,
+    0.022
+   ],
+   "mat": "bath_chrome",
+   "color": [
+    0.82,
+    0.83,
+    0.85
+   ],
+   "rough": 0.14,
+   "metal": 0.96
+  },
+  {
+   "url": "https://v3b.fal.media/files/b/0ab54470/RgkqttDjXilqvXgdmPi1H_model.glb",
+   "name": "bath_toilet_main",
+   "x": 2.55,
+   "y": 9.04,
+   "z": 0.06,
+   "rot": 180,
+   "yaw": -153,
+   "fit": "height",
+   "fit_size": 0.38,
+   "decimate": 35000,
+   "flat": {
+    "color": [
+     0.92,
+     0.92,
+     0.91
+    ],
+    "roughness": 0.08
+   }
+  },
+  {
+   "primitive": "sheer_curtain",
+   "name": "voile_dining",
+   "x": 9.38,
+   "y": 1.95,
+   "rot": 90,
+   "width": 1.15,
+   "color": [
+    0.94,
+    0.93,
+    0.91
+   ]
+  },
+  {
+   "primitive": "sheer_curtain",
+   "name": "voile_bedroom",
+   "x": 9.38,
+   "y": 7.9,
+   "rot": 90,
+   "width": 1.1,
+   "color": [
+    0.94,
+    0.93,
+    0.91
+   ]
+  },
+  {
+   "primitive": "sheer_curtain",
+   "name": "terracotta_drape_bedroom",
+   "x": 9.32,
+   "y": 8.65,
+   "rot": 90,
+   "width": 0.72,
+   "color": [
+    0.5,
+    0.16,
+    0.1
+   ]
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/rattan_loggia_chair.glb",
+   "name": "hf_rattan_chair",
+   "x": 10.3,
+   "y": 2.0,
+   "rot": -120,
+   "fit": "width",
+   "fit_size": 0.88,
+   "decimate": 35000,
+   "orient": "auto"
+  },
+  {
+   "local_glb": "higgsfield_assets/glb/wood_sun_lounger.glb",
+   "name": "hf_sun_lounger",
+   "x": 10.35,
+   "y": 9.35,
+   "rot": -18,
+   "fit": "depth",
+   "fit_size": 1.95,
+   "decimate": 35000,
+   "orient": "auto"
+  },
+  {
+   "primitive": "planter_hedge",
+   "name": "loggia_planter_east",
+   "x": 11.24,
+   "y": 5.95,
+   "rot": 90,
+   "size": [
+    9.0,
+    0.34,
+    0.48
+   ]
+  },
+  {
+   "ph": "pachira_aquatica_01",
+   "name": "loggia_hedge_n",
+   "x": 11.18,
+   "y": 3.05,
+   "z": 0.4,
+   "rot": 90,
+   "fit": "height",
+   "fit_size": 0.88,
+   "decimate": 24000
+  },
+  {
+   "ph": "pachira_aquatica_01",
+   "name": "loggia_hedge_m",
+   "x": 11.18,
+   "y": 5.95,
+   "z": 0.4,
+   "rot": -90,
+   "fit": "height",
+   "fit_size": 0.88,
+   "decimate": 24000
+  },
+  {
+   "ph": "pachira_aquatica_01",
+   "name": "loggia_hedge_s",
+   "x": 11.18,
+   "y": 8.85,
+   "z": 0.4,
+   "rot": 90,
+   "fit": "height",
+   "fit_size": 0.88,
+   "decimate": 24000
+  },
+  {
+   "ph": "calathea_orbifolia_01",
+   "name": "loggia_broadleaf_n",
+   "x": 11.24,
+   "y": 2.95,
+   "z": 0.42,
+   "rot": 90,
+   "fit": "height",
+   "fit_size": 0.42,
+   "decimate": 20000,
+   "drop": [
+    "calathea_orbifolia_01_b",
+    "calathea_orbifolia_01_c",
+    "calathea_orbifolia_01_d",
+    "calathea_orbifolia_01_e"
+   ]
+  },
+  {
+   "ph": "calathea_orbifolia_01",
+   "name": "loggia_broadleaf_m",
+   "x": 11.24,
+   "y": 6.65,
+   "z": 0.42,
+   "rot": -90,
+   "fit": "height",
+   "fit_size": 0.42,
+   "decimate": 20000,
+   "drop": [
+    "calathea_orbifolia_01_a",
+    "calathea_orbifolia_01_c",
+    "calathea_orbifolia_01_d",
+    "calathea_orbifolia_01_e"
+   ]
+  },
+  {
+   "ph": "calathea_orbifolia_01",
+   "name": "loggia_broadleaf_s",
+   "x": 11.24,
+   "y": 4.45,
+   "z": 0.42,
+   "rot": 90,
+   "fit": "height",
+   "fit_size": 0.42,
+   "decimate": 20000,
+   "drop": [
+    "calathea_orbifolia_01_a",
+    "calathea_orbifolia_01_b",
+    "calathea_orbifolia_01_d",
+    "calathea_orbifolia_01_e"
+   ]
+  },
+  {
+   "ph": "potted_plant_02",
+   "name": "plant_loggia_palm",
+   "x": 10.65,
+   "y": 7.65,
+   "rot": 40,
+   "fit": "height",
+   "fit_size": 0.96,
+   "decimate": 28000
+  },
+  {
+   "local_glb": "props/glb/rug_boho_arches.glb",
+   "name": "soul_rug_boho_arches",
+   "group": "soul",
+   "x": 7.0,
+   "y": 5.35,
+   "rot": 90,
+   "fit": "depth",
+   "fit_size": 3.6,
+   "decimate": 2000,
+   "tex_max": 2048,
+   "z": 0.004
+  },
+  {
+   "local_glb": "props/glb/book_stack_white.glb",
+   "name": "soul_book_stack_white",
+   "group": "soul",
+   "x": 7.12,
+   "y": 5.57,
+   "rot": 20,
+   "fit": "width",
+   "fit_size": 0.37,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.3,
+   "snap": true,
+   "snap_from": 0.8500000000000001
+  },
+  {
+   "local_glb": "props/glb/coffee_cup_white.glb",
+   "name": "soul_coffee_cup_white",
+   "group": "soul",
+   "x": 7.44,
+   "y": 5.77,
+   "rot": 40,
+   "fit": "depth",
+   "fit_size": 0.15,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.3,
+   "snap": true,
+   "snap_from": 0.8500000000000001
+  },
+  {
+   "local_glb": "props/glb/tv_remote.glb",
+   "name": "soul_tv_remote",
+   "group": "soul",
+   "x": 7.3,
+   "y": 5.41,
+   "rot": 70,
+   "fit": "height",
+   "fit_size": 0.14,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.3,
+   "snap": true,
+   "snap_from": 0.8500000000000001
+  },
+  {
+   "local_glb": "props/glb/vase_wheat_branches.glb",
+   "name": "soul_vase_wheat_branches",
+   "group": "soul",
+   "x": 5.78,
+   "y": 6.84,
+   "rot": 0,
+   "fit": "height",
+   "fit_size": 0.85,
+   "decimate": 20000,
+   "tex_max": 1024,
+   "z": 0.42,
+   "snap": true,
+   "snap_from": 0.97
+  },
+  {
+   "ph": "decorative_book_set_01",
+   "name": "soul_ph_decorative_book_set_01",
+   "group": "soul",
+   "x": 6.75,
+   "y": 6.86,
+   "rot": 0,
+   "fit": "width",
+   "fit_size": 0.6,
+   "decimate": 12000,
+   "z": 0.42,
+   "snap": true,
+   "snap_from": 0.97
+  },
+  {
+   "local_glb": "props/glb/coffee_table_books.glb",
+   "name": "soul_coffee_table_books",
+   "group": "soul",
+   "x": 7.6,
+   "y": 6.82,
+   "rot": 8,
+   "fit": "depth",
+   "fit_size": 0.3,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.42,
+   "snap": true,
+   "snap_from": 0.97
+  },
+  {
+   "local_glb": "props/glb/sculpture_gold_abstract.glb",
+   "name": "soul_sculpture_gold_abstract",
+   "group": "soul",
+   "x": 7.95,
+   "y": 6.84,
+   "rot": 30,
+   "fit": "height",
+   "fit_size": 0.38,
+   "decimate": 20000,
+   "tex_max": 1024,
+   "z": 0.42,
+   "snap": true,
+   "snap_from": 0.97
+  },
+  {
+   "local_glb": "props/glb/side_table_marble.glb",
+   "name": "soul_side_table_marble",
+   "group": "soul",
+   "x": 5.2,
+   "y": 4.42,
+   "rot": 0,
+   "fit": "height",
+   "fit_size": 0.45,
+   "decimate": 12000,
+   "tex_max": 1024
+  },
+  {
+   "local_glb": "props/glb/coffee_cup_black.glb",
+   "name": "soul_coffee_cup_black",
+   "group": "soul",
+   "x": 5.2,
+   "y": 4.42,
+   "rot": 0,
+   "fit": "depth",
+   "fit_size": 0.15,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.44,
+   "snap": true,
+   "snap_from": 0.99
+  },
+  {
+   "local_glb": "props/glb/floor_lamp_slim.glb",
+   "name": "soul_floor_lamp_slim",
+   "group": "soul",
+   "x": 5.3,
+   "y": 3.88,
+   "rot": 160,
+   "fit": "height",
+   "fit_size": 1.55,
+   "decimate": 12000,
+   "tex_max": 1024
+  },
+  {
+   "local_glb": "props/glb/speaker_floor.glb",
+   "name": "soul_speaker_r",
+   "group": "soul",
+   "x": 8.315,
+   "y": 6.86,
+   "rot": 0,
+   "fit": "height",
+   "fit_size": 1.05,
+   "decimate": 12000,
+   "tex_max": 1024
+  },
+  {
+   "primitive": "art",
+   "name": "art_dining_gold_screen",
+   "group": "soul",
+   "x": 6.9,
+   "y": 0.765,
+   "z": 1.56,
+   "rot": 0,
+   "size": [
+    2.7,
+    1.27
+   ],
+   "mat_border": false,
+   "image": "props/art/art_dining_large_crop.jpg"
+  },
+  {
+   "local_glb": "props/glb/fruit_bowl.glb",
+   "name": "soul_fruit_bowl",
+   "group": "soul",
+   "x": 7.78,
+   "y": 2.36,
+   "rot": 30,
+   "fit": "width",
+   "fit_size": 0.27,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.76,
+   "snap": true,
+   "snap_from": 1.31
+  },
+  {
+   "local_glb": "props/glb/espresso_machine.glb",
+   "name": "soul_espresso_machine",
+   "group": "soul",
+   "x": 3.84,
+   "y": 2.88,
+   "rot": 0,
+   "fit": "height",
+   "fit_size": 0.33,
+   "decimate": 30000,
+   "tex_max": 1024,
+   "z": 0.9,
+   "snap": true,
+   "snap_from": 1.4500000000000002
+  },
+  {
+   "local_glb": "props/glb/coffee_cup_black.glb",
+   "name": "soul_cup_kitchen",
+   "group": "soul",
+   "x": 4.05,
+   "y": 3.12,
+   "rot": 120,
+   "fit": "depth",
+   "fit_size": 0.15,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.9,
+   "snap": true,
+   "snap_from": 1.4500000000000002
+  },
+  {
+   "local_glb": "props/glb/basil_pot.glb",
+   "name": "soul_basil_pot",
+   "group": "soul",
+   "x": 3.74,
+   "y": 5.1,
+   "rot": 0,
+   "fit": "height",
+   "fit_size": 0.24,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.9,
+   "snap": true,
+   "snap_from": 1.4500000000000002
+  },
+  {
+   "local_glb": "props/glb/key_tray_ceramic.glb",
+   "name": "soul_key_tray_ceramic",
+   "group": "soul",
+   "x": 2.2,
+   "y": 6.85,
+   "rot": 0,
+   "fit": "depth",
+   "fit_size": 0.31,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.84,
+   "snap": true,
+   "snap_from": 1.3900000000000001
+  },
+  {
+   "local_glb": "props/glb/keys.glb",
+   "name": "soul_keys",
+   "group": "soul",
+   "x": 2.2,
+   "y": 6.85,
+   "rot": 30,
+   "fit": "width",
+   "fit_size": 0.1,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.84,
+   "snap": true,
+   "snap_from": 1.3900000000000001
+  },
+  {
+   "local_glb": "props/glb/coat_rack_stand.glb",
+   "name": "soul_coat_rack_stand",
+   "group": "soul",
+   "x": 1.22,
+   "y": 5.72,
+   "rot": 0,
+   "fit": "height",
+   "fit_size": 1.85,
+   "decimate": 12000,
+   "tex_max": 1024
+  },
+  {
+   "local_glb": "props/glb/high_heels_pair.glb",
+   "name": "soul_high_heels_pair",
+   "group": "soul",
+   "x": 3.18,
+   "y": 5.62,
+   "rot": 80,
+   "fit": "width",
+   "fit_size": 0.25,
+   "decimate": 12000,
+   "tex_max": 1024
+  },
+  {
+   "primitive": "art",
+   "name": "art_hall_fuji_a",
+   "group": "soul",
+   "x": 1.72,
+   "y": 7.085,
+   "z": 1.5,
+   "rot": 180,
+   "size": [
+    0.74,
+    0.5
+   ],
+   "mat_border": false,
+   "image": "props/art/art_hall_pair_a_crop.jpg"
+  },
+  {
+   "primitive": "art",
+   "name": "art_hall_fuji_b",
+   "group": "soul",
+   "x": 2.62,
+   "y": 7.085,
+   "z": 1.5,
+   "rot": 180,
+   "size": [
+    0.74,
+    0.5
+   ],
+   "mat_border": false,
+   "image": "props/art/art_hall_pair_b_crop.jpg"
+  },
+  {
+   "local_glb": "props/glb/alarm_clock_digital.glb",
+   "name": "soul_alarm_clock_digital",
+   "group": "soul",
+   "x": 6.1,
+   "y": 10.24,
+   "rot": 200,
+   "fit": "width",
+   "fit_size": 0.15,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.5,
+   "snap": true,
+   "snap_from": 1.05
+  },
+  {
+   "local_glb": "props/glb/glasses_round.glb",
+   "name": "soul_glasses_round",
+   "group": "soul",
+   "x": 8.3,
+   "y": 10.24,
+   "rot": 30,
+   "fit": "depth",
+   "fit_size": 0.14,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.5,
+   "snap": true,
+   "snap_from": 1.05
+  },
+  {
+   "local_glb": "props/glb/coffee_cup_white.glb",
+   "name": "soul_cup_bed",
+   "group": "soul",
+   "x": 8.56,
+   "y": 10.26,
+   "rot": 10,
+   "fit": "depth",
+   "fit_size": 0.15,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.5,
+   "snap": true,
+   "snap_from": 1.05
+  },
+  {
+   "local_glb": "props/glb/folded_blankets_stack.glb",
+   "name": "soul_folded_blankets_stack",
+   "group": "soul",
+   "x": 6.82,
+   "y": 8.15,
+   "rot": 90,
+   "fit": "width",
+   "fit_size": 0.36,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.42,
+   "snap": true,
+   "snap_from": 0.97
+  },
+  {
+   "local_glb": "props/glb/vase_blossom_black.glb",
+   "name": "soul_vase_blossom_black",
+   "group": "soul",
+   "x": 6.25,
+   "y": 7.46,
+   "rot": 0,
+   "fit": "height",
+   "fit_size": 0.7,
+   "decimate": 30000,
+   "tex_max": 1024,
+   "z": 0.42,
+   "snap": true,
+   "snap_from": 0.97
+  },
+  {
+   "local_glb": "props/glb/sculpture_figure8.glb",
+   "name": "soul_sculpture_figure8",
+   "group": "soul",
+   "x": 8.08,
+   "y": 7.46,
+   "rot": 20,
+   "fit": "height",
+   "fit_size": 0.4,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.42,
+   "snap": true,
+   "snap_from": 0.97
+  },
+  {
+   "local_glb": "props/glb/house_slippers.glb",
+   "name": "soul_house_slippers",
+   "group": "soul",
+   "x": 5.98,
+   "y": 9.25,
+   "rot": 95,
+   "fit": "depth",
+   "fit_size": 0.28,
+   "decimate": 12000,
+   "tex_max": 1024
+  },
+  {
+   "local_glb": "props/glb/towels_folded_terracotta.glb",
+   "name": "soul_towels_folded_terracotta",
+   "group": "soul",
+   "x": 3.05,
+   "y": 7.52,
+   "rot": 0,
+   "fit": "depth",
+   "fit_size": 0.36,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.82,
+   "snap": true,
+   "snap_from": 1.37
+  },
+  {
+   "local_glb": "props/glb/lavender_vase.glb",
+   "name": "soul_lavender_vase",
+   "group": "soul",
+   "x": 1.98,
+   "y": 7.44,
+   "rot": 0,
+   "fit": "height",
+   "fit_size": 0.34,
+   "decimate": 20000,
+   "tex_max": 1024,
+   "z": 0.82,
+   "snap": true,
+   "snap_from": 1.37
+  },
+  {
+   "local_glb": "props/glb/candle_black_jar.glb",
+   "name": "soul_candle_black_jar",
+   "group": "soul",
+   "x": 2.14,
+   "y": 7.62,
+   "rot": 0,
+   "fit": "height",
+   "fit_size": 0.12,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.82,
+   "snap": true,
+   "snap_from": 1.37
+  },
+  {
+   "local_glb": "props/glb/bath_mat.glb",
+   "name": "soul_bath_mat",
+   "group": "soul",
+   "x": 2.55,
+   "y": 8.2,
+   "rot": 90,
+   "fit": "depth",
+   "fit_size": 0.85,
+   "decimate": 1500,
+   "tex_max": 1024,
+   "z": 0.004
+  },
+  {
+   "local_glb": "props/glb/candle_black_jar.glb",
+   "name": "soul_candle_wc",
+   "group": "soul",
+   "x": 3.08,
+   "y": 3.3,
+   "rot": 0,
+   "fit": "height",
+   "fit_size": 0.12,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.82,
+   "snap": true,
+   "snap_from": 1.37
+  },
+  {
+   "ph": "ceramic_vase_02",
+   "name": "soul_ph_ceramic_vase_02",
+   "group": "soul",
+   "x": 3.1,
+   "y": 2.52,
+   "rot": 0,
+   "fit": "height",
+   "fit_size": 0.2,
+   "decimate": 12000,
+   "z": 0.82,
+   "snap": true,
+   "snap_from": 1.37
+  },
+  {
+   "local_glb": "props/glb/outdoor_table_monti.glb",
+   "name": "soul_outdoor_table_monti",
+   "group": "soul",
+   "x": 10.35,
+   "y": 2.85,
+   "rot": 0,
+   "fit": "depth",
+   "fit_size": 0.85,
+   "decimate": 12000,
+   "tex_max": 1024
+  },
+  {
+   "local_glb": "props/glb/tea_set_tray_black.glb",
+   "name": "soul_tea_set_tray_black",
+   "group": "soul",
+   "x": 10.35,
+   "y": 2.85,
+   "rot": 30,
+   "fit": "width",
+   "fit_size": 0.4,
+   "decimate": 12000,
+   "tex_max": 1024,
+   "z": 0.28,
+   "snap": true,
+   "snap_from": 0.8300000000000001
+  },
+  {
+   "local_glb": "props/glb/lantern_black.glb",
+   "name": "soul_lantern_black",
+   "group": "soul",
+   "x": 9.95,
+   "y": 1.5,
+   "rot": 0,
+   "fit": "height",
+   "fit_size": 0.35,
+   "decimate": 12000,
+   "tex_max": 1024
+  },
+  {
+   "ph": "wooden_cutting_board",
+   "name": "soul_ph_wooden_cutting_board",
+   "group": "soul",
+   "x": 3.93,
+   "y": 3.42,
+   "rot": 95,
+   "fit": "height",
+   "fit_size": 0.04,
+   "decimate": 12000,
+   "z": 0.9,
+   "snap": true,
+   "snap_from": 1.4500000000000002
+  },
+  {
+   "ph": "croissant",
+   "name": "soul_ph_croissant_a",
+   "group": "soul",
+   "x": 3.9,
+   "y": 3.38,
+   "rot": 40,
+   "fit": "height",
+   "fit_size": 0.06,
+   "decimate": 12000,
+   "z": 0.9,
+   "snap": true,
+   "snap_from": 1.4500000000000002
+  },
+  {
+   "ph": "croissant",
+   "name": "soul_ph_croissant_b",
+   "group": "soul",
+   "x": 3.98,
+   "y": 3.5,
+   "rot": 140,
+   "fit": "height",
+   "fit_size": 0.06,
+   "decimate": 12000,
+   "z": 0.9,
+   "snap": true,
+   "snap_from": 1.4500000000000002
+  },
+  {
+   "ph": "lemon",
+   "name": "soul_ph_lemon_a",
+   "group": "soul",
+   "x": 4.06,
+   "y": 3.62,
+   "rot": 0,
+   "fit": "height",
+   "fit_size": 0.075,
+   "decimate": 12000,
+   "z": 0.9,
+   "snap": true,
+   "snap_from": 1.4500000000000002
+  },
+  {
+   "ph": "lemon",
+   "name": "soul_ph_lemon_b",
+   "group": "soul",
+   "x": 3.99,
+   "y": 3.68,
+   "rot": 70,
+   "fit": "height",
+   "fit_size": 0.075,
+   "decimate": 12000,
+   "z": 0.9,
+   "snap": true,
+   "snap_from": 1.4500000000000002
+  },
+  {
+   "ph": "wine_bottles_01",
+   "name": "soul_ph_wine_bottles_01",
+   "group": "soul",
+   "x": 3.72,
+   "y": 3.24,
+   "rot": 90,
+   "fit": "height",
+   "fit_size": 0.32,
+   "decimate": 12000,
+   "z": 0.9,
+   "snap": true,
+   "snap_from": 1.4500000000000002,
+   "drop": [
+    "wine_bottles_01_champagne",
+    "wine_bottles_01_burgundy"
+   ]
+  },
+  {
+   "ph": "standing_picture_frame_01",
+   "name": "soul_ph_standing_picture_frame_01",
+   "group": "soul",
+   "x": 5.83,
+   "y": 10.3,
+   "rot": 200,
+   "fit": "height",
+   "fit_size": 0.2,
+   "decimate": 12000,
+   "z": 0.5,
+   "snap": true,
+   "snap_from": 1.05
+  },
+  {
+   "ph": "throw_pillows_01",
+   "name": "soul_ph_throw_pillows_01",
+   "group": "soul",
+   "x": 7.6,
+   "y": 8.15,
+   "rot": 10,
+   "fit": "height",
+   "fit_size": 0.34,
+   "decimate": 12000,
+   "z": 0.42,
+   "snap": true,
+   "snap_from": 0.97
+  },
+  {
+   "ph": "potted_plant_02",
+   "name": "soul_ph_plant_dining",
+   "group": "soul",
+   "x": 8.74,
+   "y": 1.8,
+   "rot": 60,
+   "fit": "height",
+   "fit_size": 1.15,
+   "decimate": 12000
+  },
+  {
+   "ph": "potted_plant_01",
+   "name": "soul_ph_plant_bed",
+   "group": "soul",
+   "x": 9.12,
+   "y": 9.94,
+   "rot": 120,
+   "fit": "height",
+   "fit_size": 1.45,
+   "decimate": 30000
+  },
+  {
+   "ph": "ceramic_vase_01",
+   "name": "soul_ph_ceramic_vase_01",
+   "group": "soul",
+   "x": 6.55,
+   "y": 7.46,
+   "rot": 0,
+   "fit": "height",
+   "fit_size": 0.36,
+   "decimate": 12000,
+   "z": 0.42,
+   "snap": true,
+   "snap_from": 0.97
+  },
+  {
+   "ph": "ceramic_vase_03",
+   "name": "soul_ph_vase_hall",
+   "group": "soul",
+   "x": 1.915,
+   "y": 6.95,
+   "rot": 0,
+   "fit": "height",
+   "fit_size": 0.6,
+   "decimate": 12000
+  },
+  {
+   "ph": "chess_set",
+   "name": "soul_ph_chess_set",
+   "group": "soul",
+   "x": 6.75,
+   "y": 2.42,
+   "rot": 0,
+   "fit": "height",
+   "fit_size": 0.07,
+   "decimate": 12000,
+   "z": 0.76,
+   "snap": true,
+   "snap_from": 1.31
+  }
+ ],
+ "cameras": [
+  {
+   "name": "hero_living",
+   "pos": [
+    7.6,
+    1.18,
+    1.44
+   ],
+   "target": [
+    6.4,
+    5.8,
+    1.18
+   ],
+   "lens": 18
+  },
+  {
+   "name": "hero_dining",
+   "pos": [
+    8.75,
+    2.95,
+    1.42
+   ],
+   "target": [
+    4.6,
+    2.35,
+    1.15
+   ],
+   "lens": 18
+  },
+  {
+   "name": "hero_kitchen",
+   "pos": [
+    8.65,
+    6.25,
+    1.44
+   ],
+   "target": [
+    5.0,
+    3.3,
+    1.12
+   ],
+   "lens": 18
+  },
+  {
+   "name": "match_sofa",
+   "pos": [
+    5.05,
+    4.7,
+    1.38
+   ],
+   "target": [
+    7.6,
+    6.95,
+    1.18
+   ],
+   "lens": 18
+  },
+  {
+   "name": "hero_bed",
+   "pos": [
+    7.15,
+    7.62,
+    1.4
+   ],
+   "target": [
+    7.2,
+    10.1,
+    1.08
+   ],
+   "lens": 18
+  },
+  {
+   "name": "match_bed",
+   "pos": [
+    5.4,
+    8.2,
+    1.4
+   ],
+   "target": [
+    8.75,
+    9.7,
+    1.05
+   ],
+   "lens": 18
+  },
+  {
+   "name": "hero_bath_a",
+   "pos": [
+    3.2,
+    9.05,
+    1.44
+   ],
+   "target": [
+    1.5,
+    7.6,
+    1.18
+   ],
+   "lens": 16
+  },
+  {
+   "name": "hero_wc",
+   "pos": [
+    1.82,
+    3.36,
+    1.44
+   ],
+   "target": [
+    3.22,
+    2.86,
+    1.24
+   ],
+   "lens": 16
+  }
+ ]
+}
