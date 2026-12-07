@@ -1,0 +1,820 @@
+{
+ "items": [
+  {
+   "glb": "glb/rug-living.glb",
+   "x": 5.6,
+   "y": 2.95,
+   "rot": 0
+  },
+  {
+   "glb": "glb/island.glb",
+   "x": 8.11,
+   "y": 4.84,
+   "rot": 90
+  },
+  {
+   "glb": "glb/kitchen-top.glb",
+   "x": 9.475,
+   "y": 3.81,
+   "rot": 0
+  },
+  {
+   "glb": "glb/kitchen-right.glb",
+   "x": 10.04,
+   "y": 5.18,
+   "rot": -90
+  },
+  {
+   "glb": "glb/tv-console.glb",
+   "x": 5.09,
+   "y": 6.21,
+   "rot": 180
+  },
+  {
+   "primitive": "box",
+   "name": "tv",
+   "x": 5.09,
+   "y": 6.345,
+   "z": 0.9,
+   "rot": 0,
+   "size": [
+    1.45,
+    0.035,
+    0.84
+   ],
+   "mat": "tv_black",
+   "color": [
+    0.01,
+    0.01,
+    0.012
+   ],
+   "rough": 0.08
+  },
+  {
+   "glb": "glb/nightstand.glb",
+   "x": 1.58,
+   "y": 9.45,
+   "rot": 180
+  },
+  {
+   "glb": "glb/nightstand.glb",
+   "x": 3.9,
+   "y": 9.45,
+   "rot": 180
+  },
+  {
+   "glb": "glb/rug-bed.glb",
+   "x": 2.74,
+   "y": 7.55,
+   "rot": 0
+  },
+  {
+   "glb": "glb/wardrobe.glb",
+   "x": 5.53,
+   "y": 8.74,
+   "rot": -90
+  },
+  {
+   "glb": "glb/monstera.glb",
+   "x": 3.45,
+   "y": 1.3,
+   "rot": 30
+  },
+  {
+   "glb": "glb/strelitzia.glb",
+   "x": 7.33,
+   "y": 1.45,
+   "rot": 0
+  },
+  {
+   "glb": "glb/ficus.glb",
+   "x": 1.45,
+   "y": 6.95,
+   "rot": 0
+  },
+  {
+   "glb": "glb/curtain-living.glb",
+   "x": 5.33,
+   "y": 0.93,
+   "rot": 0
+  },
+  {
+   "glb": "glb/curtain-bed.glb",
+   "x": 0.97,
+   "y": 7.69,
+   "rot": 90
+  },
+  {
+   "glb": "glb/floor-lamp.glb",
+   "x": 4.35,
+   "y": 1.45,
+   "rot": 0
+  },
+  {
+   "primitive": "box",
+   "name": "tv_wall_walnut",
+   "x": 5.09,
+   "y": 6.385,
+   "z": 0,
+   "rot": 0,
+   "size": [
+    2.7,
+    0.02,
+    2.9
+   ],
+   "mat": "walnut_panel",
+   "asset": "acg:Wood066",
+   "color": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "rough": 0.45,
+   "uv": 1.2,
+   "uv_rot": 90
+  },
+  {
+   "primitive": "box",
+   "name": "tv_wall_marble",
+   "x": 5.09,
+   "y": 6.37,
+   "z": 0.7,
+   "rot": 0,
+   "size": [
+    1.95,
+    0.015,
+    1.25
+   ],
+   "mat": "marble_slab",
+   "color": [
+    0.82,
+    0.81,
+    0.79
+   ],
+   "rough": 0.18,
+   "uv": 1.1,
+   "image": "public/textures/marble012/color.jpg"
+  },
+  {
+   "ph": "wooden_bowl_02",
+   "x": 8.05,
+   "y": 4.35,
+   "z": 0.92,
+   "snap": true,
+   "snap_from": 1.3
+  },
+  {
+   "ph": "potted_plant_04",
+   "x": 8.12,
+   "y": 5.45,
+   "z": 0.92,
+   "snap": true,
+   "snap_from": 1.3
+  },
+  {
+   "ph": "ceramic_vase_01",
+   "x": 4.4,
+   "y": 6.2,
+   "z": 0.45,
+   "snap": true
+  },
+  {
+   "glb": "glb/table-lamp.glb",
+   "x": 1.58,
+   "y": 9.45,
+   "z": 0.5
+  },
+  {
+   "glb": "glb/table-lamp.glb",
+   "x": 3.9,
+   "y": 9.45,
+   "z": 0.5
+  },
+  {
+   "url": "https://v3b.fal.media/files/b/0ab5424e/JlfvPYjRYT_IqGHWA0bge_model.glb",
+   "name": "gen_sofa",
+   "x": 5.9,
+   "y": 1.72,
+   "rot": 0,
+   "fit": "width",
+   "fit_size": 2.3,
+   "decimate": 120000,
+   "orient": "auto",
+   "tint": [
+    1.34,
+    1.32,
+    1.3
+   ],
+   "fabric": true,
+   "normal": 0.35
+  },
+  {
+   "url": "https://v3b.fal.media/files/b/0ab54228/UQ0mTs_uNgxfZE_yveiqk_model.glb",
+   "name": "gen_coffee_table",
+   "x": 5.9,
+   "y": 3.05,
+   "rot": 0,
+   "fit": "width",
+   "fit_size": 1.2,
+   "decimate": 60000,
+   "orient": "auto"
+  },
+  {
+   "url": "https://v3b.fal.media/files/b/0ab5423a/youaH00R1985yVh7WPucW_model.glb",
+   "name": "gen_dining_table",
+   "x": 6.55,
+   "y": 4.68,
+   "rot": 0,
+   "fit": "width",
+   "fit_size": 1.0,
+   "decimate": 60000,
+   "orient": "auto"
+  },
+  {
+   "url": "https://v3b.fal.media/files/b/0ab5422f/yXVJIMmbdPbUTAnjMVZev_model.glb",
+   "name": "gen_chair_n",
+   "x": 6.55,
+   "y": 3.98,
+   "rot": 0,
+   "fit": "width",
+   "fit_size": 0.58,
+   "decimate": 60000,
+   "orient": "auto",
+   "tint": [
+    1.15,
+    1.15,
+    1.12
+   ],
+   "fabric": true,
+   "normal": 0.4
+  },
+  {
+   "url": "https://v3b.fal.media/files/b/0ab5422f/yXVJIMmbdPbUTAnjMVZev_model.glb",
+   "name": "gen_chair_s",
+   "x": 6.55,
+   "y": 5.38,
+   "rot": 180,
+   "fit": "width",
+   "fit_size": 0.58,
+   "decimate": 60000,
+   "orient": "auto",
+   "tint": [
+    1.15,
+    1.15,
+    1.12
+   ],
+   "fabric": true,
+   "normal": 0.4
+  },
+  {
+   "url": "https://v3b.fal.media/files/b/0ab5422f/yXVJIMmbdPbUTAnjMVZev_model.glb",
+   "name": "gen_chair_w",
+   "x": 5.82,
+   "y": 4.68,
+   "rot": 90,
+   "fit": "width",
+   "fit_size": 0.58,
+   "decimate": 60000,
+   "orient": "auto",
+   "tint": [
+    1.15,
+    1.15,
+    1.12
+   ],
+   "fabric": true,
+   "normal": 0.4
+  },
+  {
+   "primitive": "pendant_globe",
+   "name": "globe",
+   "x": 6.55,
+   "y": 4.68,
+   "radius": 0.12,
+   "drop": 0.95,
+   "watts": 6
+  },
+  {
+   "url": "https://v3b.fal.media/files/b/0ab542ea/2GHFnz_5noWCmWGVFhDq7_model.glb",
+   "name": "gen_bed",
+   "x": 2.74,
+   "y": 8.6,
+   "rot": 180,
+   "fit": "width",
+   "fit_size": 1.76,
+   "decimate": 120000,
+   "orient": "bed",
+   "fabric": true,
+   "normal": 0.4,
+   "sat": 0.55
+  },
+  {
+   "url": "https://v3b.fal.media/files/b/0ab542ea/Gm20DPz_mdj0jOACGLAz3_model.glb",
+   "name": "gen_pendant_pleated",
+   "x": 2.74,
+   "y": 8.2,
+   "rot": 0,
+   "fit": "width",
+   "fit_size": 0.45,
+   "decimate": 60000,
+   "hang": true,
+   "tint": [
+    1.45,
+    1.43,
+    1.38
+   ],
+   "light_inside": 8
+  },
+  {
+   "url": "https://v3b.fal.media/files/b/0ab5433d/u2A4_xPB8tC3J5fc1_efw_model.glb",
+   "name": "gen_tablescape",
+   "x": 5.85,
+   "y": 3.05,
+   "rot": 15,
+   "fit": "width",
+   "fit_size": 0.46,
+   "decimate": 40000,
+   "snap": true,
+   "snap_from": 1.0
+  },
+  {
+   "url": "https://v3b.fal.media/files/b/0ab5433d/JlX4lVbm0KZrcu-kKiq8T_model.glb",
+   "name": "gen_appliances",
+   "x": 9.85,
+   "y": 3.74,
+   "rot": 0,
+   "fit": "width",
+   "fit_size": 0.88,
+   "decimate": 40000,
+   "snap": true,
+   "snap_from": 1.3
+  },
+  {
+   "primitive": "art",
+   "name": "art_living",
+   "x": 7.585,
+   "y": 2.1,
+   "z": 1.5,
+   "rot": -90,
+   "size": [
+    0.6,
+    0.8
+   ],
+   "image": "art/art1.jpg"
+  },
+  {
+   "primitive": "art",
+   "name": "art_bed",
+   "x": 2.74,
+   "y": 9.63,
+   "z": 1.65,
+   "rot": 180,
+   "size": [
+    0.6,
+    0.8
+   ],
+   "image": "art/art1.jpg"
+  },
+  {
+   "primitive": "box",
+   "name": "ac_unit",
+   "x": 5.09,
+   "y": 6.38,
+   "z": 2.42,
+   "rot": 0,
+   "size": [
+    0.9,
+    0.22,
+    0.3
+   ],
+   "mat": "ac_white",
+   "color": [
+    0.85,
+    0.85,
+    0.84
+   ],
+   "rough": 0.4
+  },
+  {
+   "primitive": "box",
+   "name": "bed_wall_linen",
+   "x": 3.4,
+   "y": 6.549,
+   "z": 0,
+   "rot": 0,
+   "size": [
+    4.3,
+    0.012,
+    2.9
+   ],
+   "mat": "linen_wall",
+   "rough": 0.85,
+   "uv": 0.6,
+   "image": "public/textures/fabric023/color.jpg"
+  },
+  {
+   "primitive": "box",
+   "name": "tv_bed",
+   "x": 3.4,
+   "y": 6.573,
+   "z": 1.15,
+   "rot": 0,
+   "size": [
+    1.25,
+    0.035,
+    0.72
+   ],
+   "mat": "tv_black",
+   "color": [
+    0.01,
+    0.01,
+    0.012
+   ],
+   "rough": 0.08
+  },
+  {
+   "url": "https://v3b.fal.media/files/b/0ab543c9/ETg8s9Jg2on3qV2DR54uA_model.glb",
+   "name": "gen_table_setting",
+   "x": 6.55,
+   "y": 4.68,
+   "rot": 0,
+   "fit": "width",
+   "fit_size": 0.95,
+   "decimate": 50000,
+   "snap": true,
+   "snap_from": 1.3
+  },
+  {
+   "url": "https://v3b.fal.media/files/b/0ab54470/FidbJv2KC3qwXWAfNz-Jg_model.glb",
+   "name": "gen_vanity",
+   "x": 9.3,
+   "y": 9.755,
+   "z": 0.25,
+   "rot": 180,
+   "yaw": -90,
+   "fit": "width",
+   "fit_size": 0.8,
+   "decimate": 80000
+  },
+  {
+   "url": "https://v3b.fal.media/files/b/0ab54470/RgkqttDjXilqvXgdmPi1H_model.glb",
+   "name": "gen_wc",
+   "x": 10.12,
+   "y": 8.55,
+   "z": 0.05,
+   "rot": -90,
+   "yaw": -153,
+   "fit": "height",
+   "fit_size": 0.38,
+   "decimate": 60000,
+   "flat": {
+    "color": [
+     0.88,
+     0.88,
+     0.87
+    ],
+    "roughness": 0.1
+   }
+  },
+  {
+   "primitive": "box",
+   "name": "mirror_bath",
+   "x": 9.3,
+   "y": 9.986,
+   "z": 1.05,
+   "rot": 0,
+   "size": [
+    0.8,
+    0.012,
+    0.8
+   ],
+   "mat": "mirror",
+   "color": [
+    0.92,
+    0.92,
+    0.92
+   ],
+   "rough": 0.02,
+   "metal": 1.0
+  },
+  {
+   "primitive": "box",
+   "name": "flush_plate",
+   "x": 10.354,
+   "y": 8.55,
+   "z": 0.95,
+   "rot": 90,
+   "size": [
+    0.25,
+    0.012,
+    0.16
+   ],
+   "color": [
+    0.02,
+    0.02,
+    0.022
+   ],
+   "rough": 0.4,
+   "mat": "black_matte"
+  },
+  {
+   "primitive": "box",
+   "name": "bath_marble_w",
+   "x": 7.406,
+   "y": 8.8,
+   "z": 0,
+   "rot": 90,
+   "size": [
+    1.76,
+    0.012,
+    2.9
+   ],
+   "mat": "bath_wall_photomarble",
+   "rough": 0.2,
+   "uv": 1.2,
+   "image": "public/textures/marble012/color.jpg"
+  },
+  {
+   "primitive": "box",
+   "name": "bath_marble_s",
+   "x": 8.04,
+   "y": 9.674,
+   "z": 0,
+   "rot": 0,
+   "size": [
+    1.28,
+    0.012,
+    2.9
+   ],
+   "mat": "bath_wall_photomarble",
+   "rough": 0.2,
+   "uv": 1.2,
+   "image": "public/textures/marble012/color.jpg"
+  },
+  {
+   "primitive": "box",
+   "name": "bath_marble_niche",
+   "x": 9.52,
+   "y": 9.994,
+   "z": 0,
+   "rot": 0,
+   "size": [
+    1.68,
+    0.012,
+    2.9
+   ],
+   "mat": "bath_wall_photomarble",
+   "rough": 0.2,
+   "uv": 1.2,
+   "image": "public/textures/marble012/color.jpg"
+  },
+  {
+   "primitive": "box",
+   "name": "shower_glass",
+   "x": 8.4,
+   "y": 9.17,
+   "z": 0.01,
+   "rot": 90,
+   "size": [
+    1.0,
+    0.008,
+    2.0
+   ],
+   "mat": "glass",
+   "glass": true
+  },
+  {
+   "primitive": "box",
+   "name": "shower_profile",
+   "x": 8.4,
+   "y": 9.17,
+   "z": 2.01,
+   "rot": 90,
+   "size": [
+    1.0,
+    0.02,
+    0.02
+   ],
+   "color": [
+    0.02,
+    0.02,
+    0.022
+   ],
+   "rough": 0.4,
+   "mat": "black_matte"
+  },
+  {
+   "primitive": "box",
+   "name": "shower_bar",
+   "x": 7.9,
+   "y": 8.67,
+   "z": 1.99,
+   "rot": 0,
+   "size": [
+    1.0,
+    0.015,
+    0.015
+   ],
+   "color": [
+    0.02,
+    0.02,
+    0.022
+   ],
+   "rough": 0.4,
+   "mat": "black_matte"
+  },
+  {
+   "primitive": "box",
+   "name": "rain_head",
+   "x": 7.9,
+   "y": 9.15,
+   "z": 2.13,
+   "rot": 0,
+   "size": [
+    0.3,
+    0.3,
+    0.01
+   ],
+   "color": [
+    0.02,
+    0.02,
+    0.022
+   ],
+   "rough": 0.4,
+   "mat": "black_matte"
+  },
+  {
+   "primitive": "box",
+   "name": "rain_arm",
+   "x": 7.64,
+   "y": 9.15,
+   "z": 2.15,
+   "rot": 0,
+   "size": [
+    0.48,
+    0.02,
+    0.02
+   ],
+   "color": [
+    0.02,
+    0.02,
+    0.022
+   ],
+   "rough": 0.4,
+   "mat": "black_matte"
+  },
+  {
+   "primitive": "box",
+   "name": "shower_mixer",
+   "x": 7.418,
+   "y": 9.15,
+   "z": 1.0,
+   "rot": 90,
+   "size": [
+    0.16,
+    0.03,
+    0.24
+   ],
+   "color": [
+    0.02,
+    0.02,
+    0.022
+   ],
+   "rough": 0.4,
+   "mat": "black_matte"
+  }
+ ],
+ "cameras": [
+  {
+   "name": "hero_living",
+   "pos": [
+    4.5,
+    5.85,
+    1.45
+   ],
+   "target": [
+    7.4,
+    2.6,
+    1.1
+   ],
+   "lens": 16,
+   "exposure": 2.1
+  },
+  {
+   "name": "hero_kitchen",
+   "pos": [
+    5.0,
+    5.75,
+    1.35
+   ],
+   "target": [
+    9.9,
+    4.6,
+    1.05
+   ],
+   "lens": 18,
+   "exposure": 2.1
+  },
+  {
+   "name": "hero_bed",
+   "pos": [
+    5.0,
+    6.95,
+    1.5
+   ],
+   "target": [
+    1.6,
+    9.0,
+    0.8
+   ],
+   "lens": 16
+  },
+  {
+   "name": "match_sofa",
+   "pos": [
+    7.4,
+    3.55,
+    1.35
+   ],
+   "target": [
+    5.2,
+    1.9,
+    0.75
+   ],
+   "lens": 18
+  },
+  {
+   "name": "match_dining",
+   "pos": [
+    4.6,
+    3.6,
+    1.4
+   ],
+   "target": [
+    7.2,
+    4.9,
+    0.8
+   ],
+   "lens": 18,
+   "exposure": 2.2
+  },
+  {
+   "name": "match_bed",
+   "pos": [
+    1.9,
+    9.25,
+    1.3
+   ],
+   "target": [
+    4.6,
+    7.1,
+    1.2
+   ],
+   "lens": 17
+  },
+  {
+   "name": "match_kitchen",
+   "pos": [
+    7.2,
+    6.25,
+    1.45
+   ],
+   "target": [
+    9.7,
+    4.1,
+    1.25
+   ],
+   "lens": 18,
+   "exposure": 2.3
+  },
+  {
+   "name": "hero_bath_a",
+   "pos": [
+    10.05,
+    8.1,
+    1.55
+   ],
+   "target": [
+    7.7,
+    9.5,
+    1.0
+   ],
+   "lens": 15,
+   "exposure": 2.3
+  },
+  {
+   "name": "hero_bath_b",
+   "pos": [
+    7.75,
+    8.1,
+    1.55
+   ],
+   "target": [
+    10.2,
+    9.6,
+    0.9
+   ],
+   "lens": 15,
+   "exposure": 2.3
+  }
+ ]
+}

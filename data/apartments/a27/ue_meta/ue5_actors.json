@@ -1,0 +1,1164 @@
+{
+  "apt_id": "a27",
+  "map_path": "/Game/Maps/Apartment_a27",
+  "mood": "kora_soft_loft",
+  "default_floor": "oak_natural",
+  "default_wall": "archviz_white",
+  "floor_presets": [
+    {
+      "id": "oak_natural",
+      "label": "Natural Oak",
+      "tex_key": "laminate_floor_02",
+      "tint": [
+        0.72,
+        0.65,
+        0.56,
+        1.0
+      ],
+      "rough_mult": 0.8,
+      "uv_scale": 1.0,
+      "specular": 0.48,
+      "swatch": "#C8A982",
+      "mi_path": "/Game/Materials/Instances/MI_Floor_oak_natural.MI_Floor_oak_natural"
+    },
+    {
+      "id": "oak_warm_parquet",
+      "label": "Warm Honey Oak",
+      "tex_key": "wood_floor",
+      "tint": [
+        0.66,
+        0.49,
+        0.34,
+        1.0
+      ],
+      "rough_mult": 0.74,
+      "uv_scale": 1.0,
+      "specular": 0.52,
+      "swatch": "#B58454",
+      "mi_path": "/Game/Materials/Instances/MI_Floor_oak_warm_parquet.MI_Floor_oak_warm_parquet"
+    },
+    {
+      "id": "walnut_dark",
+      "label": "Smoked Walnut",
+      "tex_key": "wood_floor",
+      "tint": [
+        0.15,
+        0.095,
+        0.06,
+        1.0
+      ],
+      "rough_mult": 0.68,
+      "uv_scale": 1.1,
+      "specular": 0.56,
+      "swatch": "#4E3426",
+      "mi_path": "/Game/Materials/Instances/MI_Floor_walnut_dark.MI_Floor_walnut_dark"
+    },
+    {
+      "id": "ash_scandi",
+      "label": "Bleached Scandi Ash",
+      "tex_key": "white_oak_veneer",
+      "tint": [
+        0.82,
+        0.78,
+        0.72,
+        1.0
+      ],
+      "rough_mult": 0.86,
+      "uv_scale": 1.0,
+      "specular": 0.42,
+      "swatch": "#DDD2C2",
+      "mi_path": "/Game/Materials/Instances/MI_Floor_ash_scandi.MI_Floor_ash_scandi"
+    },
+    {
+      "id": "microcement",
+      "label": "Architectural Microcement",
+      "tex_key": "smooth_concrete_floor",
+      "tint": [
+        0.46,
+        0.45,
+        0.43,
+        1.0
+      ],
+      "rough_mult": 0.6,
+      "uv_scale": 0.85,
+      "specular": 0.56,
+      "swatch": "#98958E",
+      "mi_path": "/Game/Materials/Instances/MI_Floor_microcement.MI_Floor_microcement"
+    }
+  ],
+  "wall_presets": [
+    {
+      "id": "archviz_white",
+      "label": "Warm ArchViz White",
+      "rgb_linear": [
+        0.66,
+        0.64,
+        0.6,
+        1.0
+      ],
+      "roughness": 0.86,
+      "swatch": "#EFECE6",
+      "mi_path": "/Game/Materials/Instances/MI_Wall_archviz_white.MI_Wall_archviz_white"
+    },
+    {
+      "id": "soft_greige",
+      "label": "Soft Greige",
+      "rgb_linear": [
+        0.42,
+        0.39,
+        0.35,
+        1.0
+      ],
+      "roughness": 0.85,
+      "swatch": "#C6BEB2",
+      "mi_path": "/Game/Materials/Instances/MI_Wall_soft_greige.MI_Wall_soft_greige"
+    },
+    {
+      "id": "warm_cashmere",
+      "label": "Warm Cashmere",
+      "rgb_linear": [
+        0.5,
+        0.43,
+        0.36,
+        1.0
+      ],
+      "roughness": 0.85,
+      "swatch": "#D3C2AE",
+      "mi_path": "/Game/Materials/Instances/MI_Wall_warm_cashmere.MI_Wall_warm_cashmere"
+    },
+    {
+      "id": "sage_mist",
+      "label": "Sage Mist",
+      "rgb_linear": [
+        0.24,
+        0.32,
+        0.25,
+        1.0
+      ],
+      "roughness": 0.86,
+      "swatch": "#94A895",
+      "mi_path": "/Game/Materials/Instances/MI_Wall_sage_mist.MI_Wall_sage_mist"
+    },
+    {
+      "id": "nordic_blue",
+      "label": "Nordic Slate Blue",
+      "rgb_linear": [
+        0.18,
+        0.25,
+        0.34,
+        1.0
+      ],
+      "roughness": 0.84,
+      "swatch": "#7F97AE",
+      "mi_path": "/Game/Materials/Instances/MI_Wall_nordic_blue.MI_Wall_nordic_blue"
+    },
+    {
+      "id": "charcoal_accent",
+      "label": "Deep Charcoal",
+      "rgb_linear": [
+        0.055,
+        0.058,
+        0.064,
+        1.0
+      ],
+      "roughness": 0.8,
+      "swatch": "#34373C",
+      "mi_path": "/Game/Materials/Instances/MI_Wall_charcoal_accent.MI_Wall_charcoal_accent"
+    }
+  ],
+  "actors": {
+    "floor_wood_components": [
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.StaticMeshActor_0.StaticMeshComponent0"
+    ],
+    "walls_components": [
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.StaticMeshActor_3.StaticMeshComponent0"
+    ],
+    "window_backdrop_components": [
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.StaticMeshActor_8.StaticMeshComponent0"
+    ],
+    "sun": "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.DirectionalLight_0",
+    "sun_component": "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.DirectionalLight_0.LightComponent0",
+    "post_process": "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.PostProcessVolume_1",
+    "cine_cam": "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.CineCameraActor_1",
+    "cine_cam_component": "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.CineCameraActor_1.CameraComponent"
+  },
+  "doors": [
+    {
+      "id": "door_0",
+      "label": "Door 0",
+      "actor_path": "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.StaticMeshActor_10",
+      "hinge_ue": [
+        488.5,
+        213.5,
+        0.0
+      ],
+      "closed_yaw": -90.0,
+      "open_yaw": -162.0,
+      "is_open": false
+    },
+    {
+      "id": "door_1",
+      "label": "Door 1",
+      "actor_path": "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.StaticMeshActor_11",
+      "hinge_ue": [
+        -8.5,
+        111.5,
+        0.0
+      ],
+      "closed_yaw": 90.0,
+      "open_yaw": 162.0,
+      "is_open": true
+    },
+    {
+      "id": "door_2",
+      "label": "Door 2",
+      "actor_path": "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.StaticMeshActor_12",
+      "hinge_ue": [
+        269.0,
+        224.0,
+        0.0
+      ],
+      "closed_yaw": 0.0,
+      "open_yaw": -72.0,
+      "is_open": true
+    },
+    {
+      "id": "door_3",
+      "label": "Door 3",
+      "actor_path": "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.StaticMeshActor_13",
+      "hinge_ue": [
+        -283.0,
+        74.7,
+        0.0
+      ],
+      "closed_yaw": 0.0,
+      "open_yaw": -72.0,
+      "is_open": false
+    }
+  ],
+  "lights": {
+    "ceiling": [
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_18.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_19.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_20.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_21.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_22.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_23.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_24.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_25.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_26.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_27.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_28.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_29.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_30.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_31.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_32.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_33.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_34.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.SpotLight_35.LightComponent0"
+    ],
+    "kitchen": [
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.RectLight_2.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.RectLight_3.LightComponent0"
+    ],
+    "accent": [
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.PointLight_5.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.PointLight_6.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.PointLight_7.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.PointLight_8.LightComponent0",
+      "/Game/Maps/Apartment_a27.Apartment_a27:PersistentLevel.PointLight_9.LightComponent0"
+    ]
+  },
+  "cameras": [
+    {
+      "name": "hero_living",
+      "label": "Hero Living",
+      "location": [
+        145.0,
+        -135.0,
+        155.0
+      ],
+      "rotation": [
+        -5.0,
+        -132.0,
+        0.0
+      ],
+      "lens_mm": 18.0,
+      "dof_macro": false,
+      "focus_distance_cm": 340.0,
+      "aperture": 5.6
+    },
+    {
+      "name": "hero_kitchen",
+      "label": "Hero Kitchen",
+      "location": [
+        -89.0,
+        26.0,
+        135.0
+      ],
+      "rotation": [
+        -3.41,
+        -13.21,
+        0.0
+      ],
+      "lens_mm": 18.0,
+      "dof_macro": false,
+      "focus_distance_cm": 504.2,
+      "aperture": 5.6
+    },
+    {
+      "name": "hero_bed",
+      "label": "Hero Bed",
+      "location": [
+        -89.0,
+        146.0,
+        150.0
+      ],
+      "rotation": [
+        -10.0,
+        148.91,
+        0.0
+      ],
+      "lens_mm": 16.0,
+      "dof_macro": false,
+      "focus_distance_cm": 403.1,
+      "aperture": 5.6
+    },
+    {
+      "name": "match_sofa",
+      "label": "Match Sofa",
+      "location": [
+        151.0,
+        -194.0,
+        135.0
+      ],
+      "rotation": [
+        -12.31,
+        -143.13,
+        0.0
+      ],
+      "lens_mm": 18.0,
+      "dof_macro": false,
+      "focus_distance_cm": 281.5,
+      "aperture": 5.6
+    },
+    {
+      "name": "match_dining",
+      "label": "Match Dining",
+      "location": [
+        -129.0,
+        -189.0,
+        140.0
+      ],
+      "rotation": [
+        -11.66,
+        26.57,
+        0.0
+      ],
+      "lens_mm": 18.0,
+      "dof_macro": false,
+      "focus_distance_cm": 296.8,
+      "aperture": 5.6
+    },
+    {
+      "name": "match_bed",
+      "label": "Match Bed",
+      "location": [
+        -399.0,
+        376.0,
+        130.0
+      ],
+      "rotation": [
+        -1.66,
+        -38.53,
+        0.0
+      ],
+      "lens_mm": 17.0,
+      "dof_macro": false,
+      "focus_distance_cm": 345.3,
+      "aperture": 5.6
+    },
+    {
+      "name": "match_kitchen",
+      "label": "Match Kitchen",
+      "location": [
+        131.0,
+        76.0,
+        145.0
+      ],
+      "rotation": [
+        -3.47,
+        -40.7,
+        0.0
+      ],
+      "lens_mm": 18.0,
+      "dof_macro": false,
+      "focus_distance_cm": 330.3,
+      "aperture": 5.6
+    },
+    {
+      "name": "hero_bath_a",
+      "label": "Hero Bath A",
+      "location": [
+        416.0,
+        261.0,
+        155.0
+      ],
+      "rotation": [
+        -11.37,
+        149.22,
+        0.0
+      ],
+      "lens_mm": 15.0,
+      "dof_macro": false,
+      "focus_distance_cm": 279.0,
+      "aperture": 5.6
+    },
+    {
+      "name": "hero_bath_b",
+      "label": "Hero Bath B",
+      "location": [
+        186.0,
+        261.0,
+        155.0
+      ],
+      "rotation": [
+        -12.75,
+        31.48,
+        0.0
+      ],
+      "lens_mm": 15.0,
+      "dof_macro": false,
+      "focus_distance_cm": 294.5,
+      "aperture": 5.6
+    },
+    {
+      "name": "macro_table_detail",
+      "label": "Macro Table Detail",
+      "location": [
+        -19.0,
+        -126.0,
+        107.0
+      ],
+      "rotation": [
+        -12.88,
+        27.9,
+        0.0
+      ],
+      "lens_mm": 65.0,
+      "dof_macro": true,
+      "focus_distance_cm": 98.7,
+      "aperture": 1.8
+    }
+  ],
+  "rooms": [
+    {
+      "n": 1,
+      "name": "salon z kuchnią",
+      "m2": 38.49,
+      "outdoor": false
+    },
+    {
+      "n": 2,
+      "name": "sypialnia",
+      "m2": 15.27,
+      "outdoor": false
+    },
+    {
+      "n": 3,
+      "name": "garderoba",
+      "m2": 0.02,
+      "outdoor": false
+    },
+    {
+      "n": 4,
+      "name": "łazienka",
+      "m2": 5.93,
+      "outdoor": false
+    },
+    {
+      "n": 5,
+      "name": "taras",
+      "m2": 9.87,
+      "outdoor": true
+    }
+  ],
+  "window_view_mis": {
+    "warsaw_center_day": "/Game/Materials/Instances/MI_Window_warsaw_center_day.MI_Window_warsaw_center_day",
+    "warsaw_center_golden": "/Game/Materials/Instances/MI_Window_warsaw_center_golden.MI_Window_warsaw_center_golden",
+    "warsaw_center_night": "/Game/Materials/Instances/MI_Window_warsaw_center_night.MI_Window_warsaw_center_night",
+    "warsaw_park_day": "/Game/Materials/Instances/MI_Window_warsaw_park_day.MI_Window_warsaw_park_day",
+    "warsaw_park_golden": "/Game/Materials/Instances/MI_Window_warsaw_park_golden.MI_Window_warsaw_park_golden",
+    "warsaw_park_night": "/Game/Materials/Instances/MI_Window_warsaw_park_night.MI_Window_warsaw_park_night"
+  },
+  "default_window_view": "warsaw_center",
+  "walk_rects_ue": [
+    [
+      -83.0,
+      -461.0,
+      27.0,
+      -457.0
+    ],
+    [
+      -269.0,
+      -447.0,
+      -93.0,
+      -445.0
+    ],
+    [
+      -293.0,
+      -461.0,
+      -93.0,
+      -457.0
+    ],
+    [
+      -185.0,
+      -137.0,
+      447.0,
+      -135.0
+    ],
+    [
+      463.0,
+      -199.0,
+      465.0,
+      -197.0
+    ],
+    [
+      463.0,
+      -125.0,
+      465.0,
+      -123.0
+    ],
+    [
+      463.0,
+      35.0,
+      465.0,
+      37.0
+    ],
+    [
+      -183.0,
+      -139.0,
+      447.0,
+      -137.0
+    ],
+    [
+      11.0,
+      105.0,
+      485.0,
+      111.0
+    ],
+    [
+      491.0,
+      105.0,
+      509.0,
+      109.0
+    ],
+    [
+      11.0,
+      91.0,
+      491.0,
+      105.0
+    ],
+    [
+      11.0,
+      261.0,
+      93.0,
+      263.0
+    ],
+    [
+      11.0,
+      227.0,
+      135.0,
+      261.0
+    ],
+    [
+      31.0,
+      -471.0,
+      191.0,
+      -469.0
+    ],
+    [
+      -297.0,
+      -469.0,
+      31.0,
+      -467.0
+    ],
+    [
+      -299.0,
+      -467.0,
+      -293.0,
+      -465.0
+    ],
+    [
+      -91.0,
+      -467.0,
+      -87.0,
+      -463.0
+    ],
+    [
+      -297.0,
+      -465.0,
+      -291.0,
+      -463.0
+    ],
+    [
+      -295.0,
+      -463.0,
+      -83.0,
+      -461.0
+    ],
+    [
+      27.0,
+      -463.0,
+      31.0,
+      -461.0
+    ],
+    [
+      -293.0,
+      -437.0,
+      -93.0,
+      -433.0
+    ],
+    [
+      -83.0,
+      -451.0,
+      27.0,
+      -433.0
+    ],
+    [
+      -293.0,
+      -457.0,
+      -91.0,
+      -451.0
+    ],
+    [
+      -85.0,
+      -457.0,
+      29.0,
+      -451.0
+    ],
+    [
+      -293.0,
+      -451.0,
+      -283.0,
+      -445.0
+    ],
+    [
+      -275.0,
+      -451.0,
+      -93.0,
+      -449.0
+    ],
+    [
+      -273.0,
+      -449.0,
+      -93.0,
+      -447.0
+    ],
+    [
+      -269.0,
+      -441.0,
+      -93.0,
+      -439.0
+    ],
+    [
+      -293.0,
+      -445.0,
+      -281.0,
+      -443.0
+    ],
+    [
+      -267.0,
+      -445.0,
+      -93.0,
+      -441.0
+    ],
+    [
+      -293.0,
+      -443.0,
+      -277.0,
+      -441.0
+    ],
+    [
+      -293.0,
+      -441.0,
+      -275.0,
+      -437.0
+    ],
+    [
+      -271.0,
+      -439.0,
+      -93.0,
+      -437.0
+    ],
+    [
+      -293.0,
+      -433.0,
+      151.0,
+      -431.0
+    ],
+    [
+      -293.0,
+      -431.0,
+      173.0,
+      -263.0
+    ],
+    [
+      -293.0,
+      -263.0,
+      -291.0,
+      -261.0
+    ],
+    [
+      -289.0,
+      -263.0,
+      -283.0,
+      -261.0
+    ],
+    [
+      -263.0,
+      -263.0,
+      173.0,
+      -209.0
+    ],
+    [
+      -299.0,
+      -261.0,
+      -291.0,
+      -259.0
+    ],
+    [
+      189.0,
+      -253.0,
+      191.0,
+      -251.0
+    ],
+    [
+      -263.0,
+      -209.0,
+      -215.0,
+      -207.0
+    ],
+    [
+      -201.0,
+      -209.0,
+      173.0,
+      -207.0
+    ],
+    [
+      -263.0,
+      -207.0,
+      -223.0,
+      -205.0
+    ],
+    [
+      -195.0,
+      -207.0,
+      173.0,
+      -205.0
+    ],
+    [
+      -263.0,
+      -205.0,
+      -227.0,
+      -203.0
+    ],
+    [
+      -189.0,
+      -205.0,
+      173.0,
+      -203.0
+    ],
+    [
+      -263.0,
+      -203.0,
+      -231.0,
+      -201.0
+    ],
+    [
+      -187.0,
+      -203.0,
+      173.0,
+      -201.0
+    ],
+    [
+      -263.0,
+      -201.0,
+      -233.0,
+      -199.0
+    ],
+    [
+      -183.0,
+      -201.0,
+      173.0,
+      -199.0
+    ],
+    [
+      -263.0,
+      -199.0,
+      -235.0,
+      -197.0
+    ],
+    [
+      -181.0,
+      -199.0,
+      173.0,
+      -197.0
+    ],
+    [
+      373.0,
+      -199.0,
+      447.0,
+      -175.0
+    ],
+    [
+      463.0,
+      47.0,
+      465.0,
+      49.0
+    ],
+    [
+      -263.0,
+      -197.0,
+      -237.0,
+      -195.0
+    ],
+    [
+      -179.0,
+      -197.0,
+      173.0,
+      -195.0
+    ],
+    [
+      271.0,
+      -197.0,
+      359.0,
+      -159.0
+    ],
+    [
+      -261.0,
+      -195.0,
+      -239.0,
+      -193.0
+    ],
+    [
+      -177.0,
+      -195.0,
+      173.0,
+      -193.0
+    ],
+    [
+      -255.0,
+      -193.0,
+      -241.0,
+      -191.0
+    ],
+    [
+      -175.0,
+      -193.0,
+      173.0,
+      -189.0
+    ],
+    [
+      -173.0,
+      -189.0,
+      173.0,
+      -185.0
+    ],
+    [
+      -171.0,
+      -185.0,
+      173.0,
+      -181.0
+    ],
+    [
+      -169.0,
+      -181.0,
+      173.0,
+      -157.0
+    ],
+    [
+      271.0,
+      -159.0,
+      447.0,
+      -157.0
+    ],
+    [
+      -171.0,
+      -157.0,
+      447.0,
+      -153.0
+    ],
+    [
+      -173.0,
+      -153.0,
+      447.0,
+      -149.0
+    ],
+    [
+      -175.0,
+      -149.0,
+      447.0,
+      -145.0
+    ],
+    [
+      -177.0,
+      -145.0,
+      447.0,
+      -143.0
+    ],
+    [
+      -179.0,
+      -143.0,
+      447.0,
+      -141.0
+    ],
+    [
+      -181.0,
+      -141.0,
+      447.0,
+      -139.0
+    ],
+    [
+      -183.0,
+      73.0,
+      447.0,
+      79.0
+    ],
+    [
+      -185.0,
+      -131.0,
+      447.0,
+      73.0
+    ],
+    [
+      -187.0,
+      -135.0,
+      447.0,
+      -131.0
+    ],
+    [
+      463.0,
+      59.0,
+      509.0,
+      61.0
+    ],
+    [
+      -281.0,
+      79.0,
+      491.0,
+      81.0
+    ],
+    [
+      -283.0,
+      81.0,
+      491.0,
+      91.0
+    ],
+    [
+      11.0,
+      215.0,
+      491.0,
+      223.0
+    ],
+    [
+      11.0,
+      201.0,
+      485.0,
+      215.0
+    ],
+    [
+      491.0,
+      211.0,
+      509.0,
+      215.0
+    ],
+    [
+      491.0,
+      109.0,
+      497.0,
+      211.0
+    ],
+    [
+      -5.0,
+      111.0,
+      485.0,
+      201.0
+    ],
+    [
+      11.0,
+      223.0,
+      269.0,
+      227.0
+    ],
+    [
+      357.0,
+      223.0,
+      491.0,
+      227.0
+    ],
+    [
+      11.0,
+      267.0,
+      135.0,
+      419.0
+    ],
+    [
+      357.0,
+      227.0,
+      359.0,
+      229.0
+    ],
+    [
+      457.0,
+      227.0,
+      493.0,
+      241.0
+    ],
+    [
+      11.0,
+      265.0,
+      93.0,
+      267.0
+    ],
+    [
+      11.0,
+      263.0,
+      91.0,
+      265.0
+    ],
+    [
+      -503.0,
+      107.0,
+      -5.0,
+      111.0
+    ],
+    [
+      -503.0,
+      201.0,
+      -5.0,
+      219.0
+    ],
+    [
+      -499.0,
+      105.0,
+      -493.0,
+      107.0
+    ],
+    [
+      -503.0,
+      105.0,
+      -501.0,
+      107.0
+    ],
+    [
+      -499.0,
+      337.0,
+      -493.0,
+      339.0
+    ],
+    [
+      -503.0,
+      223.0,
+      -5.0,
+      337.0
+    ],
+    [
+      -503.0,
+      111.0,
+      -11.0,
+      201.0
+    ],
+    [
+      -505.0,
+      219.0,
+      -5.0,
+      223.0
+    ],
+    [
+      -473.0,
+      337.0,
+      -5.0,
+      419.0
+    ],
+    [
+      93.0,
+      261.0,
+      135.0,
+      263.0
+    ],
+    [
+      93.0,
+      265.0,
+      135.0,
+      267.0
+    ],
+    [
+      91.0,
+      263.0,
+      135.0,
+      265.0
+    ],
+    [
+      463.0,
+      385.0,
+      465.0,
+      387.0
+    ],
+    [
+      463.0,
+      395.0,
+      465.0,
+      397.0
+    ],
+    [
+      269.0,
+      227.0,
+      357.0,
+      229.0
+    ],
+    [
+      269.0,
+      229.0,
+      359.0,
+      243.0
+    ],
+    [
+      151.0,
+      243.0,
+      447.0,
+      419.0
+    ],
+    [
+      463.0,
+      469.0,
+      465.0,
+      471.0
+    ],
+    [
+      279.0,
+      419.0,
+      447.0,
+      451.0
+    ],
+    [
+      277.0,
+      469.0,
+      449.0,
+      471.0
+    ]
+  ],
+  "height_cm": 290.0,
+  "spawn_ue": {
+    "location": [
+      145.0,
+      -135.0,
+      165.0
+    ],
+    "rotation": [
+      -5.0,
+      -132.0,
+      0.0
+    ]
+  }
+}
