@@ -1,0 +1,57 @@
+# Dependencies and build output
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+
+# Private release notes (consents, names). Never publish.
+RELEASE_CHECKLIST.md
+
+# Third-party or confidential source material. Floor plan sheets from developers and
+# architects are copyrighted and often branded: keep them out of the repository.
+data/confidential/
+data/private/
+data/apartments/*/floorplan.*
+data/apartments/*/plan_sheet.*
+data/apartments/*/plan_check.png
+data/apartments/*/debug_outside.png
+data/apartments/*/higgsfield_inputs/
+data/apartments/*/public/textures/photo*/
+*.dwg
+*.dxf
+
+# Uploads and per-run outputs
+data/uploads/
+data/apartments/*/export_for_ue5.py
+data/apartments/*/scripts/
+data/apartments/*/ue_meta/status.json
+data/apartments/*/ue_meta/stream_status/
+pc_out/
+.shots/
+
+# Generated 3D models and caches (licensed per model; re-download or regenerate them)
+*.glb
+*.gltf
+*.blend
+*.blend1
+*.fbx
+data/apartments/*/higgsfield_assets/glb/
+data/apartments/*/higgsfield_assets/studio/
+data/apartments/*/props/glb/
+data/apartments/*/props/_rejected/
+data/apartments/*/props/_test/
+
+# Unreal Engine
+ue5/Intermediate/
+ue5/Saved/
+ue5/DerivedDataCache/
+ue5/Binaries/
+ue5/Content/

@@ -1,0 +1,8 @@
+ArchViz UE5
+Copyright 2026 The ArchViz UE5 Authors (see AUTHORS.md)
+
+This product includes a window-view generator (landmark selection, day and
+night prompts, local generation with mflux) contributed by Zuzanna
+(github.com/zmichalczyk207), together with two of its sample panoramas.
+
+Third-party software, assets and services are listed in THIRD_PARTY.md.

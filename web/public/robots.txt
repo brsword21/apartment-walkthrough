@@ -1,0 +1,5 @@
+# Buyer walks (/?apt=<id>) may be indexed. The developer panel and the API must not.
+User-agent: *
+Disallow: /panel
+Disallow: /api/
+Disallow: /apt-files/

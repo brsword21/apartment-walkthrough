@@ -1,0 +1,16 @@
+title: "ArchViz UE5: floor plan to Unreal Engine walkthrough"
+description: "Open-source pipeline that turns an apartment floor plan into a furnished, photoreal Unreal Engine 5 interior buyers walk through in the browser with Pixel Streaming."
+url: "https://brsword21.github.io"
+baseurl: "/floorplan-to-unreal"
+lang: en
+theme: jekyll-theme-cayman
+image: /screenshots/social-preview.png
+github:
+  repository_url: https://github.com/brsword21/floorplan-to-unreal
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false

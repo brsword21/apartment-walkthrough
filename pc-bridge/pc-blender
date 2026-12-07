@@ -1,0 +1,370 @@
+#!/usr/bin/env python3
+"""
+CLI client for delegating Blender renders & scripts to a GPU machine (LAN, VPN such as Tailscale, or cloud).
+Zero external dependencies (Python 3 stdlib only).
+"""
+
+from __future__ import annotations
+
+import argparse
+import http.client
+import json
+import os
+import sys
+import tempfile
+import time
+import urllib.parse
+import zipfile
+from pathlib import Path
+
+# Worker address: PC_WORKER_HOST, else PC_HOST (the GPU machine's LAN, VPN or cloud address), else localhost
+DEFAULT_HOST = os.environ.get("PC_WORKER_HOST") or os.environ.get("PC_HOST") or "localhost"
+DEFAULT_PORT = int(os.environ.get("PC_WORKER_PORT", "8765"))
+DEFAULT_TOKEN = os.environ.get("PC_WORKER_TOKEN")
+
+IGNORE_DIRS = {".git", "node_modules", "__pycache__", ".venv", "venv", "pc_out", ".mypy_cache"}
+IGNORE_FILES = {".DS_Store"}
+
+
+def _headers(extra: dict | None = None) -> dict:
+    h = {}
+    if DEFAULT_TOKEN:
+        h["X-Worker-Token"] = DEFAULT_TOKEN
+    if extra:
+        h.update(extra)
+    return h
+
+
+def api_json(host: str, port: int, method: str, path: str, timeout: int = 15) -> tuple[int, dict]:
+    conn = http.client.HTTPConnection(host, port, timeout=timeout)
+    try:
+        conn.request(method, path, headers=_headers())
+        resp = conn.getresponse()
+        raw = resp.read().decode("utf-8", errors="replace")
+        try:
+            data = json.loads(raw)
+        except Exception:
+            data = {"raw": raw}
+        return resp.status, data
+    finally:
+        conn.close()
+
+
+def upload_file(host: str, port: int, path: str, file_path: Path) -> tuple[int, dict]:
+    size = file_path.stat().st_size
+    conn = http.client.HTTPConnection(host, port, timeout=600)
+    try:
+        conn.putrequest("POST", path)
+        for k, v in _headers(
+            {
+                "Content-Type": "application/octet-stream",
+                "Content-Length": str(size),
+            }
+        ).items():
+            conn.putheader(k, v)
+        conn.endheaders()
+
+        sent = 0
+        with open(file_path, "rb") as f:
+            while True:
+                chunk = f.read(1024 * 1024)
+                if not chunk:
+                    break
+                conn.send(chunk)
+                sent += len(chunk)
+                if size > 5 * 1024 * 1024:
+                    pct = int(sent * 100 / size)
+                    sys.stderr.write(f"\r[upload] {sent / (1024*1024):.1f} / {size / (1024*1024):.1f} MB ({pct}%)")
+                    sys.stderr.flush()
+        if size > 5 * 1024 * 1024:
+            sys.stderr.write("\n")
+
+        resp = conn.getresponse()
+        raw = resp.read().decode("utf-8", errors="replace")
+        try:
+            data = json.loads(raw)
+        except Exception:
+            data = {"raw": raw}
+        return resp.status, data
+    finally:
+        conn.close()
+
+
+def download_result(host: str, port: int, job_id: str, out_dir: Path) -> list[Path]:
+    conn = http.client.HTTPConnection(host, port, timeout=600)
+    try:
+        conn.request("GET", f"/jobs/{job_id}/download", headers=_headers())
+        resp = conn.getresponse()
+        if resp.status != 200:
+            err = resp.read().decode("utf-8", errors="replace")
+            print(f"[pc-blender] No output downloaded (HTTP {resp.status}): {err}", file=sys.stderr)
+            return []
+
+        out_dir.mkdir(parents=True, exist_ok=True)
+        is_zip = resp.getheader("X-Is-Zip", "0") == "1"
+        fname = resp.getheader("X-Filename") or f"{job_id}_out"
+
+        if not is_zip:
+            target = out_dir / Path(fname).name
+            with open(target, "wb") as f:
+                while True:
+                    chunk = resp.read(1024 * 1024)
+                    if not chunk:
+                        break
+                    f.write(chunk)
+            return [target]
+
+        with tempfile.NamedTemporaryFile(suffix=".zip", delete=False) as tf:
+            tmp_zip = Path(tf.name)
+            while True:
+                chunk = resp.read(1024 * 1024)
+                if not chunk:
+                    break
+                tf.write(chunk)
+        try:
+            extracted: list[Path] = []
+            with zipfile.ZipFile(tmp_zip, "r") as zf:
+                for member in zf.infolist():
+                    if member.is_dir():
+                        continue
+                    zf.extract(member, out_dir)
+                    extracted.append(out_dir / member.filename)
+            return extracted
+        finally:
+            tmp_zip.unlink(missing_ok=True)
+    finally:
+        conn.close()
+
+
+def pack_dir_to_zip(src_dir: Path) -> Path:
+    tf = tempfile.NamedTemporaryFile(suffix=".zip", delete=False)
+    tmp_zip = Path(tf.name)
+    tf.close()
+    with zipfile.ZipFile(tmp_zip, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+        for root, dirs, files in os.walk(src_dir):
+            dirs[:] = [d for d in dirs if d not in IGNORE_DIRS]
+            for fn in files:
+                if fn in IGNORE_FILES:
+                    continue
+                fp = Path(root) / fn
+                zf.write(fp, fp.relative_to(src_dir))
+    return tmp_zip
+
+
+def pack_files_to_zip(files: list[Path]) -> Path:
+    tf = tempfile.NamedTemporaryFile(suffix=".zip", delete=False)
+    tmp_zip = Path(tf.name)
+    tf.close()
+    with zipfile.ZipFile(tmp_zip, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+        for fp in files:
+            zf.write(fp, fp.name)
+    return tmp_zip
+
+
+def stream_job_until_done(host: str, port: int, job_id: str) -> dict:
+    offset = 0
+    try:
+        while True:
+            code, data = api_json(host, port, "GET", f"/jobs/{job_id}/status?offset={offset}")
+            if code != 200:
+                print(f"[pc-blender] Status error {code}: {data}", file=sys.stderr)
+                sys.exit(1)
+            logs = data.get("logs", "")
+            if logs:
+                sys.stdout.write(logs)
+                sys.stdout.flush()
+            offset = data.get("next_offset", offset)
+            status = data.get("status")
+            if status in ("done", "error", "cancelled"):
+                return data
+            time.sleep(0.35)
+    except KeyboardInterrupt:
+        print("\n[pc-blender] Ctrl+C -> cancelling job on PC...", file=sys.stderr)
+        try:
+            api_json(host, port, "POST", f"/jobs/{job_id}/cancel", timeout=5)
+        except Exception:
+            pass
+        sys.exit(130)
+
+
+def cmd_status(args) -> None:
+    try:
+        code, data = api_json(args.host, args.port, "GET", "/health", timeout=5)
+    except Exception as exc:
+        print(f"[pc-blender] Cannot reach PC at http://{args.host}:{args.port} ({exc})", file=sys.stderr)
+        sys.exit(1)
+    if code != 200:
+        print(f"[pc-blender] Worker returned HTTP {code}: {data}", file=sys.stderr)
+        sys.exit(1)
+    print(f"Status  : ONLINE (http://{args.host}:{args.port})")
+    print(f"Blender : {data.get('blender')}")
+    print(f"GPU     : {data.get('gpu')}")
+    print(f"Active  : {data.get('active_jobs')} job(s)")
+
+
+def cmd_render(args) -> None:
+    target = Path(args.target).resolve()
+    if not target.exists():
+        print(f"[pc-blender] Not found: {target}", file=sys.stderr)
+        sys.exit(1)
+
+    tmp_zip = None
+    try:
+        if target.is_dir():
+            print(f"[pc-blender] Packing folder {target.name} ...")
+            tmp_zip = pack_dir_to_zip(target)
+            upload_path = tmp_zip
+            upload_name = f"{target.name}.zip"
+        else:
+            upload_path = target
+            upload_name = target.name
+
+        qs: dict[str, str] = {
+            "filename": upload_name,
+            "device": args.device,
+        }
+        if args.blend:
+            qs["blend"] = args.blend
+        if args.samples is not None:
+            qs["samples"] = str(args.samples)
+        if args.format:
+            qs["format"] = args.format
+        if args.anim or args.start is not None or args.end is not None:
+            qs["anim"] = "1"
+            if args.start is not None:
+                qs["start"] = str(args.start)
+            if args.end is not None:
+                qs["end"] = str(args.end)
+        else:
+            qs["frame"] = str(args.frame)
+
+        url = "/jobs/render?" + urllib.parse.urlencode(qs)
+        print(f"[pc-blender] Uploading {upload_name} to {args.host}:{args.port} ...")
+        code, data = upload_file(args.host, args.port, url, upload_path)
+        if code != 202:
+            print(f"[pc-blender] Submit failed (HTTP {code}): {data}", file=sys.stderr)
+            sys.exit(1)
+
+        job_id = data["job_id"]
+        print(f"[pc-blender] Job {job_id} submitted -> streaming logs:")
+        final = stream_job_until_done(args.host, args.port, job_id)
+        if final["status"] != "done":
+            print(f"[pc-blender] Job finished with status={final['status']} rc={final.get('returncode')}", file=sys.stderr)
+            sys.exit(1)
+
+        out_dir = Path(args.out).resolve()
+        saved = download_result(args.host, args.port, job_id, out_dir)
+        print(f"\n[pc-blender] Done! Saved {len(saved)} file(s) to {out_dir}:")
+        for p in saved[:10]:
+            print(f"  - {p}")
+        if len(saved) > 10:
+            print(f"  ... and {len(saved) - 10} more")
+    finally:
+        if tmp_zip:
+            tmp_zip.unlink(missing_ok=True)
+
+
+def cmd_run(args) -> None:
+    target = Path(args.target).resolve()
+    if not target.exists():
+        print(f"[pc-blender] Not found: {target}", file=sys.stderr)
+        sys.exit(1)
+
+    tmp_zip = None
+    try:
+        qs: dict[str, str] = {"device": args.device}
+        if target.is_dir():
+            print(f"[pc-blender] Packing folder {target.name} ...")
+            tmp_zip = pack_dir_to_zip(target)
+            upload_path = tmp_zip
+            upload_name = f"{target.name}.zip"
+            if args.script:
+                qs["script"] = args.script
+            if args.blend:
+                qs["blend"] = args.blend
+        elif args.blend:
+            blend_p = Path(args.blend).resolve()
+            if not blend_p.exists():
+                print(f"[pc-blender] Blend file not found: {blend_p}", file=sys.stderr)
+                sys.exit(1)
+            tmp_zip = pack_files_to_zip([target, blend_p])
+            upload_path = tmp_zip
+            upload_name = "bundle.zip"
+            qs["script"] = target.name
+            qs["blend"] = blend_p.name
+        else:
+            upload_path = target
+            upload_name = target.name
+            qs["script"] = target.name
+
+        qs["filename"] = upload_name
+        if args.extra:
+            extra = args.extra[1:] if args.extra[0] == "--" else args.extra
+            if extra:
+                qs["extra"] = json.dumps(extra)
+
+        url = "/jobs/script?" + urllib.parse.urlencode(qs)
+        print(f"[pc-blender] Uploading {upload_name} to {args.host}:{args.port} ...")
+        code, data = upload_file(args.host, args.port, url, upload_path)
+        if code != 202:
+            print(f"[pc-blender] Submit failed (HTTP {code}): {data}", file=sys.stderr)
+            sys.exit(1)
+
+        job_id = data["job_id"]
+        print(f"[pc-blender] Job {job_id} submitted -> streaming logs:")
+        final = stream_job_until_done(args.host, args.port, job_id)
+        if final["status"] != "done":
+            print(f"[pc-blender] Job finished with status={final['status']} rc={final.get('returncode')}", file=sys.stderr)
+            sys.exit(1)
+
+        if final.get("files"):
+            out_dir = Path(args.out).resolve()
+            saved = download_result(args.host, args.port, job_id, out_dir)
+            print(f"\n[pc-blender] Done! Saved {len(saved)} file(s) to {out_dir}:")
+            for p in saved[:10]:
+                print(f"  - {p}")
+        else:
+            print("\n[pc-blender] Done! (Script produced no files in PC_OUT_DIR)")
+    finally:
+        if tmp_zip:
+            tmp_zip.unlink(missing_ok=True)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Delegate Blender jobs to the GPU machine")
+    parser.add_argument("--host", default=DEFAULT_HOST, help=f"Worker IP (default: {DEFAULT_HOST})")
+    parser.add_argument("--port", type=int, default=DEFAULT_PORT, help=f"Worker port (default: {DEFAULT_PORT})")
+
+    sub = parser.add_subparsers(dest="cmd", required=True)
+
+    p_st = sub.add_parser("status", help="Check PC worker & GPU status")
+    p_st.set_defaults(func=cmd_status)
+
+    p_ren = sub.add_parser("render", help="Render a .blend file or project folder on PC")
+    p_ren.add_argument("target", help="Path to .blend file or project directory")
+    p_ren.add_argument("-f", "--frame", default="1", help="Single frame to render (default: 1)")
+    p_ren.add_argument("-a", "--anim", action="store_true", help="Render animation")
+    p_ren.add_argument("-s", "--start", type=int, default=None, help="Start frame (implies --anim)")
+    p_ren.add_argument("-e", "--end", type=int, default=None, help="End frame (implies --anim)")
+    p_ren.add_argument("--samples", type=int, default=None, help="Override Cycles samples")
+    p_ren.add_argument("--format", default=None, help="Output format (PNG, JPEG, FFMPEG, OPEN_EXR...)")
+    p_ren.add_argument("--device", default="OPTIX", help="OPTIX, CUDA, CPU, or SCENE (default: OPTIX)")
+    p_ren.add_argument("--blend", default=None, help="Relative .blend path when uploading a folder")
+    p_ren.add_argument("-o", "--out", default="./pc_out", help="Output directory on Mac (default: ./pc_out)")
+    p_ren.set_defaults(func=cmd_render)
+
+    p_run = sub.add_parser("run", help="Run a Python script in Blender on PC (save outputs to $PC_OUT_DIR)")
+    p_run.add_argument("target", help="Path to .py script or project directory")
+    p_run.add_argument("--blend", default=None, help="Optional .blend file to open before running script")
+    p_run.add_argument("--script", default=None, help="Relative .py path when uploading a folder")
+    p_run.add_argument("--device", default="OPTIX", help="OPTIX, CUDA, CPU, or SCENE (default: OPTIX)")
+    p_run.add_argument("-o", "--out", default="./pc_out", help="Output directory on Mac (default: ./pc_out)")
+    p_run.add_argument("extra", nargs=argparse.REMAINDER, help="Extra args after -- passed to script")
+    p_run.set_defaults(func=cmd_run)
+
+    args = parser.parse_args()
+    args.func(args)
+
+
+if __name__ == "__main__":
+    main()

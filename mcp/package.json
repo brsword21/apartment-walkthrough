@@ -1,0 +1,22 @@
+{
+  "name": "archviz-mcp",
+  "version": "0.1.0",
+  "description": "MCP server: drive the ArchViz apartment engine (intake, pipeline, QA, live walk) from Claude Desktop / Claude Code",
+  "type": "module",
+  "main": "server.mjs",
+  "bin": {
+    "archviz-mcp": "server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "smoke": "node smoke.mjs"
+  },
+  "private": true,
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
