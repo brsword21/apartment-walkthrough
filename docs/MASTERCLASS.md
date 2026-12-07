@@ -1,6 +1,6 @@
 # Masterclass: from a floor plan to a published walkthrough
 
-This tutorial takes you from an empty machine to a furnished apartment that buyers walk through in a browser. It assumes you can use a terminal and install software, nothing more. Click-by-click installation steps live in [SETUP.md](https://github.com/brsword21/floorplan-to-unreal/blob/main/SETUP.md) (and in the panel at `/panel/setup`); this document explains what happens, why, and what to do when it goes wrong.
+This tutorial takes you from an empty machine to a furnished apartment that buyers walk through in a browser. It assumes you can use a terminal and install software, nothing more. Click-by-click installation steps live in [SETUP.md](https://github.com/brsword21/apartment-walkthrough/blob/main/SETUP.md) (and in the panel at `/panel/setup`); this document explains what happens, why, and what to do when it goes wrong.
 
 ## Contents
 
@@ -85,11 +85,11 @@ All figures are estimates; check current prices before you commit.
 | Window panoramas with mflux | free, after a download of several GB of model weights | runs on your Mac |
 | Cloud GPU (AWS g5.2xlarge, on demand) | roughly $1 to $2 per hour while running, plus disk when stopped | estimate; the console shows the exact hourly price for your region |
 | Unreal Engine | free to download; commercial non-game use can require a paid seat above Epic's revenue threshold | read the current Unreal Engine EULA and licensing page |
-| Sketchfab and Poly Haven props | free (CC BY needs attribution, CC0 does not) | see [THIRD_PARTY.md](https://github.com/brsword21/floorplan-to-unreal/blob/main/THIRD_PARTY.md) |
+| Sketchfab and Poly Haven props | free (CC BY needs attribution, CC0 does not) | see [THIRD_PARTY.md](https://github.com/brsword21/apartment-walkthrough/blob/main/THIRD_PARTY.md) |
 
 ## 3. Install
 
-Follow [SETUP.md](https://github.com/brsword21/floorplan-to-unreal/blob/main/SETUP.md) for the click paths: GPU quota and instance on AWS, Unreal and Blender install locations, the signalling server, Windows firewall rules. The essentials:
+Follow [SETUP.md](https://github.com/brsword21/apartment-walkthrough/blob/main/SETUP.md) for the click paths: GPU quota and instance on AWS, Unreal and Blender install locations, the signalling server, Windows firewall rules. The essentials:
 
 **On the GPU machine**
 
@@ -104,7 +104,7 @@ Follow [SETUP.md](https://github.com/brsword21/floorplan-to-unreal/blob/main/SET
 **On the panel server**
 
 ```bash
-git clone https://github.com/brsword21/floorplan-to-unreal.git archviz-ue5
+git clone https://github.com/brsword21/apartment-walkthrough.git archviz-ue5
 cd archviz-ue5
 python3 -m pip install pymupdf numpy pillow scipy ezdxf
 cd web && pnpm install
@@ -135,7 +135,7 @@ Each variable below was checked against the code that reads it.
 | `APT_ID` | `proxy.mjs` | `a27` | Apartment shown when the API starts. |
 | `WINDOW_VIEW_BACKEND` | `proxy.mjs`, `run_workflow.py`, `window_view.py` | `mflux` (`fal` in the API when `FAL_KEY` is set) | Generator for window panoramas. |
 | `FAL_KEY` | `window_view.py`, `proxy.mjs` | none | fal.ai key. `FAL_KEY_FILE` can point to a chmod 600 file instead. |
-| `NOMINATIM_USER_AGENT` | `window_view.py` | `archviz-ue5-pipeline/1.0 (+repo URL)` | User-Agent sent to OpenStreetMap Nominatim when geocoding. Put your own name and contact here. |
+| `NOMINATIM_USER_AGENT` | `window_view.py` | `apartment-walkthrough/1.0 (+repo URL)` | User-Agent sent to OpenStreetMap Nominatim when geocoding. Put your own name and contact here. |
 | `MFLUX_BIN` | `window_view.py`, `proxy.mjs` | `mflux-generate-z-image-turbo` | mflux executable. |
 | `MFLUX_MODEL` | `window_view.py` | `filipstrand/Z-Image-Turbo-mflux-4bit` | Model for local generation (check its licence, see THIRD_PARTY.md). |
 | `ARCHVIZ_API` | `mcp/server.mjs` | `http://localhost:4000` | API the MCP server talks to. |
@@ -253,6 +253,8 @@ Previous images are kept as `*_old.jpg`. Then rebuild so Unreal picks up the new
 <iframe src="https://<your-server>/?apt=<id>" title="Walkthrough: <title>" allow="fullscreen; autoplay" style="width:100%;aspect-ratio:16/9;border:0"></iframe>
 ```
 
+**Or share the link itself.** `https://<your-server>/?apt=<id>` opens the buyer view full screen. Most property portals and social networks do not accept iframes, so this is the way to put the walk into a listing description or a post.
+
 Opening `/?apt=<id>` also switches the stream to that apartment if it is not live yet. If the scene contains CC BY Sketchfab props, the panel's **Models and licences** card lists the credits; show them on the apartment page.
 
 ## 5. The buyer experience
@@ -277,7 +279,7 @@ The buyer view has three modes at the top and three panels at the bottom.
 
 ## 6. Driving it from Claude via MCP
 
-The MCP server in `mcp/` wraps the same API, so Claude Desktop or Claude Code can add apartments, follow the pipeline, read QA and publish. Full details are in [mcp/README.md](https://github.com/brsword21/floorplan-to-unreal/blob/main/mcp/README.md).
+The MCP server in `mcp/` wraps the same API, so Claude Desktop or Claude Code can add apartments, follow the pipeline, read QA and publish. Full details are in [mcp/README.md](https://github.com/brsword21/apartment-walkthrough/blob/main/mcp/README.md).
 
 ```bash
 cd mcp && npm install

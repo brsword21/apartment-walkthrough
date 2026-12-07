@@ -1,6 +1,6 @@
 # Authors
 
-ArchViz UE5 is written and maintained by:
+Apartment Walkthrough is written and maintained by:
 
 - **Mikołaj** ([@brsword21](https://github.com/brsword21)): pipeline, Unreal Engine build, web app, developer panel, MCP server.
 

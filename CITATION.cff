@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "ArchViz UE5: floor plan to Unreal Engine walkthrough"
-abstract: "Open-source pipeline that turns an apartment floor plan into a furnished, photoreal Unreal Engine 5.8 interior streamed to the browser with Pixel Streaming, with automatic window views, scene QA and an MCP server."
+title: "Apartment Walkthrough: a live 3D walk for every listing"
+abstract: "Open-source tool that turns a floor plan and a few photos into a live, photoreal 3D walk of the apartment, streamed from Unreal Engine 5 with Pixel Streaming, to embed on a listing page or share as a link. Includes a scene engine, automatic window views, scene QA and an MCP server."
 type: software
 license: Apache-2.0
-repository-code: "https://github.com/brsword21/floorplan-to-unreal"
-url: "https://brsword21.github.io/floorplan-to-unreal/"
+repository-code: "https://github.com/brsword21/apartment-walkthrough"
+url: "https://brsword21.github.io/apartment-walkthrough/"
 authors:
   - alias: brsword21
     given-names: "Mikołaj"

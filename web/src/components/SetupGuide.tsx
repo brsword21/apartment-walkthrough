@@ -12,7 +12,7 @@ type Part =
 interface Step { id: string; title: string; time: string; who: string; parts: Part[] }
 
 // Fill in: the public URL of your fork or of the upstream repository.
-const REPO_URL = "https://github.com/brsword21/floorplan-to-unreal";
+const REPO_URL = "https://github.com/brsword21/apartment-walkthrough";
 const REPO_LABEL = REPO_URL.replace(/^https?:\/\//, "");
 
 const STEPS: Step[] = [

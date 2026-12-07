@@ -89,7 +89,7 @@ One machine runs one walk at a time. More parallel walks need more instances.
 ## 4. Panel server (once)
 
 ```bash
-git clone https://github.com/brsword21/floorplan-to-unreal.git archviz-ue5
+git clone https://github.com/brsword21/apartment-walkthrough.git archviz-ue5
 cd archviz-ue5
 python3 -m pip install pymupdf numpy pillow scipy ezdxf
 cp pc-bridge/pc-blender /usr/local/bin/pc-blender     # job client for the GPU machine

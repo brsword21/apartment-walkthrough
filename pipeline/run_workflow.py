@@ -1,4 +1,4 @@
-"""ArchViz UE5 — Workflow-as-a-Product 6-Stage End-to-End Orchestrator.
+"""Apartment Walkthrough — Workflow-as-a-Product 6-Stage End-to-End Orchestrator.
 
 Reproducibly converts ANY architectural floorplan (PDF or DXF) + mood + Warsaw GPS window orientation
 into a live, interactive Unreal Engine 5.8 Lumen HWRT residence streamed over Pixel Streaming 2:
@@ -371,7 +371,7 @@ def run_workflow(args: argparse.Namespace) -> int:
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="ArchViz UE5 Workflow-as-a-Product 6-Stage Orchestrator")
+    ap = argparse.ArgumentParser(description="Apartment Walkthrough workflow-as-a-Product 6-Stage Orchestrator")
     ap.add_argument("--apt", required=True, help="Apartment ID slug (e.g. a27, a210, a213)")
     ap.add_argument("--input", type=Path, help="Optional PDF or DXF floorplan path")
     ap.add_argument("--mood", default="kora_soft_loft", choices=["kora_soft_loft", "warm_walnut_boucle", "japandi_calm", "dark_editorial", "milanese"])

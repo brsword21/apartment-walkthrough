@@ -1,17 +1,47 @@
-# ArchViz UE5: floor plan to Unreal Engine walkthrough
+# Apartment Walkthrough
 
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 ![Unreal Engine 5.8](https://img.shields.io/badge/Unreal%20Engine-5.8-black?logo=unrealengine)
 ![Pixel Streaming 2](https://img.shields.io/badge/Pixel%20Streaming-2-0a7)
 ![MCP server](https://img.shields.io/badge/MCP-server-8a5cf6)
 
-Open-source architectural visualization pipeline for real estate. Turn an apartment floor plan (PDF or DXF) into a furnished, photoreal Unreal Engine 5.8 interior that buyers can walk through in the browser with Pixel Streaming, with no install and no game controls to learn.
+Put a live, photoreal walk through your apartment on its listing. Upload the floor plan and a few photos, and buyers get a 3D walkthrough they open straight from the listing page or a link, in any browser, with nothing to install.
 
-You give it a floor plan (a PDF sales sheet, or a DXF drawing from the command line), an address, a floor number, the direction the main windows face and an interior style. The pipeline reads the walls and rooms, places furniture, generates the view from the windows for that address, builds the scene in Blender and Unreal Engine, runs an automatic quality check and streams the result over Pixel Streaming 2. One apartment takes about 12 minutes on a single RTX GPU.
+![A buyer walking through a sample apartment](docs/screenshots/walk.png)
 
 **New here? Start with the [Masterclass](docs/MASTERCLASS.md)**: a step-by-step tutorial from installation to a published walkthrough.
 
-![Walking through a sample apartment](docs/screenshots/walk.png)
+## What you get
+
+Every apartment ends up as a live stream of a furnished interior that the buyer controls: mouse to look around, W A S D or the on-screen keys to move, walls and furniture in the way like in a real flat. You publish it in one of two ways:
+
+- **Embed it on the apartment page** with one line of HTML:
+  ```html
+  <iframe src="https://<your-server>/?apt=<id>" allow="fullscreen; autoplay" style="width:100%;aspect-ratio:16/9;border:0"></iframe>
+  ```
+- **Share a link.** `https://<your-server>/?apt=<id>` opens the walk full screen. Paste it into a listing on a property portal, a social media post or a message to a buyer.
+
+Under the hood the apartment is rendered in Unreal Engine 5 on a GPU machine and sent to the browser as video, which is why it looks like a render and still runs on a phone or an old laptop.
+
+## Who it is for
+
+- **Developers** selling off plan: a walk for every unit on the sales page and in the sales office, made from the sales sheets you already have, before anything is built.
+- **People selling or renting their own flat**: a link in the portal listing or the social media post that lets buyers walk through the apartment, furnished in a style that sells it, instead of scrolling through photos.
+
+You run it yourself on one PC with an NVIDIA RTX card or on a rented cloud GPU ([SETUP.md](SETUP.md) covers both).
+
+## How it works
+
+![From a new apartment to a live walk on your listing](docs/screenshots/how-it-works.png)
+
+1. **Start** with "New apartment" in the developer panel, or ask Claude to do it through the MCP server.
+2. **Inputs**: the floor plan (PDF sales sheet, DXF or DWG), photos or renders of the interior, the address and the floor.
+3. **3D models**: furniture from the photos is turned into 3D models with Tripo (image to 3D), and props come from Sketchfab and Poly Haven.
+4. **The scene engine**, the core of the project: it reads walls, rooms, doors and windows from the plan, lays out every room in the chosen style and generates the real view from the windows for that address and floor.
+5. **Blender** builds walls, finishes, furniture and the walkable area on the GPU machine.
+6. **Review**: an automatic scene check finds overlapping furniture, objects inside walls and flickering surfaces, with a position on the plan and a fix hint. Claude reads the report through MCP.
+7. **Unreal Engine 5** lights the scene with Lumen and streams it with Pixel Streaming.
+8. **Result**: the live walk, embedded on the listing or opened from a link.
 
 | Developer panel | Automatic scene review | Window view for the address |
 |---|---|---|
@@ -26,43 +56,12 @@ You give it a floor plan (a PDF sales sheet, or a DXF drawing from the command l
 - **GPU worker** (`pc-bridge/`): a tiny HTTP job runner for the Windows GPU machine and a client CLI to send it Blender and Unreal jobs.
 - **Sample data** (`data/apartments/`): three sample apartments (`a27`, `a210`, `loft`) with parsed geometry, furniture layouts, window panoramas and build metadata.
 
-## Architecture
-
-```mermaid
-flowchart LR
-  subgraph Client
-    P["Developer panel /panel"]
-    C["Claude (MCP server)"]
-    B["Buyer view /?apt=id"]
-  end
-  subgraph Server["Panel server (Mac or Linux)"]
-    API["Node API :4000<br/>web/server/proxy.mjs"]
-    WF["pipeline/run_workflow.py"]
-  end
-  subgraph GPU["GPU machine (Windows, NVIDIA RTX)"]
-    W["pc_worker.py :8765"]
-    BL["Blender 5.3"]
-    UE["Unreal Engine 5.8"]
-    PS["Pixel Streaming 2<br/>signalling :8080/:8888"]
-  end
-  P --> API
-  C --> API
-  API --> WF
-  WF -- jobs --> W
-  W --> BL
-  W --> UE
-  UE --> PS
-  PS -- WebRTC video --> B
-  B -- camera control --> API
-  API -- Remote Control :30010/:30020 --> UE
-```
-
 ## Quick start
 
 You need a Windows machine with an NVIDIA RTX GPU (Unreal Engine 5.8, Blender 5.3, the worker from `pc-bridge/`) and a panel server with Node 22, pnpm and Python 3.10+. They can be the same machine. [SETUP.md](SETUP.md) walks through every step, including a cloud GPU on AWS.
 
 ```bash
-git clone https://github.com/brsword21/floorplan-to-unreal.git archviz-ue5
+git clone https://github.com/brsword21/apartment-walkthrough.git archviz-ue5
 cd archviz-ue5
 python3 -m pip install pymupdf numpy pillow scipy ezdxf
 cd web && pnpm install && cd ..
@@ -87,7 +86,7 @@ python3 pipeline/run_workflow.py \
 
 `--dry-run` runs only the local stages (parse, staging, window view) without the GPU machine.
 
-## How the pipeline works
+## Pipeline stages in detail
 
 Each apartment goes through eight stages. Progress is written to `data/apartments/<id>/workflow_run.json` and streamed to the panel.
 
@@ -126,6 +125,8 @@ The sample apartments ship without their source floor plan sheets (those belong 
 - Ceiling height is not read from the plan; the default is 2.93 m unless the sheet states it.
 - The landmark catalogue for window views covers Warsaw.
 - The GPU worker and the Unreal scripts assume Windows.
+- Photos uploaded with an apartment are stored with it; turning their furniture into 3D models (Tripo through Higgsfield) currently needs the photo crops listed in `higgsfield_spec.json`.
+- The panel and MCP parse PDF plans. DXF works from the command line with `--dxf-unit`; convert DWG to DXF first.
 
 ## Roadmap
 
@@ -138,7 +139,10 @@ The sample apartments ship without their source floor plan sheets (those belong 
 ## FAQ
 
 **Can I turn a 2D floor plan into a 3D virtual tour automatically?**
-Yes. Give the pipeline a PDF sales sheet or a DXF drawing and it builds walls, doors, windows and furniture, then publishes a first-person walk you can embed with an iframe.
+Yes. Give it a PDF sales sheet or a DXF drawing and a few photos, and it builds walls, doors, windows and furniture, then publishes a first-person walk you embed with an iframe or share as a link.
+
+**Can I put the walk in a listing on a property portal or social media?**
+Yes. Most portals and social networks do not allow iframes, so paste the link instead: it opens the walk full screen on any phone or computer.
 
 **Does the buyer need a gaming PC or a plugin?**
 No. Unreal Engine runs on the GPU machine and Pixel Streaming sends video to any modern browser over WebRTC. Mouse to look, W A S D or the on-screen keys to move.

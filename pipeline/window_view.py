@@ -158,7 +158,7 @@ def geocode_address(address: str, cache: Path | None = None) -> dict:
         if c.get("address") == address:
             return c
     q = urllib.parse.urlencode({"q": address, "format": "json", "limit": 1, "countrycodes": "pl", "addressdetails": 1})
-    req = urllib.request.Request(f"https://nominatim.openstreetmap.org/search?{q}", headers={"User-Agent": os.environ.get("NOMINATIM_USER_AGENT", "").strip() or "archviz-ue5-pipeline/1.0 (+https://github.com/brsword21/floorplan-to-unreal)"})
+    req = urllib.request.Request(f"https://nominatim.openstreetmap.org/search?{q}", headers={"User-Agent": os.environ.get("NOMINATIM_USER_AGENT", "").strip() or "apartment-walkthrough/1.0 (+https://github.com/brsword21/apartment-walkthrough)"})
     with urllib.request.urlopen(req, timeout=20) as r:
         hits = json.loads(r.read().decode("utf-8"))
     if not hits:
