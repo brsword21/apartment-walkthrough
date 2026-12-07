@@ -4,7 +4,6 @@ url: "https://brsword21.github.io"
 baseurl: "/floorplan-to-unreal"
 lang: en
 theme: jekyll-theme-cayman
-image: /screenshots/social-preview.png
 github:
   repository_url: https://github.com/brsword21/floorplan-to-unreal
 plugins:
@@ -14,3 +13,10 @@ plugins:
 relative_links:
   enabled: true
   collections: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /screenshots/social-preview.png
+twitter:
+  card: summary_large_image
